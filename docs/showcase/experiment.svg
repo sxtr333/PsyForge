@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="432" viewBox="0 0 1040 432" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Один профиль, восемь вариантов опыта, одно проверочное событие</title>
+  <desc id="desc">Слева Энди. В центре восемь линий его жизни. Во всех ветках на 65-й день отец не приходит. Каждая ветка сохраняет собственную историю и последствия.</desc>
+  <rect width="1040" height="432" rx="22" fill="#102336"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <g fill="#9FBBD0" font-weight="bold" font-size="15" letter-spacing="2">
+      <text x="35" y="46">ПРОФИЛЬ</text><text x="252" y="46">ОПЫТ</text><text x="595" y="46">ДЕНЬ 65</text><text x="796" y="46">РЕАКЦИЯ</text>
+    </g>
+    <rect x="590" y="68" width="152" height="332" rx="17" fill="#204051"/>
+    <g stroke="#65D9BE" stroke-width="2.4" opacity=".8">
+      <path d="M119 230 C195 230 175 90 233 90 M119 230 C195 230 175 130 233 130 M119 230 C195 230 175 170 233 170 M119 230 C195 230 175 210 233 210"/>
+      <path d="M119 230 C195 230 175 250 233 250 M119 230 C195 230 175 290 233 290"/>
+      <path d="M119 230 C195 230 175 330 233 330" stroke="#BCACFC"/>
+      <path d="M119 230 C195 230 175 370 233 370" stroke="#FFBE78" stroke-dasharray="6 6"/>
+      <path d="M494 90H772M494 130H772M494 170H772M494 210H772M494 250H772M494 290H772"/>
+      <path d="M494 330H772" stroke="#BCACFC"/>
+      <path d="M494 370H772" stroke="#FFBE78" stroke-dasharray="6 6"/>
+    </g>
+    <circle cx="87" cy="230" r="37" fill="#134641" stroke="#60E1C5" stroke-width="2"/>
+    <circle cx="87" cy="219" r="10" fill="#73EBCD"/>
+    <path d="M68 248Q68 231 87 231Q106 231 106 248Z" fill="#73EBCD"/>
+    <g fill="#F0F7FE" font-size="20">
+      <text x="87" y="299" text-anchor="middle" font-weight="bold">Энди</text>
+      <text x="250" y="97">Расстановка</text><text x="250" y="137">Психодинамика</text>
+      <text x="250" y="177">КПТ</text><text x="250" y="217">Гештальт</text>
+      <text x="250" y="257">Схема-терапия</text><text x="250" y="297">ДПТ</text>
+      <text x="250" y="337" fill="#C5B7FF">Комбинация</text><text x="250" y="377" fill="#FFD29C">Без встреч</text>
+    </g>
+    <rect x="598" y="169" width="136" height="125" rx="12" fill="#204051"/>
+    <g fill="#FFFFFF" font-size="21" font-weight="bold" text-anchor="middle">
+      <text x="666" y="208">Отец</text><text x="666" y="236">не пришёл</text><text x="666" y="264">на встречу</text>
+    </g>
+    <g fill="#BCEFE4" font-size="19">
+      <text x="794" y="97">Взять паузу</text><text x="794" y="137">Настаивать</text>
+      <text x="794" y="177">Отказаться</text><text x="794" y="217">Уточнить</text>
+      <text x="794" y="257">Обозначить границу</text><text x="794" y="297">Уточнить</text>
+      <text x="794" y="337" fill="#C5B7FF">Взять паузу</text><text x="794" y="377" fill="#FFD29C">Уточнить</text>
+    </g>
+  </g>
+</svg>
