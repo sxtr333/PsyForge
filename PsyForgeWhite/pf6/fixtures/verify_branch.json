@@ -1,0 +1,27 @@
+{
+  "origin": "verify",
+  "seed": 61001,
+  "arm": "S",
+  "state": "paused",
+  "measures": {"0.0": "ask", "0.1": "accept"},
+  "summary": {
+    "waves": [
+      {"actions": ["ask", "accept"], "known": 2, "count": 2},
+      {"actions": [null, null], "known": 0, "count": 0},
+      {"actions": [null, null], "known": 0, "count": 0},
+      {"actions": [null, null], "known": 0, "count": 0},
+      {"actions": [null, null], "known": 0, "count": 0}
+    ],
+    "changes": [null, null, null, null, null],
+    "spatial": true
+  },
+  "events": [
+    {"id": 1, "wave": 0, "actor": "world", "line": "Сотрудник назвал две даты встречи. Ни одна ещё не подтверждена.", "action": "situation", "attempt": null, "source": "system", "start_ms": 0, "end_ms": 3200},
+    {"id": 2, "wave": 0, "actor": "outside", "line": "Скажите, какая дата верная — я хочу понять, на что опираться.", "action": "ask", "attempt": null, "source": "system", "start_ms": 3200, "end_ms": 6400},
+    {"id": 3, "wave": 1, "actor": "world", "line": "Встреча не началась вовремя. Ты уже здесь, собеседника ещё нет.", "action": "open", "attempt": null, "source": "system", "start_ms": 6400, "end_ms": 9000},
+    {"id": 4, "wave": 1, "actor": "guide", "line": "Можно выбрать образ и поставить фигуру на поле — или продолжить словами.", "action": "speak", "attempt": null, "source": "system", "start_ms": 9000, "end_ms": 12000},
+    {"id": 5, "wave": 1, "actor": "client", "line": "Поставлю «Ожидание» слева — так виднее, что я здесь зря жду.", "action": "place", "attempt": null, "source": "system", "start_ms": 12000, "end_ms": 15000, "role": "Ожидание", "figures": {"Ожидание": "слева"}, "change": "nominate"},
+    {"id": 6, "wave": 1, "actor": "representative", "line": "Со стороны слева чувствуется напряжение и раздражение от неопределённости.", "action": "observe", "attempt": null, "source": "system", "start_ms": 15000, "end_ms": 18000, "role": "Ожидание", "figures": {"Ожидание": "слева"}},
+    {"id": 7, "wave": 1, "actor": "system", "line": "Роли сняты. Встреча завершена.", "action": "close", "attempt": null, "source": "system", "start_ms": 18000, "end_ms": 19500, "figures": {}}
+  ]
+}

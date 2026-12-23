@@ -1,0 +1,1 @@
+{"details": {"families": ["qwen2"], "family": "qwen2", "format": "gguf", "parameter_size": "7.6B", "parent_model": "", "quantization_level": "Q4_K_M"}, "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e", "model": "qwen2.5:7b-instruct", "modified_at": "2026-12-01T21:43:31.837471027+03:00", "name": "qwen2.5:7b-instruct", "size": 4683087332}

@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "A",
+  "week": 2,
+  "event_id": 0,
+  "attempt": 1,
+  "request_sha": "43cb7fb0c3c4aa2efb68299db638e9ec52c716dbef82a755509de5398fbfa013",
+  "call": 26,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"listen\",\n  \"line\": \"Конечно, расскажи всё по порядку.\",\n  \"note\": \"Важно слушать и понять позицию супруги.\"\n}",
+  "elapsed": 1.298,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Конечно, расскажи всё по порядку.",
+    "note": "Важно слушать и понять позицию супруги."
+  }
+}

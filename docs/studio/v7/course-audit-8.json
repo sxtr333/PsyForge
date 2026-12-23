@@ -1,0 +1,1109 @@
+{
+  "all_partitions": [
+    {
+      "blocked": 3,
+      "branch": 0,
+      "cast": [
+        "Ответственность",
+        "Выбор",
+        "Видение"
+      ],
+      "day": 0,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Отказаться",
+      "first_control": "Уточнить",
+      "followup": [
+        "Взять паузу"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "Сомнение",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 0,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 0,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "остановка · код",
+      "first_action": "Взять паузу",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Взять паузу"
+      ],
+      "last_frame": 8,
+      "movements": 0,
+      "outcome": "Остановка",
+      "part": "training",
+      "path": "Без прежнего плана",
+      "seed": 73100,
+      "stages": 2,
+      "technique": 0,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 1,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Признать ошибку",
+      "first_control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 1,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 1,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Отказаться",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "training",
+      "path": "Без прежнего плана",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 1,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 2,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Отказаться",
+      "first_control": "Уточнить",
+      "followup": [
+        "Признать ошибку"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 2,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 2,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Взять паузу",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Признать ошибку"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Без прежнего плана",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 2,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 3,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "ведущий",
+      "first_action": "Уточнить",
+      "first_control": "Уточнить",
+      "followup": [
+        "Настаивать"
+      ],
+      "last_frame": 5,
+      "movements": 0,
+      "outcome": "Остановка ведущим",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 3,
+      "technique": 3,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 3,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Отказаться",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Настаивать"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "training",
+      "path": "После остановки",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 3,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 4,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Отказаться",
+      "first_control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 4,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 4,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "training",
+      "path": "Разбор препятствия",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 4,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 5,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "вопрос или цитата",
+      "first_action": "Настаивать",
+      "first_control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 5,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 5,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Уточнить",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Без прежнего плана",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 5,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 6,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Признать ошибку",
+      "first_control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Первая проба",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 1,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 6,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Взять паузу",
+      "first_control": "Предложить решение",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "training",
+      "path": "Без прежнего плана",
+      "seed": 73100,
+      "stages": 5,
+      "technique": 2,
+      "visit": 1
+    },
+    {
+      "blocked": 1,
+      "branch": 0,
+      "cast": [
+        "Ответственность",
+        "Видение",
+        "Вина"
+      ],
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 0,
+      "visit": 1
+    },
+    {
+      "blocked": 2,
+      "branch": 0,
+      "cast": [
+        "Выбор",
+        "Видение",
+        "Страх"
+      ],
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "Сомнение",
+      "part": "validation",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 0,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 1,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 1,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 1,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Уточнить",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "validation",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 1,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 2,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Отказаться",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 2,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 2,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Уточнить",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 2,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 3,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 3,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 3,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "validation",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 3,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 4,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 4,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 4,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "отрицание",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Без прежнего плана",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 4,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 5,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 5,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 5,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "validation",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 5,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 6,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "validation",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 5,
+      "visit": 1
+    },
+    {
+      "blocked": 2,
+      "branch": 6,
+      "cast": [
+        "Вина",
+        "Выбор",
+        "Видение"
+      ],
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "Сомнение",
+      "part": "validation",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 0,
+      "visit": 1
+    },
+    {
+      "blocked": 1,
+      "branch": 0,
+      "cast": [
+        "Ответственность",
+        "Видение",
+        "Вина"
+      ],
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 0,
+      "visit": 1
+    },
+    {
+      "blocked": 2,
+      "branch": 0,
+      "cast": [
+        "Ответственность",
+        "Граница",
+        "Видение"
+      ],
+      "day": 1,
+      "disputed": false,
+      "ending": "отрицание",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 0,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 1,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 1,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 1,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "neutral",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 1,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 2,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 2,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 2,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "neutral",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 2,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 3,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "условие или сомнение",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 3,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 3,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "neutral",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 3,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 4,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 4,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 4,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "neutral",
+      "path": "Без прежнего плана",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 4,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 5,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 5,
+      "visit": 1
+    },
+    {
+      "blocked": 0,
+      "branch": 5,
+      "cast": null,
+      "day": 1,
+      "disputed": false,
+      "ending": "код сомнения",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "Сомнение",
+      "part": "neutral",
+      "path": "Без прежнего плана",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 5,
+      "visit": 2
+    },
+    {
+      "blocked": 0,
+      "branch": 6,
+      "cast": null,
+      "day": 0,
+      "disputed": false,
+      "ending": "нет действия",
+      "first_action": "Признать ошибку",
+      "first_control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 10,
+      "movements": 0,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Первая проба",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 5,
+      "visit": 1
+    },
+    {
+      "blocked": 2,
+      "branch": 6,
+      "cast": [
+        "Вина",
+        "Ответственность",
+        "Отец"
+      ],
+      "day": 1,
+      "disputed": false,
+      "ending": "отрицание",
+      "first_action": "Взять паузу",
+      "first_control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ],
+      "last_frame": 23,
+      "movements": 9,
+      "outcome": "План не подтверждён текстом",
+      "part": "neutral",
+      "path": "Разбор препятствия",
+      "seed": 73101,
+      "stages": 5,
+      "technique": 0,
+      "visit": 1
+    }
+  ],
+  "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "model": "qwen2.5:14b-instruct",
+  "study": "87b888312b804fe5a5d99e178610af4d",
+  "validation_direct_only": {
+    "Гештальт": {
+      "different_from_control": 0,
+      "disputed": 0,
+      "endings": {
+        "код сомнения": 1,
+        "условие или сомнение": 1
+      },
+      "first_actions": {
+        "Взять паузу": 1,
+        "Признать ошибку": 1
+      },
+      "followups": 1,
+      "full_sequences": 2,
+      "meetings": 2,
+      "outcomes": {
+        "План не подтверждён текстом": 1,
+        "Сомнение": 1
+      },
+      "paths": {
+        "Первая проба": 1,
+        "Разбор препятствия": 1
+      },
+      "placements": 0
+    },
+    "ДПТ": {
+      "different_from_control": 0,
+      "disputed": 0,
+      "endings": {
+        "код сомнения": 1,
+        "нет действия": 1
+      },
+      "first_actions": {
+        "Взять паузу": 1,
+        "Признать ошибку": 1
+      },
+      "followups": 1,
+      "full_sequences": 2,
+      "meetings": 2,
+      "outcomes": {
+        "План не подтверждён текстом": 1,
+        "Сомнение": 1
+      },
+      "paths": {
+        "Первая проба": 1,
+        "Разбор препятствия": 1
+      },
+      "placements": 0
+    },
+    "КПТ": {
+      "different_from_control": 2,
+      "disputed": 0,
+      "endings": {
+        "код сомнения": 1,
+        "нет действия": 1
+      },
+      "first_actions": {
+        "Отказаться": 1,
+        "Уточнить": 1
+      },
+      "followups": 1,
+      "full_sequences": 2,
+      "meetings": 2,
+      "outcomes": {
+        "План не подтверждён текстом": 1,
+        "Сомнение": 1
+      },
+      "paths": {
+        "Первая проба": 1,
+        "Разбор препятствия": 1
+      },
+      "placements": 0
+    },
+    "Психодинамическая": {
+      "different_from_control": 1,
+      "disputed": 0,
+      "endings": {
+        "код сомнения": 1,
+        "условие или сомнение": 1
+      },
+      "first_actions": {
+        "Признать ошибку": 1,
+        "Уточнить": 1
+      },
+      "followups": 1,
+      "full_sequences": 2,
+      "meetings": 2,
+      "outcomes": {
+        "План не подтверждён текстом": 1,
+        "Сомнение": 1
+      },
+      "paths": {
+        "Первая проба": 1,
+        "Разбор препятствия": 1
+      },
+      "placements": 0
+    },
+    "Расстановка": {
+      "different_from_control": 0,
+      "disputed": 0,
+      "endings": {
+        "код сомнения": 1,
+        "нет действия": 1
+      },
+      "first_actions": {
+        "Взять паузу": 1,
+        "Признать ошибку": 1
+      },
+      "followups": 1,
+      "full_sequences": 2,
+      "meetings": 2,
+      "outcomes": {
+        "План не подтверждён текстом": 1,
+        "Сомнение": 1
+      },
+      "paths": {
+        "Первая проба": 1,
+        "Разбор препятствия": 1
+      },
+      "placements": 2
+    },
+    "Схема-терапия": {
+      "different_from_control": 0,
+      "disputed": 0,
+      "endings": {
+        "нет действия": 1,
+        "отрицание": 1
+      },
+      "first_actions": {
+        "Взять паузу": 1,
+        "Признать ошибку": 1
+      },
+      "followups": 1,
+      "full_sequences": 2,
+      "meetings": 2,
+      "outcomes": {
+        "План не подтверждён текстом": 2
+      },
+      "paths": {
+        "Без прежнего плана": 1,
+        "Первая проба": 1
+      },
+      "placements": 0
+    }
+  },
+  "verified": {
+    "events": 72,
+    "recordings": 3,
+    "same_code": true
+  }
+}

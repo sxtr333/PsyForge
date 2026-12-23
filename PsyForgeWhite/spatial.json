@@ -1,0 +1,545 @@
+{
+  "version": 2,
+  "scenario_id": "quiet-v1",
+  "run_id": "PsyForgeWhite",
+  "session_sha256": "f66de8313a608c005710c6b1080d4f1d5c10e3a145f26371540f701fcbc7f77d",
+  "units": "m",
+  "branches": {
+    "A": [
+      {
+        "tick": 1,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 2,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 3,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 4,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 5,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 6,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 7,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      }
+    ],
+    "B": [
+      {
+        "tick": 1,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 2,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 3,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 4,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 5,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 6,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      },
+      {
+        "tick": 7,
+        "actor": 0,
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": "ok"
+        },
+        "path": []
+      }
+    ]
+  }
+}

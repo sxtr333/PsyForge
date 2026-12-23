@@ -1,0 +1,88 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PsyForge · Лаборатория 04</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f3f5;color:#182737;font:15px/1.48 system-ui,sans-serif;--a:#2656bf;--b:#007968;--g:#637180}header,main{max-width:1220px;margin:auto;padding:21px 24px}header,.row,.tools,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #d5dce1}.logo{font-size:22px;letter-spacing:-.7px}.logo b{color:var(--b);font-weight:550}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(24px,4vw,36px);line-height:1.13;letter-spacing:-1px}h2{font-size:19px;letter-spacing:-.4px}small,.sub{color:#576878;font-size:13px}.ey{letter-spacing:1.5px;font:700 11px/2 system-ui;color:var(--b);text-transform:uppercase;margin-bottom:6px}button,select{cursor:pointer;background:white;font:inherit;color:inherit;border:1px solid #dae1e6;border-radius:9px;padding:8px 13px}button:hover,select:hover{border-color:var(--a)}.on{background:#192a3d;color:#fff;border-color:#192a3d}.grid{display:grid;grid-template-columns:1.21fr 1fr;gap:16px;margin-top:18px}.box{background:white;border:1px solid #e0e5e9;border-radius:17px;padding:20px;min-width:0}svg{display:block;width:100%;font-family:inherit}#stage{background:linear-gradient(#eef2f6,#fafbfc);border-radius:12px;touch-action:pan-y;cursor:grab}#stage:active{cursor:grabbing}.metric{flex:1;padding:13px 15px;border-radius:11px;background:#f3f6f9;min-width:110px}.metric b{display:block;font:600 24px/1.4 system-ui;font-variant-numeric:tabular-nums}.a{color:var(--a)}.b{color:var(--b)}.g{color:var(--g)}.tools{margin:10px 0;justify-content:space-between}.tools button{padding:7px 11px;font-size:14px}input{width:100%;accent-color:var(--a)}blockquote{margin:8px 0;background:#f2f5f8;padding:10px 15px;border-radius:8px}blockquote.active{box-shadow:inset 4px 0 currentColor}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:9px 5px;text-align:right;border-bottom:1px solid #e4e9ed}td:first-child,th:first-child{text-align:left}.flow{overflow:auto}#caseview[hidden],#labview[hidden]{display:none}a{color:var(--a)}footer{padding:24px 0}#event{min-height:44px}#chart,#dots{overflow:visible}.explain{margin:15px 0 0;color:#435567;font-size:14px}select{max-width:100%}#notice{background:#edf5f2;padding:12px;border-radius:10px;margin:12px 0}nav button{font-size:14px}#map{margin-top:5px}.mb{margin-bottom:16px}#caseview p{max-width:810px}#hint{font-size:12px}button:focus-visible,select:focus-visible{outline:3px solid #198ac4}
+@media(max-width:890px){.grid{grid-template-columns:1fr}main,header{padding:16px}.box{padding:14px}.metric b{font-size:21px}}@media(max-width:520px){main,header{padding:12px}.metric{padding:7px;min-width:82px}.metric b{font-size:17px}.tools{gap:6px}button,select{padding:7px 9px}.row{gap:6px}table{font-size:12px}td,th{padding:7px 3px}}
+</style>
+<header><div class="logo"><strong>PsyForge</strong> <b> / 04</b></div><nav><button id="ls" class="on">Эксперимент</button><button id="cs">Случай и карта</button></nav><small>Автономная версия · RU</small></header>
+<main><section id="labview">
+<div class="ey">Вымышленный Роман · модель выбора действий · без LLM</div>
+<h1>Что осталось после практики?</h1>
+<p class="sub" id="intro"></p>
+<div class="grid">
+<article class="box"><div class="tools" style="margin-top:0"><h2>Комната</h2><select aria-label="Пример" id="seed"></select><div><button id="left">A</button> <button id="right" class="on">B</button></div></div>
+<svg id="stage" viewBox="0 0 600 307" role="img" aria-label="Проекция поз из трёхмерной сцены"></svg>
+<div class="tools"><small id="hint">Потяни сцену для поворота</small><button id="angle">Сбросить вид</button><button id="diff">К расхождению</button></div>
+<div class="tools"><strong id="wk"></strong><small id="phase"></small><button id="play">▶ Пуск</button></div>
+<input id="time" type="range" min="1" max="16" value="13" aria-label="Неделя">
+<div id="event"></div><div id="quotes"></div><small id="need"></small>
+</article>
+<article class="box"><div class="ey">Все проверочные пары · недели 13–16</div><h2>Доля совпадений со скрытой целью</h2><div class="row" id="metrics"></div>
+<svg id="chart" viewBox="0 0 485 242" role="img" aria-label="Средняя доля по неделям"></svg>
+<div id="orders"></div><div id="notice"></div><div id="wins" class="sub"></div>
+<p class="explain">На неделях 13–16 подсказки убраны. В этой модели все три навыка равноправны. Случайные отличия возможны даже при равных шансах. Интервал отражает разброс симуляции.</p></article></div>
+<div class="grid"><article class="box"><h2>Все порядки упражнений</h2><div class="flow" id="ranking"></div><p class="explain">Кандидат B выбран на первых 128 сценариях. При равенстве использован алфавитный порядок кодов. Для всех вариантов проверка проведена на одних и тех же 512 новых сценариях.</p></article>
+<article class="box"><h2>Если изменить правила памяти</h2><div class="flow" id="worlds"></div><p class="explain">Разницы указаны в процентных пунктах. Упражнения по формуле меняют память, а память повышает вес действия. Разница с контролем зависит от этих допущений. Это проверка программной модели.</p></article></div></section>
+<section id="caseview" hidden><div class="ey">Публикация · один случай · P-01</div><h1>Энди, 25 лет при поступлении</h1><p id="context"></p>
+<div class="grid"><article class="box"><h2>Связи на входе</h2><div id="map"></div><p class="explain" id="unknown"></p></article>
+<article class="box"><h2>Три опубликованных замера</h2><select aria-label="Шкала" id="scale"></select><svg id="dots" viewBox="0 0 470 213"></svg><p id="direction"></p><p id="condition"></p><div class="sub" id="notes"></div><p class="explain"><a href="https://doi.org/10.1037/a0035773" target="_blank" rel="noopener">Chakhssi и соавт., 2014 · таблицы 1 и 2</a></p></article></div>
+<article class="box" style="margin-top:16px"><div class="ey">Вымышленный случай · R-01</div><h2>Как появился Роман</h2><p id="profile"></p><div id="fiction"></div></article></section>
+<footer class="sub">Данные встроены в файл. Позы заданы для наглядности. Анимация в браузере показывает проекцию трёх активных фигур из Godot. Сцены не воспроизводят жизнь пациента. Клинические выводы по симуляции делать нельзя.</footer></main>
+<script>
+const D=__DATA__,s=D.summary, obs=D.obs, el=id=>document.getElementById(id), num=(x,d=2)=>x.toLocaleString("ru-RU",{minimumFractionDigits:d,maximumFractionDigits:d}),pct=x=>num(100*x)+"%",pp=x=>(x>0?"+":"")+num(x), w=s.worlds[0], L=s.labels, colors=["#2656bf","#007968","#86919f"], orders=[s.a,s.b,"control"].map(id=>s.strategies.find(x=>x.id===id)), order=q=>q.order.map(k=>L[k]).join(" → ")||"Без практики", svgText=(x,y,t,c="#526477",f=13)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${c}" font-size="${f}">${t}</text>`;
+let idx=0,week=13,side="B",yaw=.19,timer=null;
+function tab(on){el("caseview").hidden=!on;el("labview").hidden=on;el("ls").className=on?"":"on";el("cs").className=on?"on":"";stop()}
+el("ls").onclick=()=>tab(false);el("cs").onclick=()=>tab(true);
+el("intro").textContent=num(s.runs,0)+" траектории с учётом проверок  /  6 порядков + контроль  /  12 недель практики и 4 недели проверки";
+el("seed").innerHTML=s.examples.map((e,i)=>`<option value="${i}">№ ${e.seed} · ${e.b>e.a?"B выше":e.a>e.b?"A выше":"равны"}</option>`).join("");
+el("metrics").innerHTML=[w.a,w.b,w.control].map((x,i)=>`<div class="metric ${["a","b","g"][i]}">${["A","B","Контроль"][i]}<b>${pct(x)}</b></div>`).join("");
+el("orders").innerHTML=orders.slice(0,2).map((q,i)=>`<div class="${i?"b":"a"}"><b>${i?"B":"A"}</b> · ${order(q)}</div>`).join("");
+el("notice").innerHTML=`<b>B − A  &nbsp; ${pp(w.delta_pp)} п.п.</b><br>95% интервал от ${pp(w.ci_pp[0])} до ${pp(w.ci_pp[1])} п.п.<br>${w.ci_pp[0]<=0&&w.ci_pp[1]>=0?"Убедительного преимущества нет.":"Интервал не включает ноль."}`;
+el("wins").textContent=`A выше в ${w.wins_a} парах  ·  B выше в ${w.wins_b}  ·  одинаково в ${w.ties}`;
+function table(head,rows){return "<table><thead><tr>"+head.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(r=>"<tr>"+r.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>"}
+el("ranking").innerHTML=table(["Порядок","Отбор","Проверка"],s.strategies.map(q=>[(q.id==s.a?"A · ":q.id==s.b?"B · ":"")+order(q),pct(q.dev),pct(q.eval)]));
+el("worlds").innerHTML=table(["Механика","B − A","B − контроль"],s.worlds.map(q=>[{base:"Основная",fast:"Быстрое забывание",placebo:"Нет усиления",no_memory:"Без памяти"}[q.id],pp(q.delta_pp),pp(q.b_vs_control_pp)]));
+function chart(){
+ const X=i=>42+28*i,Y=v=>199-166*v;
+ let h=`<rect x="364" y="24" width="111" height="175" fill="#ecf4f3"/>${svgText(416,16,"Проверка","#007968",12)}`;
+ for(let v of [0,.25,.5,.75,1])h+=`<path d="M42 ${Y(v)} H469" stroke="#dbe2e8"/>${svgText(19,Y(v)+4,100*v+"%","#657282",12)}`;
+ for(let i=0;i<16;i++)h+=svgText(X(i),220,i+1,i==week-1?"#143775":"#657282",i==week-1?16:12);
+ h+=`<path d="M${X(week-1)} 25 V204" stroke="#243449" stroke-dasharray="4 4"/>`;
+ for(let i of [2,0,1]){let v=orders[i].weekly;h+=`<polyline points="${v.map((q,j)=>X(j)+","+Y(q)).join(" ")}" fill="none" stroke="${colors[i]}" stroke-width="2.6"/><circle cx="${X(week-1)}" cy="${Y(v[week-1])}" r="5" stroke="white" fill="${colors[i]}"/>`}
+ el("chart").innerHTML=h+svgText(252,240,"Неделя","#637180",12)
+}
+function stage(){
+ const poses=D.records[idx].branches[side][week*2-1].poses,rad=Math.PI/180,project=(x,y,z)=>[300+57*(x*Math.cos(yaw)-z*Math.sin(yaw)),173+26*(x*Math.sin(yaw)+z*Math.cos(yaw))-53*y],floor=(x,z)=>project(x,0,z).join(","),line=(a,b,c,k=1)=>`<path d="M${a} L${b}" stroke="${c}" stroke-width="${k}" stroke-linecap="round"/>`;
+ let html='<defs><linearGradient id="stone"><stop stop-color="#b9c9d7"/><stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#d2dde7"/></linearGradient></defs>';
+ html+=`<polygon points="${[[-4,-3],[4,-3],[4,3],[-4,3]].map(p=>floor(...p)).join(" ")}" fill="white" stroke="#cfd9e2"/>`;
+ for(let i=-3;i<=3;i++)html+=line(floor(i,-3),floor(i,3),"#e5eaf0")+line(floor(-4,i),floor(4,i),"#e5eaf0");
+ let tags=[];
+ for(let [i,[x,z,a,m]] of poses.map((p,i)=>[i,p]).sort((l,r)=>project(l[1][0],0,l[1][1])[1]-project(r[1][0],0,r[1][1])[1])){
+ let [u,v]=project(x,0,z),p=(dx,dy,dz=0)=>project(x+Math.cos(a*rad)*dx+Math.sin(a*rad)*dz,dy,z-Math.sin(a*rad)*dx+Math.cos(a*rad)*dz),c=i==1?colors[+(side=="B")]:"#788c9b";
+ html+=`<ellipse cx="${u}" cy="${v}" rx="27" ry="11" fill="#93a6b0" opacity=".23" stroke="${c}" stroke-width="3"/>`;
+ let limb=(a,b,k)=>line(a,b,"#9eafbf",k+1.6)+line(a,b,"#e9eff4",k);
+ for(let t of [-1,1])html+=limb(p(.12*t,.76),p(.18*t,.08,.07*t),12);
+ html+=`<rect x="${u-15}" y="${v-76}" width="30" height="42" rx="11" fill="url(#stone)" stroke="#aab9c5"/>`;
+ for(let t of [-1,1]){let elbow=p(.29*t,1,.1);html+=limb(p(.22*t,1.31),elbow,9)+limb(elbow,p(.25*t,m=="интерес"?1.22:.75,m=="интерес"?.44:.16),8)}
+ let head=p(0,1.69,.06);html+=`<ellipse cx="${head[0]}" cy="${head[1]}" rx="13" ry="16" fill="url(#stone)" stroke="#a9b9c7"/>`+line(p(-.05,1.7,.215),p(.05,1.7,.215),c,3);
+ tags.push([u,v-118,c,D.records[idx].roles[i]])}
+ let used=[];for(let [x,y,c,t] of tags){while(used.some(p=>Math.abs(p[0]-x)<116&&Math.abs(p[1]-y)<28))y+=29;used.push([x,y]);html+=`<rect x="${x-55}" y="${y-17}" rx="6" width="110" height="25" fill="${c}"/>`+svgText(x,y,t,"white",15)}
+ el("stage").innerHTML=html
+}
+function show(){
+ const d=s.examples[idx].days[week-1];el("time").value=week;el("wk").textContent="Неделя "+week+" / 16";el("phase").textContent=week<13?"Практика":"Без подсказки";
+ el("event").textContent="Собеседник  ·  "+d.event;
+ el("quotes").innerHTML=["A","B"].map(k=>`<blockquote class="${k.toLowerCase()} ${side==k?"active":""}"><b>${k}</b>  ${d[k].line}<br><small>${d[k].exercise?"Упражнение · "+L[d[k].exercise]:"Без упражнения"}  /  ${d[k].ok?"Совпало":"Не совпало"}</small></blockquote>`).join("");
+ el("need").textContent="Скрытая цель · "+L[d.need]+". Видимый сигнал · "+L[d.cue]+". Сигнал иногда ошибочен. Примеры специально отобраны с разными исходами.";
+ el("left").className=side=="A"?"on":"";el("right").className=side=="B"?"on":"";chart();stage()
+}
+function stop(){clearInterval(timer);timer=null;el("play").textContent="▶ Пуск"}
+el("play").onclick=()=>{if(timer){stop();return}if(week==16)week=1;show();el("play").textContent="Ⅱ Пауза";timer=setInterval(()=>{week++;show();if(week>=16)stop()},2500)};
+el("time").oninput=e=>{stop();week=+e.target.value;show()};el("diff").onclick=()=>{stop();let i=s.examples[idx].days.findIndex(q=>q.A.action!=q.B.action);if(i>=0)week=i+1;show()};
+el("seed").onchange=e=>{stop();idx=+e.target.value;show()};el("left").onclick=()=>{side="A";show()};el("right").onclick=()=>{side="B";show()};el("angle").onclick=()=>{yaw=.19;stage()};
+let prev=null;el("stage").onpointerdown=e=>{prev=e.clientX;el("stage").setPointerCapture(e.pointerId)};el("stage").onpointermove=e=>{if(prev!=null){yaw+=(e.clientX-prev)*.008;prev=e.clientX;stage()}};el("stage").onlostpointercapture=()=>prev=null;
+function map(g){let nodes=Object.fromEntries(g.nodes);return table(["Связь","Описание"],g.edges.map(([a,b,t,k])=>[nodes[a]+" → "+nodes[b],t+(k?"<br><small>"+k+"</small>":"")]))}
+el("context").textContent=D.subject.alias_status+". "+D.subject.context;el("map").innerHTML=map(D.subject);el("unknown").textContent="Неизвестно · "+D.subject.unknowns.join(" · ");el("profile").textContent=D.avatar.origin+" "+D.avatar.profile+" "+D.avatar.scope;el("fiction").innerHTML=map(D.avatar);
+el("scale").innerHTML=obs.series.map(([t],i)=>`<option value="${i}">${t}</option>`).join("");
+function dots(i){let [t,v,dir]=obs.series[i],lo=Math.min(...v),hi=Math.max(...v);el("dots").innerHTML=v.map((q,j)=>{let x=74+j*159,y=151-95*(q-lo)/(hi-lo||1);return `<path d="M${x} 174 V${y}" stroke="#c4d2df" stroke-dasharray="4 5"/><circle cx="${x}" cy="${y}" r="6" fill="#2458ab"/>`+svgText(x,y-17,String(q).replace(".",","),"#163f77",17)+svgText(x,197,obs.times[j],"#546575",13)}).join("");el("direction").textContent=dir+"  "+(dir=="↑"?"Выше":"Ниже")+" по шкале — благоприятное направление. Изменение от старта до конца "+pp(v[2]-v[0])+" балла."}
+el("scale").onchange=e=>dots(+e.target.value);el("condition").textContent=obs.conditions;el("notes").textContent=obs.notes.join(" ");dots(0);show();
+</script></html>

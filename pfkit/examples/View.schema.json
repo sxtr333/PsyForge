@@ -1,0 +1,213 @@
+{
+  "$defs": {
+    "Pose": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "maximum": 3,
+          "minimum": -3,
+          "title": "X",
+          "type": "number"
+        },
+        "z": {
+          "maximum": 1.5,
+          "minimum": -2,
+          "title": "Z",
+          "type": "number"
+        },
+        "yaw": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Yaw",
+          "type": "number"
+        },
+        "mood": {
+          "enum": [
+            "ожидание",
+            "тревога",
+            "напряжение",
+            "интерес",
+            "удивление",
+            "радость",
+            "спокойствие"
+          ],
+          "title": "Mood",
+          "type": "string"
+        }
+      },
+      "required": [
+        "x",
+        "z",
+        "yaw",
+        "mood"
+      ],
+      "title": "Pose",
+      "type": "object"
+    },
+    "Public": {
+      "additionalProperties": false,
+      "properties": {
+        "tick": {
+          "maximum": 9,
+          "minimum": 0,
+          "title": "Tick",
+          "type": "integer"
+        },
+        "actor": {
+          "enum": [
+            "mother",
+            "self",
+            "brother",
+            "client",
+            "psych"
+          ],
+          "title": "Actor",
+          "type": "string"
+        },
+        "action": {
+          "enum": [
+            "say",
+            "ask",
+            "offer",
+            "disclose",
+            "accept",
+            "reject",
+            "pass"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "slot": {
+          "anyOf": [
+            {
+              "enum": [
+                "18:00",
+                "19:00",
+                "20:00",
+                "21:00"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slot"
+        },
+        "line": {
+          "maxLength": 110,
+          "minLength": 1,
+          "title": "Line",
+          "type": "string"
+        },
+        "poses": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "$ref": "#/$defs/Pose"
+            },
+            {
+              "$ref": "#/$defs/Pose"
+            },
+            {
+              "$ref": "#/$defs/Pose"
+            }
+          ],
+          "title": "Poses",
+          "type": "array"
+        }
+      },
+      "required": [
+        "tick",
+        "actor",
+        "action",
+        "slot",
+        "line",
+        "poses"
+      ],
+      "title": "Public",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "tick": {
+      "maximum": 9,
+      "minimum": 2,
+      "title": "Tick",
+      "type": "integer"
+    },
+    "actor": {
+      "enum": [
+        "mother",
+        "self",
+        "brother",
+        "client",
+        "psych"
+      ],
+      "title": "Actor",
+      "type": "string"
+    },
+    "own_busy": {
+      "anyOf": [
+        {
+          "enum": [
+            "18:00",
+            "19:00",
+            "20:00",
+            "21:00"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Own Busy"
+    },
+    "allowed": {
+      "items": {
+        "enum": [
+          "say",
+          "ask",
+          "offer",
+          "disclose",
+          "accept",
+          "reject",
+          "pass"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Allowed",
+      "type": "array"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/Public"
+      },
+      "title": "History",
+      "type": "array"
+    },
+    "memory": {
+      "default": [],
+      "items": {
+        "maxLength": 110,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Memory",
+      "type": "array"
+    }
+  },
+  "required": [
+    "tick",
+    "actor",
+    "own_busy",
+    "allowed",
+    "history"
+  ],
+  "title": "View",
+  "type": "object"
+}

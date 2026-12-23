@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "A",
+  "week": 2,
+  "event_id": 1,
+  "attempt": 1,
+  "request_sha": "623621ffc4fad8c7fab177f3d6f8af19d2767333892c2a1aa791861bdfdfdbde",
+  "call": 10,
+  "state": "accepted",
+  "raw": "{\"action\": \"agree\", \"line\": \"Давай подтвердим конкретную дату, чтобы не было недоразумений.\", \"note\": \"Важно согласовать шаг для обеих сторон.\"}",
+  "elapsed": 1.282,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "agree",
+    "line": "Давай подтвердим конкретную дату, чтобы не было недоразумений.",
+    "note": "Важно согласовать шаг для обеих сторон."
+  }
+}

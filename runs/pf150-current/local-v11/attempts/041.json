@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "C",
+  "week": 1,
+  "event_id": 1,
+  "attempt": 1,
+  "request_sha": "7a1467507d9d1a3aed83bfe82157f8f3ed48795636b0a7488808899fc1b6c7e4",
+  "call": 41,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"ask\",\n  \"line\": \"Проверим расписание вместе, может быть, там есть ошибка.\",\n  \"note\": \"Работа, время начала смены\"\n}",
+  "elapsed": 1.171,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "ask",
+    "line": "Проверим расписание вместе, может быть, там есть ошибка.",
+    "note": "Работа, время начала смены"
+  }
+}

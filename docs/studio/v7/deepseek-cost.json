@@ -1,0 +1,131 @@
+{
+  "records": [
+    {
+      "id": "7248c29947b44d1386179b0bfdf42657",
+      "fingerprint": "5457fbab7093d6dea609708388db44a2d08f50256674a230f165df04923252fc",
+      "version": 7,
+      "model": "qwen2.5:14b-instruct",
+      "episodes": 960,
+      "meetings": 420,
+      "paired_validation": 10,
+      "estimates": {
+        "deepseek-flash": {
+          "draws": 7254,
+          "unique": 4934,
+          "retries": 13,
+          "requests": 4947,
+          "inputs": 3956037,
+          "outputs": 219124,
+          "retry_outputs": 581,
+          "successful_inputs": 3946295,
+          "successful_outputs": 218543
+        },
+        "deepseek-v4-pro": {
+          "draws": 7254,
+          "unique": 4934,
+          "retries": 13,
+          "requests": 4947,
+          "inputs": 3956037,
+          "outputs": 219124,
+          "retry_outputs": 581,
+          "successful_inputs": 3946295,
+          "successful_outputs": 218543
+        }
+      }
+    },
+    {
+      "id": "d6a40ae570f64c9a9c151e44a01b90e8",
+      "fingerprint": "ec239186ba6976484b071e1ccef4641a41e43d06978d399a8d4ef98f4cf7f33c",
+      "version": 7,
+      "model": "qwen2.5:14b-instruct",
+      "episodes": 960,
+      "meetings": 420,
+      "paired_validation": 10,
+      "estimates": {
+        "deepseek-flash": {
+          "draws": 7264,
+          "unique": 4735,
+          "retries": 7,
+          "requests": 4742,
+          "inputs": 3803572,
+          "outputs": 212839,
+          "retry_outputs": 325,
+          "successful_inputs": 3798013,
+          "successful_outputs": 212514
+        },
+        "deepseek-v4-pro": {
+          "draws": 7264,
+          "unique": 4735,
+          "retries": 7,
+          "requests": 4742,
+          "inputs": 3803572,
+          "outputs": 212839,
+          "retry_outputs": 325,
+          "successful_inputs": 3798013,
+          "successful_outputs": 212514
+        }
+      }
+    }
+  ],
+  "combined": {
+    "deepseek-flash": {
+      "draws": 14518,
+      "unique": 9669,
+      "retries": 20,
+      "requests": 9689,
+      "inputs": 7759609,
+      "outputs": 431963,
+      "retry_outputs": 906,
+      "successful_inputs": 7744308,
+      "successful_outputs": 431057,
+      "off_peak_usd": 1.42311915,
+      "peak_usd": 2.8462383,
+      "with_half_input_cached_off_peak_usd": 0.8527879620000001,
+      "with_1000_extra_output_per_call_off_peak_usd": 7.2365191499999995,
+      "with_240_output_per_call_off_peak_usd": 2.5591573499999996
+    },
+    "deepseek-v4-pro": {
+      "draws": 14518,
+      "unique": 9669,
+      "retries": 20,
+      "requests": 9689,
+      "inputs": 7759609,
+      "outputs": 431963,
+      "retry_outputs": 906,
+      "successful_inputs": 7744308,
+      "successful_outputs": 431057,
+      "off_peak_usd": 5.976628680000001,
+      "peak_usd": 11.953257360000002,
+      "with_half_input_cached_off_peak_usd": 3.501313728,
+      "with_1000_extra_output_per_call_off_peak_usd": 25.16084868,
+      "with_240_output_per_call_off_peak_usd": 9.72555474
+    }
+  },
+  "pricing": "https://api-docs.deepseek.com/quick_start/pricing/",
+  "prices_as_of": "2026-12-22",
+  "peak_multiplier": 2,
+  "off_peak_rates_per_million": {
+    "deepseek-flash": {
+      "miss": 0.15,
+      "hit": 0.003,
+      "output": 0.6
+    },
+    "deepseek-v4-pro": {
+      "miss": 0.66,
+      "hit": 0.022,
+      "output": 1.98
+    }
+  },
+  "chat_overhead": 8,
+  "estimated_not_billed": true,
+  "tokenizers": {
+    "deepseek-flash": {
+      "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "sha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b"
+    },
+    "deepseek-v4-pro": {
+      "repo": "deepseek-ai/DeepSeek-V4-Pro",
+      "sha256": "8f9f37ca37fdc4f5fd36d5cf4d3b0e8392edb4e894fd10cc0d70b4957c8633cf"
+    }
+  }
+}

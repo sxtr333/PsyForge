@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "A",
+  "week": 4,
+  "event_id": 0,
+  "attempt": 1,
+  "request_sha": "b5d0cf245e62c5f2fa5b55b427e0a83c8e12447bf176dcf2c2b3e59744e80e1f",
+  "call": 12,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"listen\",\n  \"line\": \"Расскажи всё, что нужно.\",\n  \"note\": \"Важно выслушать и понять позицию собеседника.\"\n}",
+  "elapsed": 1.226,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Расскажи всё, что нужно.",
+    "note": "Важно выслушать и понять позицию собеседника."
+  }
+}

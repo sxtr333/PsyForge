@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "B",
+  "week": 5,
+  "event_id": 7,
+  "attempt": 1,
+  "request_sha": "7d0d2443f04ee9232cf2f36f916224ff6e3a2acf530c802d81d0bd7f00bce99f",
+  "call": 21,
+  "state": "accepted",
+  "raw": "{\"action\": \"listen\", \"line\": \"Конечно, расскажи всё по порядку, я тебя слушаю.\", \"note\": \"\"}",
+  "elapsed": 0.978,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Конечно, расскажи всё по порядку, я тебя слушаю.",
+    "note": ""
+  }
+}

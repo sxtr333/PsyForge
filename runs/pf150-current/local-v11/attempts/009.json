@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "A",
+  "week": 1,
+  "event_id": 3,
+  "attempt": 1,
+  "request_sha": "d4893b3c14713151269e52a08cfd3ea3039e162dfa123ae8f552d621106f7743",
+  "call": 9,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"agree\",\n  \"line\": \"Давай подтвердим конкретную дату.\",\n  \"note\": \"Важно согласовать шаг, чтобы собеседник не чувствовал давления.\"\n}",
+  "elapsed": 1.279,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "agree",
+    "line": "Давай подтвердим конкретную дату.",
+    "note": "Важно согласовать шаг, чтобы собеседник не чувствовал давления."
+  }
+}

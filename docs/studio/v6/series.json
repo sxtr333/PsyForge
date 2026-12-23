@@ -1,0 +1,556 @@
+{
+  "candidate": [
+    4,
+    2
+  ],
+  "casts": {
+    "Страх · Вина · Ответственность": 4
+  },
+  "contrasts": [
+    {
+      "bounds": null,
+      "mean": 0.0,
+      "method": 4,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": -2.0,
+      "method": 2,
+      "n": 1
+    }
+  ],
+  "date": "2026-12-15T12:47:46+03:00",
+  "estimates": [
+    {
+      "bounds": null,
+      "mean": -2.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": 3.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": 0.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": -2.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": -2.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": 0.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": -2.0,
+      "n": 1
+    },
+    {
+      "bounds": null,
+      "mean": 0.0,
+      "n": 1
+    }
+  ],
+  "fingerprint": "e64ae15f7b76bcbceab2840343e45dee60d8539860b002d88e8f31f897c007e1",
+  "first": 8701,
+  "id": "ad50528c03e048f5ae3fbd5a823597da",
+  "indices": [
+    [
+      "training",
+      8700,
+      "a1ae2fcb6f6c685c854c0846f30f7e2d239d4ed61645f2d0621c8f5a8388475e"
+    ],
+    [
+      "validation",
+      8701,
+      "3de2f03bcb7d91c22317d396ffdfbbe16186d9991b37ec7c86234e5aa8f94795"
+    ],
+    [
+      "neutral",
+      8701,
+      "4449635086dc1da1a4039ba70c4bde7a8e773c058b90ef1646ad9d4d541886ad"
+    ]
+  ],
+  "methods": [
+    "Расстановка",
+    "Психодинамическая",
+    "КПТ",
+    "Гештальт",
+    "Схема-терапия",
+    "ДПТ",
+    "Комбинация",
+    "Без терапии"
+  ],
+  "model": "qwen2.5:14b-instruct",
+  "model_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "neutral_checked": 1,
+  "pairs": [
+    {
+      "aligned": 0,
+      "more": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 1,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "equal": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 0,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "more": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 1,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "equal": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 0,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "equal": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 0,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "more": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 1,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "equal": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 0,
+      "stress_up": 1
+    },
+    {
+      "aligned": 0,
+      "equal": 1,
+      "observable": 0,
+      "plans": 0,
+      "return": 0,
+      "stress_up": 1
+    }
+  ],
+  "params": {
+    "baseline": 1,
+    "cadence": 1,
+    "count": 4,
+    "endpoint": "strain",
+    "followup": 1,
+    "local": "agents",
+    "model": "qwen2.5:14b-instruct",
+    "order": "adaptive",
+    "repeats": 1,
+    "seed": 8700,
+    "variant": 0,
+    "window": "после"
+  },
+  "phases": [
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 0,
+        "strain": 91,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 1,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 0,
+        "strain": 90,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 1,
+        "strain": 57,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 1,
+        "n": 2,
+        "ruptures": 1,
+        "strain": 96,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 54,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 0,
+        "strain": 86,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 0,
+        "strain": 90,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 0,
+        "strain": 87,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 1,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 54,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 1,
+        "strain": 96,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      }
+    },
+    {
+      "до": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 52,
+        "withdrawals": 0
+      },
+      "курс": {
+        "demands": 0,
+        "n": 2,
+        "ruptures": 0,
+        "strain": 89,
+        "withdrawals": 0
+      },
+      "после": {
+        "demands": 0,
+        "n": 1,
+        "ruptures": 0,
+        "strain": 54,
+        "withdrawals": 0
+      }
+    }
+  ],
+  "probe": null,
+  "sample": [
+    {
+      "differences": 3,
+      "first": 2,
+      "seed": 8701
+    }
+  ],
+  "sources": {
+    "actors.py": "1af1848672b9d4698f77da4a8336ccd739e2839c19eff06d982c4405c5172065",
+    "blind.py": "33e369173fed984806643243b8e269887081de0277eb9e4588d979128c0080f2",
+    "course.py": "495b5ac666a4c5e98739835f44b6cee37cbca14d378ae92b54877648d8f8fa0c",
+    "document.json": "e79211afaab78945c5a3fc62d3bd3fb25110ca904dc7b87b10ca5de864005ac0",
+    "field.py": "1abc1c4c4f482071ed4a349418911ee48b093635bbf65dadb393f506ffeeac74",
+    "life.py": "a460803f0f0f5f8bd59678997fa2e06df03a7fc170da7cdd0a4ce025dd571b70",
+    "mind.py": "b5257fcba6a8e0c42eab740060e5c897c1521e02228856673ae140e1ac3f9563",
+    "model.py": "6cedb617c91a5ef2f379e9e5ed2e51f2e32a5eb80995fb4c0338701501decd42",
+    "protocols.py": "900bdf453592b0c009f7fbe8eddf099ffa24daa0e4241322cd15e5a1f455a05c",
+    "protocols_base.py": "e076dcec67bba8ad97bb254104e5f95fe13fda426268d72b03f2f408d8bd498b",
+    "space.py": "a6065c26b96e543a9c3a0adca7539c81cfdf0dd59af4752960141d1e36e4d12c",
+    "studies.py": "b5a2854cedcc1aeb67fa6f5ce96478f6e73a2ed246111dde38ab0e2c903e02a4"
+  },
+  "stops": {
+    "код": 1,
+    "слова клиента": 5
+  },
+  "strata": [
+    [
+      {
+        "count": 1,
+        "sum": 45
+      },
+      {
+        "count": 1,
+        "sum": 41
+      },
+      {
+        "count": 1,
+        "sum": 41
+      },
+      {
+        "count": 1,
+        "sum": 43
+      },
+      {
+        "count": 1,
+        "sum": 40
+      },
+      {
+        "count": 1,
+        "sum": 43
+      }
+    ],
+    [
+      {
+        "count": 1,
+        "sum": 39
+      },
+      {
+        "count": 1,
+        "sum": 40
+      },
+      {
+        "count": 1,
+        "sum": 39
+      },
+      {
+        "count": 1,
+        "sum": 39
+      },
+      {
+        "count": 1,
+        "sum": 39
+      },
+      {
+        "count": 1,
+        "sum": 39
+      }
+    ]
+  ],
+  "synthetic": true,
+  "techniques": {
+    "0": 6,
+    "1": 7,
+    "2": 9,
+    "3": 6,
+    "4": 8,
+    "5": 6
+  },
+  "totals": {
+    "agent_lines": 688,
+    "episodes": 96,
+    "meetings": 42
+  },
+  "training": [
+    {
+      "Взять паузу": 1,
+      "Предложить решение": 1,
+      "Признать ошибку": 1,
+      "Уточнить": 1
+    },
+    {
+      "Взять паузу": 2,
+      "Отказаться": 1,
+      "Уточнить": 1
+    },
+    {
+      "Взять паузу": 1,
+      "Уточнить": 3
+    },
+    {
+      "Взять паузу": 3,
+      "Уточнить": 1
+    },
+    {
+      "Взять паузу": 1,
+      "Поддержать": 1,
+      "Уточнить": 2
+    },
+    {
+      "Взять паузу": 1,
+      "Отказаться": 1,
+      "Уточнить": 2
+    },
+    {
+      "Взять паузу": 1,
+      "Отказаться": 2,
+      "Предложить решение": 1
+    },
+    {
+      "Взять паузу": 1,
+      "Уточнить": 3
+    }
+  ],
+  "training_scores": [
+    50,
+    51,
+    46,
+    47,
+    46,
+    52
+  ],
+  "unique_draws": 441,
+  "units": "paired seeds",
+  "validation": [
+    {
+      "Взять паузу": 1,
+      "Настаивать": 1,
+      "Отказаться": 1,
+      "Уточнить": 1
+    },
+    {
+      "Взять паузу": 1,
+      "Отказаться": 2,
+      "Предложить решение": 1
+    },
+    {
+      "Взять паузу": 1,
+      "Настаивать": 1,
+      "Отказаться": 1,
+      "Предложить решение": 1
+    },
+    {
+      "Отказаться": 1,
+      "Признать ошибку": 2,
+      "Уточнить": 1
+    },
+    {
+      "Отказаться": 1,
+      "Предложить решение": 1,
+      "Уточнить": 2
+    },
+    {
+      "Настаивать": 1,
+      "Отказаться": 1,
+      "Предложить решение": 1,
+      "Уточнить": 1
+    },
+    {
+      "Взять паузу": 2,
+      "Отказаться": 1,
+      "Предложить решение": 1
+    },
+    {
+      "Взять паузу": 1,
+      "Отказаться": 1,
+      "Признать ошибку": 1,
+      "Уточнить": 1
+    }
+  ],
+  "version": 6
+}

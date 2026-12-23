@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "A",
+  "week": 3,
+  "event_id": 2,
+  "attempt": 1,
+  "request_sha": "f88cff2168660e1f5175da677304cdf29f52c44a8068fd442b2c817a32190f90",
+  "call": 11,
+  "state": "accepted",
+  "raw": "{\"action\": \"respect\", \"line\": \"Понимаю, давай подождем до вечера и определимся.\", \"note\": \"Важно принять отказ без давления.\"}",
+  "elapsed": 1.257,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "respect",
+    "line": "Понимаю, давай подождем до вечера и определимся.",
+    "note": "Важно принять отказ без давления."
+  }
+}

@@ -1,0 +1,20 @@
+.....................................1
+51
+......................................................73659f8b0328a9837ece895403a7795ce524f31db7aaff392c6418d06a48941c
+qwen2.5:7b-instruct -1 0e50d0516bcb3a87f41d8694f8ecccc02698de1160afbc97d368c824847b2cf5
+qwen2.5:7b-instruct 0 7c42c1fb0cd9828a0789e6c3a1373e5b6d5bebcb2deb6077967cfb75eeb08ac1
+qwen2.5:7b-instruct 1 545a7f75aaf60ffc591e671ffbcdc5c9145a23fcc387b8cdc570991c1c3eeef4
+qwen2.5:14b-instruct -1 0d49a32e5d04b06c4fcd8eb132e8d431b788eca5783f4c8273346a5d39154134
+qwen2.5:14b-instruct 0 741869a8c82e2dbbf44e73ecc0809286a3606ce38fc999408bcdc6bf847dbdc6
+qwen2.5:14b-instruct 1 9f43ae54a0c28e13d64a0a61aeb30584423b2c7db732286aecc7b38af9226ba9
+qwen2.5:7b-instruct -1 0e50d0516bcb3a87f41d8694f8ecccc02698de1160afbc97d368c824847b2cf5
+qwen2.5:7b-instruct 0 7c42c1fb0cd9828a0789e6c3a1373e5b6d5bebcb2deb6077967cfb75eeb08ac1
+qwen2.5:7b-instruct 1 545a7f75aaf60ffc591e671ffbcdc5c9145a23fcc387b8cdc570991c1c3eeef4
+qwen2.5:14b-instruct -1 0d49a32e5d04b06c4fcd8eb132e8d431b788eca5783f4c8273346a5d39154134
+qwen2.5:14b-instruct 0 741869a8c82e2dbbf44e73ecc0809286a3606ce38fc999408bcdc6bf847dbdc6
+qwen2.5:14b-instruct 1 9f43ae54a0c28e13d64a0a61aeb30584423b2c7db732286aecc7b38af9226ba9
+...
+----------------------------------------------------------------------
+Ran 94 tests in 23.606s
+
+OK

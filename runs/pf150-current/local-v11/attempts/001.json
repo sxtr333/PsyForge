@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "C",
+  "week": 1,
+  "event_id": 3,
+  "attempt": 1,
+  "request_sha": "a0dc6b1c45324141f7ded0486d8b6fc4c4a9d63c8a1b6df05e60d33270836e2f",
+  "call": 1,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"agree\",\n  \"line\": \"Давай подтвердим на следующей смене.\",\n  \"note\": \"Работа, планирование\"\n}",
+  "elapsed": 2.418,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "agree",
+    "line": "Давай подтвердим на следующей смене.",
+    "note": "Работа, планирование"
+  }
+}

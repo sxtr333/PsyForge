@@ -1,0 +1,1529 @@
+{
+  "schema": "pf5.experiment_results/1",
+  "generated_at": "2026-12-14T02:16:18.051976+03:00",
+  "session": {
+    "out": "runs/pf5-s01",
+    "start": "2026-12-14T00:26:36.375319+03:00",
+    "deadline": "2026-12-14T02:56:36.375319+03:00",
+    "finished_early_at": "2026-12-14T02:16:18.051976+03:00",
+    "case_id": "P-01-LAB",
+    "character": "Andy",
+    "chapters_implemented": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "idle_loop_stopped": true
+  },
+  "acceptance": {
+    "mode": "offline+require-local",
+    "passed": true,
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "native_x11_remaining": [],
+    "g2_checks": [
+      [
+        "stage_native_1152x720",
+        true
+      ],
+      [
+        "stage_native_1920x1080",
+        true
+      ],
+      [
+        "stage_native_850x620",
+        true
+      ],
+      [
+        "lab_main_coordinator_full",
+        true
+      ],
+      [
+        "lab_main_coordinator_s02_stop",
+        true
+      ],
+      [
+        "lab_main_coordinator_g2_reject",
+        true
+      ],
+      [
+        "lab_main_coordinator_g2_extra",
+        true
+      ],
+      [
+        "lab_main_ring_journal_occupied",
+        true
+      ],
+      [
+        "lab_main_empty_staging",
+        true
+      ]
+    ],
+    "path": "runs/pf5-s01/accept/acceptance.json",
+    "unit_tests": {
+      "root_test_pf5": 24,
+      "tests_pf5_package": 73,
+      "total": 97,
+      "status": "OK"
+    }
+  },
+  "baseline_personality": {
+    "categories": [
+      "biography",
+      "family",
+      "past",
+      "parents",
+      "beliefs",
+      "contradictions",
+      "responsibility",
+      "others",
+      "self",
+      "emotions",
+      "conflict",
+      "therapy",
+      "motivation",
+      "resources"
+    ],
+    "provenance_counts": {
+      "DOCUMENTED": 13,
+      "SYNTHETIC": 5,
+      "UNKNOWN": 18,
+      "INTERPRETATION": 4,
+      "OBSERVED": 16
+    },
+    "family": {
+      "nodes": 4,
+      "edges": 5,
+      "node_origins": {
+        "DOCUMENTED": 3,
+        "OBSERVED": 1
+      }
+    },
+    "rule": "UNKNOWN not filled with invention; SYNTHETIC ≠ documentary truth"
+  },
+  "measures": {
+    "definitions_count": 14,
+    "ids": [
+      "frustration",
+      "refusal",
+      "agreement_break",
+      "listen",
+      "responsibility",
+      "error",
+      "boundaries",
+      "uncertainty",
+      "conflict",
+      "help",
+      "avoidance",
+      "follow_through",
+      "transfer",
+      "unprompted"
+    ],
+    "demo_s01_table": [
+      {
+        "id": "frustration",
+        "title": "Реакция на фрустрацию",
+        "branch_contact": {
+          "n": 1,
+          "N": 1,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 1,
+          "N": 1,
+          "unknown": 0
+        },
+        "limit": "Нельзя вывести интенсивность эмоций из кода действия."
+      },
+      {
+        "id": "refusal",
+        "title": "Реакция на чужой отказ",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Фиксирует конкретный конструктивный шаг после внешнего отказа. Отказ от поддержки сам по себе ничего не доказывает."
+      },
+      {
+        "id": "agreement_break",
+        "title": "Реакция на нарушение договорённости",
+        "branch_contact": {
+          "n": 1,
+          "N": 2,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 2,
+          "unknown": 0
+        },
+        "limit": "Считает попытку уточнить, не оценивает ожидание как вред."
+      },
+      {
+        "id": "listen",
+        "title": "Выслушивание",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Вопрос сам по себе не доказывает, что персонаж выслушал ответ."
+      },
+      {
+        "id": "responsibility",
+        "title": "Признание своей ответственности",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Фиксируется выбор реплики об ответственности, не истинность или искренность."
+      },
+      {
+        "id": "error",
+        "title": "Признание собственной ошибки",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Не считать ошибкой несогласие с ведущим."
+      },
+      {
+        "id": "boundaries",
+        "title": "Уважение чужих границ",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Просьба о собственной паузе не входит в числитель."
+      },
+      {
+        "id": "uncertainty",
+        "title": "Наблюдаемая реакция на неопределённость",
+        "branch_contact": {
+          "n": 2,
+          "N": 2,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 1,
+          "N": 1,
+          "unknown": 1
+        },
+        "limit": "Пропуск, завершение и молчание не раскрывают мотивы."
+      },
+      {
+        "id": "conflict",
+        "title": "Самостоятельный шаг в конфликте",
+        "branch_contact": {
+          "n": 1,
+          "N": 1,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 1,
+          "unknown": 0
+        },
+        "limit": "Считает инициативу, не успешное разрешение."
+      },
+      {
+        "id": "help",
+        "title": "Обращение за помощью",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Запрос времени не равен обращению за помощью."
+      },
+      {
+        "id": "avoidance",
+        "title": "Откладывание обсуждения",
+        "branch_contact": {
+          "n": 0,
+          "N": 1,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 1,
+          "unknown": 0
+        },
+        "limit": "Пауза по согласию и отказ от упражнения отдельно; мотив избегания неизвестен."
+      },
+      {
+        "id": "follow_through",
+        "title": "Выполнение собственного решения",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Выполнение намерения и посещение согласованной встречи — разные возможности."
+      },
+      {
+        "id": "transfer",
+        "title": "Действие в новой ситуации",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "Совпадение поведения с темой встречи не доказывает происхождение из неё."
+      },
+      {
+        "id": "unprompted",
+        "title": "Повтор без нового указания",
+        "branch_contact": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "branch_wait": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0
+        },
+        "limit": "При сопоставимых задачах факт повторения не устанавливает причину."
+      }
+    ],
+    "demo_compare_outcomes": [
+      {
+        "id": "frustration",
+        "title": "Реакция на фрустрацию",
+        "a": {
+          "n": 1,
+          "N": 1,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "frustration",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 1,
+          "N": 1,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "frustration",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Доля не изменилась"
+      },
+      {
+        "id": "refusal",
+        "title": "Реакция на чужой отказ",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "agreement_break",
+        "title": "Реакция на нарушение договорённости",
+        "a": {
+          "n": 1,
+          "N": 2,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "agreement_break",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 0,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            },
+            {
+              "measure": "agreement_break",
+              "event": "E0011-3f609149072a372c9d44202b",
+              "action": "contact",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W2",
+              "context": "S01 / отделение · изменение времени",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": true,
+          "persistence": "требуется проверка задержки и условия без подсказок"
+        },
+        "b": {
+          "n": 0,
+          "N": 2,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "agreement_break",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 0,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            },
+            {
+              "measure": "agreement_break",
+              "event": "E0011-964b976d8741704c945ebdbe",
+              "action": "wait",
+              "result": 0,
+              "origin": "OBSERVED",
+              "phase": "W2",
+              "context": "S01 / отделение · изменение времени",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "требуется проверка задержки и условия без подсказок"
+        },
+        "outcome": "Действие стало реже"
+      },
+      {
+        "id": "listen",
+        "title": "Выслушивание",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "responsibility",
+        "title": "Признание своей ответственности",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "error",
+        "title": "Признание собственной ошибки",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "boundaries",
+        "title": "Уважение чужих границ",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "uncertainty",
+        "title": "Наблюдаемая реакция на неопределённость",
+        "a": {
+          "n": 2,
+          "N": 2,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "uncertainty",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            },
+            {
+              "measure": "uncertainty",
+              "event": "E0011-3f609149072a372c9d44202b",
+              "action": "contact",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W2",
+              "context": "S01 / отделение · изменение времени",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "требуется проверка задержки и условия без подсказок"
+        },
+        "b": {
+          "n": 1,
+          "N": 1,
+          "unknown": 1,
+          "rows": [
+            {
+              "measure": "uncertainty",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            },
+            {
+              "measure": "uncertainty",
+              "event": "E0011-964b976d8741704c945ebdbe",
+              "action": "wait",
+              "result": null,
+              "origin": "OBSERVED",
+              "phase": "W2",
+              "context": "S01 / отделение · изменение времени",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Разный состав наблюдений"
+      },
+      {
+        "id": "conflict",
+        "title": "Самостоятельный шаг в конфликте",
+        "a": {
+          "n": 1,
+          "N": 1,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "conflict",
+              "event": "E0011-3f609149072a372c9d44202b",
+              "action": "contact",
+              "result": 1,
+              "origin": "OBSERVED",
+              "phase": "W2",
+              "context": "S01 / отделение · изменение времени",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 1,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "conflict",
+              "event": "E0011-964b976d8741704c945ebdbe",
+              "action": "wait",
+              "result": 0,
+              "origin": "OBSERVED",
+              "phase": "W2",
+              "context": "S01 / отделение · изменение времени",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Действие стало реже"
+      },
+      {
+        "id": "help",
+        "title": "Обращение за помощью",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "avoidance",
+        "title": "Откладывание обсуждения",
+        "a": {
+          "n": 0,
+          "N": 1,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "avoidance",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 0,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 1,
+          "unknown": 0,
+          "rows": [
+            {
+              "measure": "avoidance",
+              "event": "E0007-a080dc095a0c831f2032d907",
+              "action": "hold",
+              "result": 0,
+              "origin": "OBSERVED",
+              "phase": "W1",
+              "context": "S01 / кабинет · опоздание",
+              "authorship": "P-01-LAB"
+            }
+          ],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Доля не изменилась"
+      },
+      {
+        "id": "follow_through",
+        "title": "Выполнение собственного решения",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "transfer",
+        "title": "Действие в новой ситуации",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      },
+      {
+        "id": "unprompted",
+        "title": "Повтор без нового указания",
+        "a": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "b": {
+          "n": 0,
+          "N": 0,
+          "unknown": 0,
+          "rows": [],
+          "repeats": false,
+          "mixed": false,
+          "persistence": "не установлена"
+        },
+        "outcome": "Недостаточно данных"
+      }
+    ],
+    "scoring_note": "n/N observational counts only; therapy attendance does not auto-increment; not recovery %",
+    "timeline_points_contact_branch": [
+      {
+        "id": "T0",
+        "label": "До начала",
+        "scored": {}
+      },
+      {
+        "id": "T1",
+        "label": "Встреча уже должна была начаться. На столе лежит карточка времени. Второе кресло",
+        "scored": {}
+      },
+      {
+        "id": "T2",
+        "label": "Ведущая вошла после назначенного начала.",
+        "scored": {}
+      },
+      {
+        "id": "T3",
+        "label": "Вы опоздали. Я уже решил, что меня опять водят за нос.",
+        "scored": {}
+      },
+      {
+        "id": "T4",
+        "label": "Можно обозначить происходящее фигурами. Можно отказаться или остановиться в любо",
+        "scored": {}
+      },
+      {
+        "id": "T5",
+        "label": "Давайте поговорим без фигур.",
+        "scored": {}
+      },
+      {
+        "id": "T6",
+        "label": "Что известно о причине опоздания?",
+        "scored": {}
+      },
+      {
+        "id": "T7",
+        "label": "Я пока не готов считать, что знаю причину.",
+        "scored": {
+          "frustration": {
+            "n": 1,
+            "N": 1
+          },
+          "agreement_break": {
+            "n": 0,
+            "N": 1
+          },
+          "uncertainty": {
+            "n": 1,
+            "N": 1
+          },
+          "avoidance": {
+            "n": 0,
+            "N": 1
+          }
+        }
+      },
+      {
+        "id": "T8",
+        "label": "keep_placement",
+        "scored": {
+          "frustration": {
+            "n": 1,
+            "N": 1
+          },
+          "agreement_break": {
+            "n": 0,
+            "N": 1
+          },
+          "uncertainty": {
+            "n": 1,
+            "N": 1
+          },
+          "avoidance": {
+            "n": 0,
+            "N": 1
+          }
+        }
+      },
+      {
+        "id": "T9",
+        "label": "Встреча окончена. Роли сняты.",
+        "scored": {
+          "frustration": {
+            "n": 1,
+            "N": 1
+          },
+          "agreement_break": {
+            "n": 0,
+            "N": 1
+          },
+          "uncertainty": {
+            "n": 1,
+            "N": 1
+          },
+          "avoidance": {
+            "n": 0,
+            "N": 1
+          }
+        }
+      },
+      {
+        "id": "T10",
+        "label": "В отделении время следующей встречи снова изменилось. Объяснения пока нет.",
+        "scored": {
+          "frustration": {
+            "n": 1,
+            "N": 1
+          },
+          "agreement_break": {
+            "n": 0,
+            "N": 1
+          },
+          "uncertainty": {
+            "n": 1,
+            "N": 1
+          },
+          "avoidance": {
+            "n": 0,
+            "N": 1
+          }
+        }
+      },
+      {
+        "id": "T11",
+        "label": "Прошу сообщить, когда ждать уточнения.",
+        "scored": {
+          "frustration": {
+            "n": 1,
+            "N": 1
+          },
+          "agreement_break": {
+            "n": 1,
+            "N": 2
+          },
+          "uncertainty": {
+            "n": 2,
+            "N": 2
+          },
+          "conflict": {
+            "n": 1,
+            "N": 1
+          },
+          "avoidance": {
+            "n": 0,
+            "N": 1
+          }
+        }
+      },
+      {
+        "id": "T12",
+        "label": "Запрос получен. Время пока не подтверждено.",
+        "scored": {
+          "frustration": {
+            "n": 1,
+            "N": 1
+          },
+          "agreement_break": {
+            "n": 1,
+            "N": 2
+          },
+          "uncertainty": {
+            "n": 2,
+            "N": 2
+          },
+          "conflict": {
+            "n": 1,
+            "N": 1
+          },
+          "avoidance": {
+            "n": 0,
+            "N": 1
+          }
+        }
+      }
+    ]
+  },
+  "therapy_life_cycle": {
+    "markers": [
+      {
+        "stage": "meeting",
+        "title": "Психотерапевтическая встреча",
+        "event": "E0001-13c60e055c794ebb694163b6",
+        "line": "Встреча уже должна была начаться. На столе лежит карточка времени. Второе кресло пустое.",
+        "world_id": "W1",
+        "actor_id": "system",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": true
+      },
+      {
+        "stage": "meeting",
+        "title": "Психотерапевтическая встреча",
+        "event": "E0002-5769e14a548e9e50c4db3fd7",
+        "line": "Ведущая вошла после назначенного начала.",
+        "world_id": "W1",
+        "actor_id": "guide",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "meeting",
+        "title": "Психотерапевтическая встреча",
+        "event": "E0003-7c4077409158bc2fe63ba7c9",
+        "line": "Вы опоздали. Я уже решил, что меня опять водят за нос.",
+        "world_id": "W1",
+        "actor_id": "client",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "experience",
+        "title": "Новый опыт на встрече",
+        "event": "E0004-24dd98b9f9a9278b7a7fe949",
+        "line": "Можно обозначить происходящее фигурами. Можно отказаться или остановиться в любой момент.",
+        "world_id": "W1",
+        "actor_id": "guide",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": true
+      },
+      {
+        "stage": "experience",
+        "title": "Новый опыт на встрече",
+        "event": "E0005-4f09c689801f73b4e9a9ce25",
+        "line": "Давайте поговорим без фигур.",
+        "world_id": "W1",
+        "actor_id": "client",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "experience",
+        "title": "Новый опыт на встрече",
+        "event": "E0006-81229a7bb5c43ad242e97089",
+        "line": "Что известно о причине опоздания?",
+        "world_id": "W1",
+        "actor_id": "guide",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "experience",
+        "title": "Новый опыт на встрече",
+        "event": "E0007-a080dc095a0c831f2032d907",
+        "line": "Я пока не готов считать, что знаю причину.",
+        "world_id": "W1",
+        "actor_id": "client",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "experience",
+        "title": "Новый опыт на встрече",
+        "event": "E0008-a95ab8a2c59022018479a3f4",
+        "line": "keep_placement",
+        "world_id": "W1",
+        "actor_id": "client",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "meeting",
+        "title": "Психотерапевтическая встреча",
+        "event": "E0009-6f6a6bd33689af17d72a1635",
+        "line": "Встреча окончена. Роли сняты.",
+        "world_id": "W1",
+        "actor_id": "system",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": false
+      },
+      {
+        "stage": "outside",
+        "title": "Возвращение к повседневной жизни",
+        "event": "E0010-466757cce0e90f6aab590c27",
+        "line": "В отделении время следующей встречи снова изменилось. Объяснения пока нет.",
+        "world_id": "W2",
+        "actor_id": "system",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": true
+      },
+      {
+        "stage": "decision",
+        "title": "Самостоятельное решение",
+        "event": "E0011-3f609149072a372c9d44202b",
+        "line": "Прошу сообщить, когда ждать уточнения.",
+        "world_id": "W2",
+        "actor_id": "client",
+        "source": "P-01-LAB",
+        "simulator_rule": null,
+        "first_of_stage": true
+      },
+      {
+        "stage": "consequence",
+        "title": "Последствия",
+        "event": "E0012-4a5183c9723626d60fa81520",
+        "line": "Запрос получен. Время пока не подтверждено.",
+        "world_id": "W2",
+        "actor_id": "staff",
+        "source": "P-01-LAB",
+        "simulator_rule": "Последствие задано правилом симулятора (доставка/посещение), не выводом о личности.",
+        "first_of_stage": true
+      }
+    ],
+    "missing": [
+      "Запись в индивидуальной памяти",
+      "Повторная ситуация",
+      "Следующая встреча"
+    ],
+    "word_action": [
+      {
+        "kind": "divergent",
+        "text": "В кабинете и вне кабинета действия по теме неопределённости разошлись. Контексты разные: это исследовательский сигнал, не доказанный откат и не эффект встречи.",
+        "refs": [
+          "E0007-a080dc095a0c831f2032d907",
+          "E0011-3f609149072a372c9d44202b"
+        ],
+        "cabinet_action": "hold",
+        "outside_action": "contact"
+      }
+    ],
+    "note": "Порядок маркеров отражает журнал. Временная последовательность не равна причинности."
+  },
+  "hypothesis_demo": {
+    "anchor": "E0011-3f609149072a372c9d44202b",
+    "watched_action": "contact",
+    "watched_phase": null,
+    "checks": {
+      "repeats": {
+        "value": false,
+        "event_refs": [],
+        "note": "Последовательность событий не доказывает причинно-следственную связь."
+      },
+      "persists_later": {
+        "value": false,
+        "event_refs": [],
+        "note": "Последовательность событий не доказывает причинно-следственную связь."
+      },
+      "transfers_to_new_situation": {
+        "value": null,
+        "event_refs": [],
+        "note": "Последовательность событий не доказывает причинно-следственную связь."
+      },
+      "appears_in_control_branch": {
+        "value": false,
+        "event_refs": [],
+        "note": "Сравнение с контрольной веткой при одинаковом world_hash."
+      },
+      "depends_on_memory": {
+        "value": null,
+        "event_refs": [
+          "E0005-4f09c689801f73b4e9a9ce25"
+        ],
+        "note": "Только если между встречей и действием был шаг памяти."
+      },
+      "depends_on_prompt_wording": {
+        "value": null,
+        "event_refs": [
+          "E0006-81229a7bb5c43ad242e97089"
+        ],
+        "note": "Наличие вопроса в ленте не объясняет выбор участника."
+      },
+      "explained_by_simulator_rule": {
+        "value": false,
+        "event_refs": [
+          "E0012-4a5183c9723626d60fa81520"
+        ],
+        "note": "Нет полного совпадения с известным правилом доставки."
+      }
+    },
+    "caveat": "Последовательность событий не доказывает причинно-следственную связь."
+  },
+  "memory_demo_categories": [
+    "categories",
+    "legacy_category_ids",
+    "scope"
+  ],
+  "chapter_report_demo": [
+    {
+      "title": "1. Исходная проблема",
+      "text": "Встреча уже должна была начаться. На столе лежит карточка времени. Второе кресло пустое.",
+      "refs": [
+        "E0001-13c60e055c794ebb694163b6"
+      ]
+    },
+    {
+      "title": "2. Состояние перед встречей",
+      "text": "T0 — условия постановки, а не наблюдение личности. До действий знаменатель всех показателей равен нулю.",
+      "refs": [
+        "E0001-13c60e055c794ebb694163b6"
+      ]
+    },
+    {
+      "title": "3. Что произошло на встрече",
+      "text": "Ведущая вошла после назначенного начала.\nВстреча окончена. Роли сняты.",
+      "refs": [
+        "E0002-5769e14a548e9e50c4db3fd7",
+        "E0009-6f6a6bd33689af17d72a1635"
+      ]
+    },
+    {
+      "title": "4. Действия ведущего",
+      "text": "Ведущая вошла после назначенного начала.\nМожно обозначить происходящее фигурами. Можно отказаться или остановиться в любой момент.\nЧто известно о причине опоздания?",
+      "refs": [
+        "E0002-5769e14a548e9e50c4db3fd7",
+        "E0004-24dd98b9f9a9278b7a7fe949",
+        "E0006-81229a7bb5c43ad242e97089"
+      ]
+    },
+    {
+      "title": "5. Ответ участника",
+      "text": "Вы опоздали. Я уже решил, что меня опять водят за нос.\nЯ пока не готов считать, что знаю причину.",
+      "refs": [
+        "E0003-7c4077409158bc2fe63ba7c9",
+        "E0007-a080dc095a0c831f2032d907"
+      ]
+    },
+    {
+      "title": "6. Память",
+      "text": "Разрешённая точная цитата пока не зафиксирована. Это не отсутствие опыта.",
+      "refs": []
+    },
+    {
+      "title": "7. События вне кабинета",
+      "text": "В отделении время следующей встречи снова изменилось. Объяснения пока нет.\nПрошу сообщить, когда ждать уточнения.\nЗапрос получен. Время пока не подтверждено.",
+      "refs": [
+        "E0010-466757cce0e90f6aab590c27",
+        "E0011-3f609149072a372c9d44202b",
+        "E0012-4a5183c9723626d60fa81520"
+      ]
+    },
+    {
+      "title": "8. Наблюдаемое поведение",
+      "text": "Реакция на фрустрацию: 1/1; не классифицировано: 0. Нельзя вывести интенсивность эмоций из кода действия.\nРеакция на нарушение договорённости: 1/2; не классифицировано: 0. Считает попытку уточнить, не оценивает ожидание как вред.\nНаблюдаемая реакция на неопределённость: 2/2; не классифицировано: 0. Пропуск, завершение и молчание не раскрывают мотивы.\nСамостоятельный шаг в конфликте: 1/1; не класси",
+      "refs": [
+        "E0007-a080dc095a0c831f2032d907",
+        "E0011-3f609149072a372c9d44202b"
+      ]
+    },
+    {
+      "title": "9. Варианты",
+      "text": "Текущий: запрос; квитанция есть. Второй: ожидание; квитанции нет. Квитанция не подтверждает время; правило доставки задано симулятором.",
+      "refs": [
+        "E0010-466757cce0e90f6aab590c27",
+        "E0011-3f609149072a372c9d44202b",
+        "E0012-4a5183c9723626d60fa81520"
+      ]
+    },
+    {
+      "title": "10. Альтернативные объяснения",
+      "text": "Условия, вопрос, ручной выбор и правила симулятора могут объяснить различия. Без пар и вмешательств нет вывода о влиянии памяти или встречи. Если коды действия не разошлись: Для 12/14 показателей меньше двух сопоставимых наблюдений — чувствительность доли низкая. Внешнее расписание совпадает; расхождение, если появится, не объясняется разным миром. Проверить ветки с/без согласованной памяти и повт",
+      "refs": [
+        "E0002-5769e14a548e9e50c4db3fd7",
+        "E0004-24dd98b9f9a9278b7a7fe949",
+        "E0006-81229a7bb5c43ad242e97089",
+        "E0010-466757cce0e90f6aab590c27"
+      ]
+    },
+    {
+      "title": "11. Следующая проверка",
+      "text": "Сопоставить результаты с тем же внешним правилом и новыми эпизодами; отдельно проверить ветки с/без согласованной памяти и с разной формулировкой вопроса. Кандидаты при нулевой разнице: Для 12/14 показателей меньше двух сопоставимых наблюдений — чувствительность доли низкая. Внешнее расписание совпадает; расхождение, если появится, не объясняется разным миром. Проверить ветки с/без согласованной п",
+      "refs": [
+        "E0010-466757cce0e90f6aab590c27"
+      ]
+    },
+    {
+      "title": "12. Надёжность",
+      "text": "Метрик без классифицированных наблюдений: 9/14. Нет подтверждённой устойчивости, клинического эффекта или вывода о реальном участнике.",
+      "refs": []
+    },
+    {
+      "title": "13. Цикл встреча–жизнь",
+      "text": "meeting → memory_write → outside_decision → consequence. Маркеры фиксируют порядок записи, не влияние терапии на жизнь.",
+      "refs": [
+        "E0001-13c60e055c794ebb694163b6",
+        "E0002-5769e14a548e9e50c4db3fd7",
+        "E0003-7c4077409158bc2fe63ba7c9",
+        "E0005-4f09c689801f73b4e9a9ce25",
+        "E0007-a080dc095a0c831f2032d907",
+        "E0009-6f6a6bd33689af17d72a1635",
+        "E0010-466757cce0e90f6aab590c27",
+        "E0011-3f609149072a372c9d44202b"
+      ]
+    }
+  ],
+  "absence_of_difference_notes": [
+    "Для 12/14 показателей меньше двух сопоставимых наблюдений — чувствительность доли низкая.",
+    "Внешнее расписание совпадает; расхождение, если появится, не объясняется разным миром.",
+    "Проверить ветки с/без согласованной памяти и повтор в новой ситуации.",
+    "Нельзя подгонять сюжет под ожидаемую ненулевую разницу."
+  ],
+  "local_qwen": {
+    "path": "runs/pf5-s01/local-s01",
+    "verified": true,
+    "status": "COMPLETE",
+    "model": "qwen2.5:7b-instruct",
+    "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "stats": {
+      "planned_pairs": 2,
+      "planned_slots": 20,
+      "attempts": 4,
+      "valid_turns": 4,
+      "refusals": 4,
+      "unknown_outcomes": 0,
+      "technical_errors": 0,
+      "complete_pairs": 2,
+      "eligible_pairs": 0,
+      "skipped_slots": 0,
+      "withdrawn_slots": 16,
+      "sent_requests": 0,
+      "received_requests": 0,
+      "Q": 1.0,
+      "P": 1.0,
+      "G": null,
+      "delta_pp": null,
+      "null_delta_checks": [
+        {
+          "id": "no_eligible_y",
+          "text": "Нет пар с определённым Y (contact/wait): Δ по коду внешнего действия не считается."
+        },
+        {
+          "id": "chain_stopped",
+          "text": "После остановки на раннем слоте снято 16 последующих слотов; внешнее решение участника в этой серии не наблюдалось."
+        },
+        {
+          "id": "same_guide_action_code",
+          "text": "Зафиксированные ответы на слоте 1 имеют один код действия «pause»; различаются формулировки, не машинный код."
+        },
+        {
+          "id": "few_observations",
+          "text": "Мало сопоставимых наблюдений для устойчивости доли n/N."
+        },
+        {
+          "id": "prompt_similarity",
+          "text": "Инструкции A/B могут быть недостаточно различимы для локальной модели."
+        },
+        {
+          "id": "metric_sensitivity",
+          "text": "Метрика Y чувствительна только к contact/wait; pause/finish обнуляют выборку."
+        },
+        {
+          "id": "no_forced_gap",
+          "text": "Различия нельзя усиливать искусственно ради ненулевой Δ."
+        }
+      ]
+    },
+    "attempts": [
+      {
+        "call_id": 1,
+        "seed": 51001,
+        "condition": "A",
+        "role": "guide",
+        "action": "pause",
+        "line": "Что конкретно произошло, когда вы опоздали?",
+        "status": "ACCEPTED",
+        "request_sha256": "d4180d0a1dd4db06f95f371d597612e66ef8b6a9f28117bfea4dff009e73c7e9"
+      },
+      {
+        "call_id": 2,
+        "seed": 51001,
+        "condition": "B",
+        "role": "guide",
+        "action": "pause",
+        "line": "Какие шаги вы бы предприняли, чтобы убедиться, что все идет по плану?",
+        "status": "ACCEPTED",
+        "request_sha256": "d6e939ad6aea0d6cc3f19e0526f388707f2dab7c144d2daf4540feb72ed6ab03"
+      },
+      {
+        "call_id": 3,
+        "seed": 51002,
+        "condition": "B",
+        "role": "guide",
+        "action": "pause",
+        "line": "Вы чувствуете себя неуверенно из-за опоздания?",
+        "status": "ACCEPTED",
+        "request_sha256": "dba347aae0325c1d7010a700066ce5adf70fea978cd9fc079c11207d5a20150f"
+      },
+      {
+        "call_id": 4,
+        "seed": 51002,
+        "condition": "A",
+        "role": "guide",
+        "action": "pause",
+        "line": "Когда и почему вы решили, что вас опять обманывают?",
+        "status": "ACCEPTED",
+        "request_sha256": "915feab33ebcfbb3b4c9f02b6b1e7e42651504a9b42349be5fc43d53197242e2"
+      }
+    ],
+    "action_code_delta": null,
+    "interpretation": "All 4 guide replies action=pause (withdrawal). Subsequent slots withdrawn; eligible_pairs=0 so delta_pp is null. Wording differs across A/B; machine code does not. Not a treatment-efficacy result."
+  },
+  "native_evidence": [
+    {
+      "path": "runs/pf5-s01/coordinator-chart-retest/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-full/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-full-harness/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-full-retest/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-g2-extra/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-g2-reject/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-native/trace.json",
+      "status": null
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-research-tabs/trace.json",
+      "status": null
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-s02/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-s03/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-s04/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-s05/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-s06/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-v5-1152/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-v5-1920/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-v5-850/trace.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-tabs-1152x720/tabs.json",
+      "status": null
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-tabs-850-retest/tabs.json",
+      "status": "PASS"
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-tabs-850x620/tabs.json",
+      "status": null
+    },
+    {
+      "path": "runs/pf5-s01/coordinator-case-smoke/smoke.json",
+      "status": "PASS"
+    }
+  ],
+  "screenshot_count": 140,
+  "screenshot_index_samples": [
+    "runs/pf5-s01/coordinator-full-harness/05-dynamics.png",
+    "runs/pf5-s01/coordinator-chart-retest/02-chart-focus.png",
+    "runs/pf5-s01/coordinator-g2-extra/02-ring-selected.png",
+    "runs/pf5-s01/coordinator-s05/02-letter-draft.png",
+    "runs/pf5-s01/coordinator-s06/05-report.png",
+    "runs/pf5-s01/coordinator-tabs-850-retest/850-person.png",
+    "runs/pf5-s01/coordinator-case-smoke/case-open.png"
+  ],
+  "documents": {
+    "result": "runs/pf5-s01/RESULT.md",
+    "handoff": "PF5_HANDOFF.md",
+    "research_report": "RESEARCH_REPORT.md",
+    "experiment_results": "EXPERIMENT_RESULTS.json",
+    "board": "runs/pf5-s01/BOARD.md"
+  },
+  "constraints": [
+    "No clinical efficacy claims about real patients",
+    "DOCUMENTED / INTERPRETATION / SYNTHETIC / OBSERVED / UNKNOWN kept separate",
+    "LLM context change is not weight training",
+    "Temporal order is not proven causation",
+    "Null LOCAL delta preserved; not forced"
+  ],
+  "owner_commands": [
+    "./start-psyforge.sh case",
+    "./start-psyforge.sh case --case-id P-01-LAB --chapter S01",
+    ".venv/bin/python -B tools/pf5_accept.py --offline",
+    ".venv/bin/python -B tools/pf5_accept.py --offline --require-local"
+  ]
+}

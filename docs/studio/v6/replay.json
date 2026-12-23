@@ -1,0 +1,10 @@
+{
+  "events": 96,
+  "recordings": 3,
+  "same_code": true,
+  "reproduced": true,
+  "model": "qwen2.5:14b-instruct",
+  "unique_draws": 441,
+  "replays": 688,
+  "generated": 0
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "B",
+  "week": 3,
+  "event_id": 2,
+  "attempt": 1,
+  "request_sha": "fb4e51df607cde7adc8e7a85021997a07e91cf509a383ae730d7d80c43a6d0c1",
+  "call": 35,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"listen\",\n  \"line\": \"Погоди, скажи всё, что нужно.\",\n  \"note\": \"Слушаю и жду полной информации перед действием.\"\n}",
+  "elapsed": 1.235,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Погоди, скажи всё, что нужно.",
+    "note": "Слушаю и жду полной информации перед действием."
+  }
+}

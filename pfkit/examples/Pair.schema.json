@@ -1,0 +1,353 @@
+{
+  "$defs": {
+    "Case": {
+      "additionalProperties": false,
+      "properties": {
+        "case_id": {
+          "maxLength": 110,
+          "minLength": 1,
+          "title": "Case Id",
+          "type": "string"
+        },
+        "seed": {
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "mother_busy": {
+          "enum": [
+            "18:00",
+            "19:00",
+            "20:00",
+            "21:00"
+          ],
+          "title": "Mother Busy",
+          "type": "string"
+        },
+        "brother_busy": {
+          "enum": [
+            "18:00",
+            "19:00",
+            "20:00",
+            "21:00"
+          ],
+          "title": "Brother Busy",
+          "type": "string"
+        },
+        "start": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "$ref": "#/$defs/Pose"
+            },
+            {
+              "$ref": "#/$defs/Pose"
+            },
+            {
+              "$ref": "#/$defs/Pose"
+            }
+          ],
+          "title": "Start",
+          "type": "array"
+        }
+      },
+      "required": [
+        "case_id",
+        "seed",
+        "mother_busy",
+        "brother_busy",
+        "start"
+      ],
+      "title": "Case",
+      "type": "object"
+    },
+    "Decision": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "enum": [
+            "say",
+            "ask",
+            "offer",
+            "disclose",
+            "accept",
+            "reject",
+            "pass"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "slot": {
+          "anyOf": [
+            {
+              "enum": [
+                "18:00",
+                "19:00",
+                "20:00",
+                "21:00"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slot"
+        },
+        "line": {
+          "maxLength": 110,
+          "minLength": 1,
+          "title": "Line",
+          "type": "string"
+        },
+        "mood": {
+          "enum": [
+            "ожидание",
+            "тревога",
+            "напряжение",
+            "интерес",
+            "удивление",
+            "радость",
+            "спокойствие"
+          ],
+          "title": "Mood",
+          "type": "string"
+        },
+        "dx": {
+          "maximum": 0.6,
+          "minimum": -0.6,
+          "title": "Dx",
+          "type": "number"
+        },
+        "dz": {
+          "maximum": 0.6,
+          "minimum": -0.6,
+          "title": "Dz",
+          "type": "number"
+        },
+        "yaw": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Yaw",
+          "type": "number"
+        }
+      },
+      "required": [
+        "action",
+        "slot",
+        "line",
+        "mood",
+        "dx",
+        "dz",
+        "yaw"
+      ],
+      "title": "Decision",
+      "type": "object"
+    },
+    "Pose": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "maximum": 3,
+          "minimum": -3,
+          "title": "X",
+          "type": "number"
+        },
+        "z": {
+          "maximum": 1.5,
+          "minimum": -2,
+          "title": "Z",
+          "type": "number"
+        },
+        "yaw": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Yaw",
+          "type": "number"
+        },
+        "mood": {
+          "enum": [
+            "ожидание",
+            "тревога",
+            "напряжение",
+            "интерес",
+            "удивление",
+            "радость",
+            "спокойствие"
+          ],
+          "title": "Mood",
+          "type": "string"
+        }
+      },
+      "required": [
+        "x",
+        "z",
+        "yaw",
+        "mood"
+      ],
+      "title": "Pose",
+      "type": "object"
+    },
+    "Public": {
+      "additionalProperties": false,
+      "properties": {
+        "tick": {
+          "maximum": 9,
+          "minimum": 0,
+          "title": "Tick",
+          "type": "integer"
+        },
+        "actor": {
+          "enum": [
+            "mother",
+            "self",
+            "brother",
+            "client",
+            "psych"
+          ],
+          "title": "Actor",
+          "type": "string"
+        },
+        "action": {
+          "enum": [
+            "say",
+            "ask",
+            "offer",
+            "disclose",
+            "accept",
+            "reject",
+            "pass"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "slot": {
+          "anyOf": [
+            {
+              "enum": [
+                "18:00",
+                "19:00",
+                "20:00",
+                "21:00"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slot"
+        },
+        "line": {
+          "maxLength": 110,
+          "minLength": 1,
+          "title": "Line",
+          "type": "string"
+        },
+        "poses": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "$ref": "#/$defs/Pose"
+            },
+            {
+              "$ref": "#/$defs/Pose"
+            },
+            {
+              "$ref": "#/$defs/Pose"
+            }
+          ],
+          "title": "Poses",
+          "type": "array"
+        }
+      },
+      "required": [
+        "tick",
+        "actor",
+        "action",
+        "slot",
+        "line",
+        "poses"
+      ],
+      "title": "Public",
+      "type": "object"
+    },
+    "Record": {
+      "additionalProperties": false,
+      "properties": {
+        "branch": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "title": "Branch",
+          "type": "string"
+        },
+        "public": {
+          "$ref": "#/$defs/Public"
+        },
+        "raw": {
+          "$ref": "#/$defs/Decision"
+        },
+        "source": {
+          "enum": [
+            "intro",
+            "mock",
+            "ollama",
+            "deepseek",
+            "fallback"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "flags": {
+          "default": [],
+          "items": {
+            "maxLength": 110,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "branch",
+        "public",
+        "raw",
+        "source"
+      ],
+      "title": "Record",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "case": {
+      "$ref": "#/$defs/Case"
+    },
+    "a": {
+      "items": {
+        "$ref": "#/$defs/Record"
+      },
+      "title": "A",
+      "type": "array"
+    },
+    "b": {
+      "items": {
+        "$ref": "#/$defs/Record"
+      },
+      "title": "B",
+      "type": "array"
+    }
+  },
+  "required": [
+    "case",
+    "a",
+    "b"
+  ],
+  "title": "Pair",
+  "type": "object"
+}

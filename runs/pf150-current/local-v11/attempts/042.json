@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "C",
+  "week": 2,
+  "event_id": 0,
+  "attempt": 1,
+  "request_sha": "1f97969204e2f8a91db15ff4d243c5c79fbe5ab117235a8147bc472724717cf3",
+  "call": 42,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"listen\",\n  \"line\": \"Конечно, расскажи всё, что у тебя на душе.\",\n  \"note\": \"Ремонтная беседа, слушание\"\n}",
+  "elapsed": 1.256,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Конечно, расскажи всё, что у тебя на душе.",
+    "note": "Ремонтная беседа, слушание"
+  }
+}

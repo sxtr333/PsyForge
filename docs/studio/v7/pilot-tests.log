@@ -1,0 +1,20 @@
+test_only_training_affects_proposal (tests.test_studio_discovery.DiscoveryTests.test_only_training_affects_proposal) ... ok
+test_paired_frozen_and_replay (tests.test_studio_discovery.DiscoveryTests.test_paired_frozen_and_replay) ... ok
+test_recurrences_and_neutral_ties (tests.test_studio_discovery.DiscoveryTests.test_recurrences_and_neutral_ties) ... ok
+test_replication_is_strict (tests.test_studio_discovery.DiscoveryTests.test_replication_is_strict) ... ok
+test_two_cycles_and_no_reuse (tests.test_studio_discovery.DiscoveryTests.test_two_cycles_and_no_reuse) ... ok
+test_autonomous_and_matched (tests.test_studio_agents.AgentTests.test_autonomous_and_matched) ... ok
+test_bad_cache_and_malformed_answer (tests.test_studio_agents.AgentTests.test_bad_cache_and_malformed_answer) ... ok
+test_blind_alignment (tests.test_studio_agents.AgentTests.test_blind_alignment) ... ok
+test_control_and_retrieval (tests.test_studio_agents.AgentTests.test_control_and_retrieval) ... ok
+test_interruption_overrides_code (tests.test_studio_agents.AgentTests.test_interruption_overrides_code) ... ok
+test_missing_draw_never_calls_model (tests.test_studio_agents.AgentTests.test_missing_draw_never_calls_model) ... ok
+test_no_future_and_no_private_views (tests.test_studio_agents.AgentTests.test_no_future_and_no_private_views) ... ok
+test_pause_resume_and_digest_lock (tests.test_studio_agents.AgentTests.test_pause_resume_and_digest_lock) ... ok
+test_second_turn_and_reconsideration (tests.test_studio_agents.AgentTests.test_second_turn_and_reconsideration) ... ok
+test_study_roundtrip_without_network (tests.test_studio_agents.AgentTests.test_study_roundtrip_without_network) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 20.890s
+
+OK

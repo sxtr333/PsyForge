@@ -1,0 +1,1124 @@
+{
+  "id": "d83dc5e501784de5819d2d71ee14737f",
+  "date": "2026-12-15T13:08:55+03:00",
+  "version": 5,
+  "params": {
+    "seed": 74000,
+    "count": 60,
+    "repeats": 10,
+    "variant": 0,
+    "endpoint": "demands",
+    "window": "после",
+    "baseline": 10,
+    "followup": 14,
+    "cadence": 3,
+    "order": "discover"
+  },
+  "sources": {
+    "model.py": "6cedb617c91a5ef2f379e9e5ed2e51f2e32a5eb80995fb4c0338701501decd42",
+    "life.py": "a460803f0f0f5f8bd59678997fa2e06df03a7fc170da7cdd0a4ce025dd571b70",
+    "protocols.py": "900bdf453592b0c009f7fbe8eddf099ffa24daa0e4241322cd15e5a1f455a05c",
+    "protocols_base.py": "e076dcec67bba8ad97bb254104e5f95fe13fda426268d72b03f2f408d8bd498b",
+    "space.py": "a6065c26b96e543a9c3a0adca7539c81cfdf0dd59af4752960141d1e36e4d12c",
+    "blind.py": "431af54c10d4e05aa242c123f816eeeaf7b9fb92112a6a8858bafb929efe4525",
+    "studies.py": "e985241497942577c9a75a34d26277be61589f40b3dde3977eab410217ad17e0",
+    "discovery.py": "b0e412e7119bb2a332b73c263fec756603d99ce70b40f582084d44478dd9e7f9",
+    "patterns.py": "f0e4e5db796eb9bca5c3f850fca77c46130acd3643946745b24b9d91750ffadb",
+    "field.py": "1abc1c4c4f482071ed4a349418911ee48b093635bbf65dadb393f506ffeeac74",
+    "document.json": "e79211afaab78945c5a3fc62d3bd3fb25110ca904dc7b87b10ca5de864005ac0"
+  },
+  "discovery": {
+    "plan": {
+      "cycle": 1,
+      "prior": null,
+      "training": {
+        "profiles": [
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": -0.033333
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": 0.00303
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 223,
+              "returned": 67,
+              "retained": 91,
+              "other": 65,
+              "after": 83,
+              "after_returns": 26,
+              "example": {
+                "seed": 74000,
+                "sequence": [
+                  {
+                    "episode": 12,
+                    "action": "Уйти",
+                    "load": 43
+                  },
+                  {
+                    "episode": 18,
+                    "action": "Настаивать",
+                    "load": 11
+                  },
+                  {
+                    "episode": 25,
+                    "action": "Уйти",
+                    "load": 33
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": 0
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 196,
+              "returned": 73,
+              "retained": 93,
+              "other": 30,
+              "after": 67,
+              "after_returns": 28,
+              "example": {
+                "seed": 74000,
+                "sequence": [
+                  {
+                    "episode": 12,
+                    "action": "Уйти",
+                    "load": 43
+                  },
+                  {
+                    "episode": 18,
+                    "action": "Настаивать",
+                    "load": 11
+                  },
+                  {
+                    "episode": 25,
+                    "action": "Уйти",
+                    "load": 33
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": -0.009091
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 200,
+              "returned": 75,
+              "retained": 92,
+              "other": 33,
+              "after": 69,
+              "after_returns": 29,
+              "example": {
+                "seed": 74000,
+                "sequence": [
+                  {
+                    "episode": 12,
+                    "action": "Уйти",
+                    "load": 43
+                  },
+                  {
+                    "episode": 18,
+                    "action": "Настаивать",
+                    "load": 11
+                  },
+                  {
+                    "episode": 25,
+                    "action": "Уйти",
+                    "load": 33
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": -0.033333
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": 0.012121
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 224,
+              "returned": 68,
+              "retained": 90,
+              "other": 66,
+              "after": 85,
+              "after_returns": 26,
+              "example": {
+                "seed": 74000,
+                "sequence": [
+                  {
+                    "episode": 12,
+                    "action": "Уйти",
+                    "load": 43
+                  },
+                  {
+                    "episode": 18,
+                    "action": "Настаивать",
+                    "load": 11
+                  },
+                  {
+                    "episode": 25,
+                    "action": "Уйти",
+                    "load": 33
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": 0
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 196,
+              "returned": 73,
+              "retained": 93,
+              "other": 30,
+              "after": 67,
+              "after_returns": 28,
+              "example": {
+                "seed": 74000,
+                "sequence": [
+                  {
+                    "episode": 12,
+                    "action": "Уйти",
+                    "load": 43
+                  },
+                  {
+                    "episode": 18,
+                    "action": "Настаивать",
+                    "load": 11
+                  },
+                  {
+                    "episode": 25,
+                    "action": "Уйти",
+                    "load": 33
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0.033333
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": 0.033333
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 206,
+              "returned": 85,
+              "retained": 87,
+              "other": 34,
+              "after": 74,
+              "after_returns": 34,
+              "example": {
+                "seed": 74000,
+                "sequence": [
+                  {
+                    "episode": 12,
+                    "action": "Уйти",
+                    "load": 43
+                  },
+                  {
+                    "episode": 18,
+                    "action": "Настаивать",
+                    "load": 11
+                  },
+                  {
+                    "episode": 25,
+                    "action": "Уйти",
+                    "load": 33
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "proposal": [
+          0,
+          2
+        ],
+        "ties": [
+          2,
+          1
+        ],
+        "training_control": {
+          "triples": 360,
+          "changed": 196,
+          "returned": 73,
+          "retained": 93,
+          "other": 30,
+          "after": 67,
+          "after_returns": 28,
+          "example": {
+            "seed": 74000,
+            "sequence": [
+              {
+                "episode": 12,
+                "action": "Уйти",
+                "load": 43
+              },
+              {
+                "episode": 18,
+                "action": "Настаивать",
+                "load": 11
+              },
+              {
+                "episode": 25,
+                "action": "Уйти",
+                "load": 33
+              }
+            ]
+          }
+        },
+        "combination": {
+          "triples": 360,
+          "changed": 204,
+          "returned": 78,
+          "retained": 90,
+          "other": 36,
+          "after": 73,
+          "after_returns": 30,
+          "example": {
+            "seed": 74000,
+            "sequence": [
+              {
+                "episode": 12,
+                "action": "Уйти",
+                "load": 43
+              },
+              {
+                "episode": 18,
+                "action": "Настаивать",
+                "load": 11
+              },
+              {
+                "episode": 25,
+                "action": "Уйти",
+                "load": 33
+              }
+            ]
+          }
+        }
+      },
+      "candidate": [
+        0,
+        2
+      ],
+      "config": {
+        "seed": 74000,
+        "count": 60,
+        "repeats": 10,
+        "variant": 0,
+        "endpoint": "demands",
+        "window": "после",
+        "baseline": 10,
+        "followup": 14,
+        "cadence": 3,
+        "order": "discover"
+      },
+      "model_digest": null,
+      "engine": "5c0c8ee1845680348de85e402f50ab79e93272262b3378d18d10bc879cdb9ec8",
+      "records": "01249e31cdf876346adbb420d64e775e554932af3f074d34b0c9e08ddf7c50f4",
+      "rule": "early-late-v1"
+    },
+    "commitment": "e4cb190cf808810749a8e7012a072b8a09ce535c7961fc1efbb337efeda8b45f"
+  },
+  "directions": [
+    {
+      "higher": 1,
+      "equal": 7,
+      "lower": 2
+    },
+    {
+      "higher": 1,
+      "equal": 9,
+      "lower": 0
+    },
+    {
+      "higher": 1,
+      "equal": 9,
+      "lower": 0
+    },
+    {
+      "higher": 1,
+      "equal": 7,
+      "lower": 2
+    },
+    {
+      "higher": 1,
+      "equal": 9,
+      "lower": 0
+    },
+    {
+      "higher": 2,
+      "equal": 8,
+      "lower": 0
+    },
+    {
+      "higher": 0,
+      "equal": 10,
+      "lower": 0
+    },
+    {
+      "higher": 1,
+      "equal": 9,
+      "lower": 0
+    }
+  ],
+  "model": null,
+  "model_digest": null,
+  "unique_draws": 0,
+  "stops": {},
+  "casts": {},
+  "strata": null,
+  "training_scores": [
+    47,
+    46,
+    46,
+    47,
+    46,
+    44
+  ],
+  "techniques": {
+    "0": 480,
+    "1": 400,
+    "2": 520,
+    "3": 360,
+    "4": 360,
+    "5": 400
+  },
+  "methods": [
+    "Расстановка",
+    "Психодинамическая",
+    "КПТ",
+    "Гештальт",
+    "Схема-терапия",
+    "ДПТ",
+    "Комбинация",
+    "Без терапии"
+  ],
+  "training": [
+    {
+      "Уточнить": 24,
+      "Настаивать": 237,
+      "Уйти": 259,
+      "Взять паузу": 80
+    },
+    {
+      "Уточнить": 19,
+      "Настаивать": 236,
+      "Уйти": 319,
+      "Взять паузу": 26
+    },
+    {
+      "Уточнить": 23,
+      "Настаивать": 233,
+      "Уйти": 318,
+      "Взять паузу": 26
+    },
+    {
+      "Уточнить": 22,
+      "Настаивать": 240,
+      "Уйти": 265,
+      "Взять паузу": 73
+    },
+    {
+      "Уточнить": 19,
+      "Настаивать": 236,
+      "Уйти": 319,
+      "Взять паузу": 26
+    },
+    {
+      "Уточнить": 22,
+      "Настаивать": 246,
+      "Уйти": 305,
+      "Взять паузу": 27
+    },
+    {
+      "Уточнить": 22,
+      "Настаивать": 241,
+      "Уйти": 310,
+      "Взять паузу": 27
+    },
+    {
+      "Уточнить": 19,
+      "Настаивать": 236,
+      "Уйти": 319,
+      "Взять паузу": 26
+    }
+  ],
+  "validation": [
+    {
+      "Настаивать": 231,
+      "Уточнить": 24,
+      "Уйти": 267,
+      "Взять паузу": 78
+    },
+    {
+      "Настаивать": 234,
+      "Уточнить": 23,
+      "Уйти": 295,
+      "Взять паузу": 48
+    },
+    {
+      "Настаивать": 234,
+      "Уточнить": 30,
+      "Уйти": 288,
+      "Взять паузу": 48
+    },
+    {
+      "Настаивать": 232,
+      "Уточнить": 24,
+      "Уйти": 267,
+      "Взять паузу": 77
+    },
+    {
+      "Настаивать": 234,
+      "Уточнить": 23,
+      "Уйти": 295,
+      "Взять паузу": 48
+    },
+    {
+      "Настаивать": 247,
+      "Уточнить": 26,
+      "Уйти": 279,
+      "Взять паузу": 48
+    },
+    {
+      "Настаивать": 233,
+      "Уточнить": 26,
+      "Уйти": 272,
+      "Взять паузу": 69
+    },
+    {
+      "Настаивать": 234,
+      "Уточнить": 22,
+      "Уйти": 296,
+      "Взять паузу": 48
+    }
+  ],
+  "pairs": [
+    {
+      "less": 2,
+      "plans": 45,
+      "observable": 45,
+      "aligned": 13,
+      "stress_up": 9,
+      "return": 132,
+      "equal": 8
+    },
+    {
+      "equal": 10,
+      "plans": 44,
+      "observable": 0,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 127
+    },
+    {
+      "equal": 8,
+      "plans": 44,
+      "observable": 44,
+      "aligned": 5,
+      "stress_up": 9,
+      "return": 129,
+      "less": 1,
+      "more": 1
+    },
+    {
+      "less": 1,
+      "plans": 45,
+      "observable": 45,
+      "aligned": 13,
+      "stress_up": 9,
+      "return": 133,
+      "equal": 9
+    },
+    {
+      "equal": 10,
+      "plans": 44,
+      "observable": 0,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 127
+    },
+    {
+      "more": 10,
+      "plans": 44,
+      "observable": 44,
+      "aligned": 3,
+      "stress_up": 9,
+      "return": 129
+    },
+    {
+      "less": 3,
+      "plans": 40,
+      "observable": 40,
+      "aligned": 8,
+      "stress_up": 9,
+      "return": 132,
+      "equal": 5,
+      "more": 2
+    },
+    {
+      "equal": 10,
+      "plans": 0,
+      "observable": 0,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 128
+    }
+  ],
+  "first": 74010,
+  "candidate": [
+    0,
+    2
+  ],
+  "indices": [
+    [
+      "training",
+      74000,
+      "ea046e34df8e593d8a8cd82f6d090baa5273359825909fbd41cc66a9e6007821"
+    ],
+    [
+      "training",
+      74001,
+      "12a06180841c0f5587ff439520ca80621a8cd4e075ef1b7c0549c2ed74237ce5"
+    ],
+    [
+      "training",
+      74002,
+      "12771df7f1dc73363c02a7e6fc6727fce5c3af36dcdc9e69f4d0f42fa9e37dbb"
+    ],
+    [
+      "training",
+      74003,
+      "7dd46c41f2df115769b64ae63a91a0671b742be0f235d4b50b11d0d60994daf0"
+    ],
+    [
+      "training",
+      74004,
+      "16c5500b4ebbe0af8f3e4a4f6959446a4f656d915614e155cc303c7a746bc57a"
+    ],
+    [
+      "training",
+      74005,
+      "c96e4cb8a84e350db7069b4d895cd07284868e68f6e4b2e4fbe2220dfc9dd638"
+    ],
+    [
+      "training",
+      74006,
+      "8c660f1ac803cac5eb76479e7f5209180733f6b613d9f31cf4707e4d6a229e65"
+    ],
+    [
+      "training",
+      74007,
+      "97253ac7b531dde76822d9348cb6e532badb888e28cd222cab84d915cdeb741a"
+    ],
+    [
+      "training",
+      74008,
+      "6cbce15f62a6dff895c88b29ae2bce1769635b367adbcf23b3b2ad73f7f2214f"
+    ],
+    [
+      "training",
+      74009,
+      "301af4d14778514f658e106069ce486e2d9af73c2548aeda85184c5fa718cb1c"
+    ],
+    [
+      "validation",
+      74010,
+      "b50ca5f1e95a06dca108069cb99db3f5132854f5dddf288e270f5293ba20bfc3"
+    ],
+    [
+      "validation",
+      74011,
+      "0f8c7aa2536b7c354f68f80ad2d8e6f79cee3c825b77dafe6be72236d221a4af"
+    ],
+    [
+      "validation",
+      74012,
+      "ec0dc8bca95aafb4554752716c8cde554e4d9115218041ba03469f98568a5b49"
+    ],
+    [
+      "validation",
+      74013,
+      "ebf1231a5397ae4a39245abfc70fde845ee8d16fc7b4e3fcbf34628bfb8e41a7"
+    ],
+    [
+      "validation",
+      74014,
+      "c39727a40a11c26c1ef72e79cd6d23538cf5287cefd7247115973719d0ebef1d"
+    ],
+    [
+      "validation",
+      74015,
+      "3198c21907b21825ba72a79a19ccc832e869f16f36a061521416bd5dd770cac5"
+    ],
+    [
+      "validation",
+      74016,
+      "bb44b2eb9b38927a0c39816ff7ae762762d492276387d6bd777bb4abbc348042"
+    ],
+    [
+      "validation",
+      74017,
+      "7c857e01a208d61a30c3ded57625589c9b6e940443d06a05f2ce975a30ab5d24"
+    ],
+    [
+      "validation",
+      74018,
+      "78d2689cca8bf81e237cba0a5f9d6973181657f8d124f344b7d2d22afad9455b"
+    ],
+    [
+      "validation",
+      74019,
+      "c41269d6b2553b0c4e203dc58eb06e1cd9519c4a58a8c7210ec7b78eb206bcde"
+    ],
+    [
+      "neutral",
+      74010,
+      "fbb06c6f49019bcbb33fd279d18497f0cee84dc3ed1c95c2b58f8633dabe78e1"
+    ],
+    [
+      "neutral",
+      74011,
+      "f59c7be84660de078cc8abb9adbf889006e4eca457c82143a46b226725c6ad20"
+    ],
+    [
+      "neutral",
+      74012,
+      "cc8189287333e99ee97f3c847ed8596cc7827b00f40cded9f344e6e8afa14a69"
+    ],
+    [
+      "neutral",
+      74013,
+      "1688880eb9464910593813bfcf66140fbeea1fd40ebdc85494236e2e1049e491"
+    ],
+    [
+      "neutral",
+      74014,
+      "a1b04bc9a7b5d4abcc66fdb2a39f705190f49a8cacbe682b219836bd84aff613"
+    ],
+    [
+      "neutral",
+      74015,
+      "32bafe39ca987200c70ab99b6ff51e8049663220e02b0df688d3fb3330ad75a6"
+    ],
+    [
+      "neutral",
+      74016,
+      "2fb9f747748232bd316d2b04be5a06a0123a13fbd10d6cea66be24a625c74cc6"
+    ],
+    [
+      "neutral",
+      74017,
+      "e432ddeffd2032ecb74990b7080f435b7b3320777c02004407c98b1ca2733a99"
+    ],
+    [
+      "neutral",
+      74018,
+      "c0b49ccc4d68ccad491261f04b3a3080f60bf3e4ca3c46885a4c707ae3cb3b04"
+    ],
+    [
+      "neutral",
+      74019,
+      "65b5667a3bfb7cf7c4f06858bbeb15a875483d1df24d9cc059c017435836c78b"
+    ]
+  ],
+  "sample": [
+    {
+      "seed": 74010,
+      "first": 17,
+      "differences": 8
+    },
+    {
+      "seed": 74011,
+      "first": 14,
+      "differences": 3
+    },
+    {
+      "seed": 74012,
+      "first": 15,
+      "differences": 5
+    },
+    {
+      "seed": 74013,
+      "first": 30,
+      "differences": 1
+    },
+    {
+      "seed": 74014,
+      "first": 30,
+      "differences": 4
+    },
+    {
+      "seed": 74015,
+      "first": 19,
+      "differences": 7
+    },
+    {
+      "seed": 74016,
+      "first": 11,
+      "differences": 9
+    },
+    {
+      "seed": 74017,
+      "first": 14,
+      "differences": 21
+    },
+    {
+      "seed": 74018,
+      "first": 13,
+      "differences": 5
+    },
+    {
+      "seed": 74019,
+      "first": 20,
+      "differences": 16
+    }
+  ],
+  "contrasts": [
+    {
+      "method": 0,
+      "mean": -0.007,
+      "n": 10,
+      "bounds": [
+        -0.029,
+        0.014
+      ]
+    },
+    {
+      "method": 2,
+      "mean": 0.007,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.021
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "mean": 0.014,
+      "n": 10,
+      "bounds": [
+        -0.014,
+        0.05
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mean": 0.014,
+      "n": 10,
+      "bounds": [
+        -0.014,
+        0.05
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mean": -0.007,
+      "n": 10,
+      "bounds": [
+        -0.029,
+        0.014
+      ]
+    },
+    {
+      "mean": 0.007,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.021
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 122,
+        "withdrawals": 175,
+        "strain": 20453,
+        "ruptures": 225,
+        "n": 360
+      },
+      "после": {
+        "demands": 52,
+        "withdrawals": 73,
+        "strain": 7946,
+        "ruptures": 103,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 127,
+        "withdrawals": 194,
+        "strain": 20649,
+        "ruptures": 245,
+        "n": 360
+      },
+      "после": {
+        "demands": 50,
+        "withdrawals": 82,
+        "strain": 8035,
+        "ruptures": 111,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 127,
+        "withdrawals": 187,
+        "strain": 20563,
+        "ruptures": 238,
+        "n": 360
+      },
+      "после": {
+        "demands": 50,
+        "withdrawals": 82,
+        "strain": 8035,
+        "ruptures": 111,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 123,
+        "withdrawals": 175,
+        "strain": 20466,
+        "ruptures": 225,
+        "n": 360
+      },
+      "после": {
+        "demands": 52,
+        "withdrawals": 73,
+        "strain": 7946,
+        "ruptures": 103,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 127,
+        "withdrawals": 194,
+        "strain": 20649,
+        "ruptures": 245,
+        "n": 360
+      },
+      "после": {
+        "demands": 50,
+        "withdrawals": 82,
+        "strain": 8035,
+        "ruptures": 111,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 141,
+        "withdrawals": 178,
+        "strain": 20484,
+        "ruptures": 238,
+        "n": 360
+      },
+      "после": {
+        "demands": 49,
+        "withdrawals": 82,
+        "strain": 8028,
+        "ruptures": 110,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 125,
+        "withdrawals": 175,
+        "strain": 20461,
+        "ruptures": 226,
+        "n": 360
+      },
+      "после": {
+        "demands": 51,
+        "withdrawals": 78,
+        "strain": 7985,
+        "ruptures": 108,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 57,
+        "withdrawals": 19,
+        "strain": 5073,
+        "ruptures": 25,
+        "n": 100
+      },
+      "курс": {
+        "demands": 127,
+        "withdrawals": 195,
+        "strain": 20657,
+        "ruptures": 246,
+        "n": 360
+      },
+      "после": {
+        "demands": 50,
+        "withdrawals": 82,
+        "strain": 8035,
+        "ruptures": 111,
+        "n": 140
+      }
+    }
+  ],
+  "totals": {
+    "episodes": 14400,
+    "meetings": 2520
+  },
+  "probe": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "neutral_checked": 10,
+  "fingerprint": "538b59e8ce1fd6917cc3344cd9b69c3a267a44837268eacb772435875aa0f299",
+  "units": "paired seeds",
+  "synthetic": true,
+  "checks": {
+    "events": 14400,
+    "recordings": 30,
+    "same_code": true
+  },
+  "seconds": 1.435824764001154
+}

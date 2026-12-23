@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PsyForge · Разметка наблюдений</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(760px,100%);background:#f2f6f7;color:#152e43;font:16px/1.5 system-ui,sans-serif;padding:clamp(12px,3vw,32px);overflow-wrap:anywhere}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+b{font-size:12px;letter-spacing:1.4px;color:#086960;text-transform:uppercase}
+h1{font-size:clamp(23px,4vw,30px);margin:14px 0}
+progress{width:100%;height:8px;accent-color:#146e62}
+article{background:white;border:1px solid #d5e0e6;border-radius:16px;padding:clamp(14px,3vw,24px);margin:16px 0}
+p{margin:6px 0 16px;white-space:pre-wrap}
+p#observation{background:#e8f4f0;border-left:3px solid #146e62;padding:12px}
+summary{cursor:pointer;color:#086960}
+fieldset{padding:0;border:none;min-width:0;margin:0}
+legend{font-weight:650;margin-bottom:10px}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:7px}
+label,button{padding:10px;border:1px solid #ccdbe2;border-radius:9px;cursor:pointer;background:white;font:inherit;color:inherit}
+label{display:flex;align-items:center;gap:6px}
+label:has(:checked){background:#e8f4f0;border-color:#146e62}
+input{accent-color:#146e62}
+button:disabled{opacity:.5;cursor:default}
+#save,#next{background:#146e62;color:white}
+#save{width:100%;margin:16px 0 8px}
+small{display:block;color:#50657b}
+</style>
+<main>
+<header><b>PsyForge · Наблюдения</b><span id="counter"></span></header>
+<progress aria-label="Размечено"></progress>
+<h1>Как человек поступил?</h1>
+<details open><summary>Инструкция по разметке</summary><p id="book"></p></details>
+<article>
+<b>Ситуация</b><p id="event"></p>
+<b>Наблюдение</b><p id="observation"></p>
+<fieldset><legend>Первое основное действие</legend><div id="choices"></div></fieldset>
+</article>
+<footer><button id="prev">Назад</button><span id="status" role="status"></span><button id="next">Далее</button></footer>
+<button id="save" disabled>Скачать оценки</button>
+<small>Только для разрешённой локальной обработки. Оценки хранятся в памяти до закрытия страницы. Файл содержит коды и случайные номера. Передайте его только хранителю.</small>
+</main>
+<script type="application/json" id="packet">{"book":"\u041e\u0446\u0435\u043d\u0438\u0442\u0435 \u043f\u0435\u0440\u0432\u043e\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435. \u0415\u0441\u043b\u0438 \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438 \u043c\u0430\u043b\u043e, \u0432\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u00ab\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0434\u0430\u043d\u043d\u044b\u0445\u00bb.","choices":["\u0423\u0442\u043e\u0447\u043d\u0438\u0442\u044c","\u041d\u0430\u0441\u0442\u0430\u0438\u0432\u0430\u0442\u044c","\u0412\u0437\u044f\u0442\u044c \u043f\u0430\u0443\u0437\u0443","\u0423\u0439\u0442\u0438","\u041f\u0440\u0438\u0437\u043d\u0430\u0442\u044c \u043e\u0448\u0438\u0431\u043a\u0443","\u041f\u0440\u0435\u0434\u043b\u043e\u0436\u0438\u0442\u044c \u0440\u0435\u0448\u0435\u043d\u0438\u0435","\u041e\u0431\u043e\u0437\u043d\u0430\u0447\u0438\u0442\u044c \u0433\u0440\u0430\u043d\u0438\u0446\u0443","\u041f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u0442\u044c","\u041e\u0442\u043a\u0430\u0437\u0430\u0442\u044c\u0441\u044f","\u0414\u0440\u0443\u0433\u043e\u0435","\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0434\u0430\u043d\u043d\u044b\u0445"],"rows":[{"event":"\u0421\u043e\u0441\u0435\u0434 \u0441\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442, \u043f\u043e\u0447\u0435\u043c\u0443 \u0432\u0447\u0435\u0440\u0430 \u043d\u0435 \u0431\u044b\u043b\u043e \u043e\u0442\u0432\u0435\u0442\u0430.","key":"ba5ad57c501b81f305e75822f8efedc9","observation":"\u0427\u0435\u043b\u043e\u0432\u0435\u043a \u0441\u043f\u0440\u043e\u0441\u0438\u043b, \u043a\u0430\u043a\u043e\u0439 \u043e\u0442\u0432\u0435\u0442 \u0436\u0434\u0430\u043b\u0438."},{"event":"\u041d\u0430\u0441\u0442\u0430\u0432\u043d\u0438\u043a \u0441\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442, \u043f\u043e\u0447\u0435\u043c\u0443 \u0432\u0447\u0435\u0440\u0430 \u043d\u0435 \u0431\u044b\u043b\u043e \u043e\u0442\u0432\u0435\u0442\u0430.","key":"1420e31ce2029ca09311254319de683a","observation":"\u0427\u0435\u043b\u043e\u0432\u0435\u043a \u0437\u0430\u0432\u0435\u0440\u0448\u0438\u043b \u0440\u0430\u0437\u0433\u043e\u0432\u043e\u0440 \u0438 \u0443\u0448\u0451\u043b."}],"ticket":"ee95bd2bafe607866df3d485e69f921e"}</script>
+<script>
+'use strict'
+const get=id=>document.getElementById(id)
+const {rows,book,choices,ticket}=JSON.parse(get('packet').textContent)
+const answers=Object.create(null)
+const progress=document.querySelector('progress')
+progress.max=rows.length
+get('book').textContent=book
+let i=0
+function update(){
+  const n=Object.keys(answers).length
+  progress.value=n
+  get('status').textContent='Готово '+n+' из '+rows.length
+  get('save').disabled=n!==rows.length
+  get('next').disabled=i===rows.length-1&&n===rows.length
+  get('next').textContent=i===rows.length-1&&n<rows.length?'К пропуску':'Далее'
+}
+const radios=choices.map(choice=>{
+  const label=document.createElement('label')
+  const radio=document.createElement('input')
+  radio.type='radio'
+  radio.name='action'
+  radio.onchange=()=>{answers[rows[i].key]=choice;update()}
+  label.append(radio,choice)
+  get('choices').append(label)
+  return radio
+})
+function show(index){
+  i=index
+  const row=rows[i]
+  get('counter').textContent='Случай '+(i+1)+' из '+rows.length
+  get('event').textContent=row.event
+  get('observation').textContent=row.observation
+  radios.forEach((radio,j)=>radio.checked=answers[row.key]===choices[j])
+  get('prev').disabled=i===0
+  update()
+  window.scrollTo(0,0)
+}
+get('prev').onclick=()=>show(i-1)
+get('next').onclick=()=>show(i<rows.length-1?i+1:rows.findIndex(row=>!answers[row.key]))
+get('save').onclick=()=>{
+  const link=document.createElement('a')
+  link.download='ratings-'+ticket+'.json'
+  link.href=URL.createObjectURL(new Blob([JSON.stringify({ticket,answers})],{type:'application/json'}))
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),10000)
+}
+show(0)
+</script>
+</html>

@@ -1,0 +1,123 @@
+{
+  "forecast": {
+    "case": "P-01",
+    "draws": 2,
+    "example": true,
+    "inputs": "f2adddbe671bccd9404645d1cb0430fbb08e5b28d3678435b19a5d296d0bc869",
+    "model": "qwen2.5:14b-instruct",
+    "model_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "options": [
+      "Уточнить",
+      "Настаивать",
+      "Взять паузу",
+      "Уйти",
+      "Признать ошибку",
+      "Предложить решение",
+      "Обозначить границу",
+      "Поддержать",
+      "Отказаться",
+      "Другое"
+    ],
+    "predictions": [
+      {
+        "frequencies": [
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "sample-01"
+      },
+      {
+        "frequencies": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "sample-02"
+      }
+    ],
+    "seed": 9021,
+    "sources": {
+      "actors.py": "1af1848672b9d4698f77da4a8336ccd739e2839c19eff06d982c4405c5172065",
+      "blind.py": "33e369173fed984806643243b8e269887081de0277eb9e4588d979128c0080f2",
+      "course.py": "495b5ac666a4c5e98739835f44b6cee37cbca14d378ae92b54877648d8f8fa0c",
+      "document.json": "e79211afaab78945c5a3fc62d3bd3fb25110ca904dc7b87b10ca5de864005ac0",
+      "field.py": "1abc1c4c4f482071ed4a349418911ee48b093635bbf65dadb393f506ffeeac74",
+      "life.py": "a460803f0f0f5f8bd59678997fa2e06df03a7fc170da7cdd0a4ce025dd571b70",
+      "mind.py": "b5257fcba6a8e0c42eab740060e5c897c1521e02228856673ae140e1ac3f9563",
+      "model.py": "6cedb617c91a5ef2f379e9e5ed2e51f2e32a5eb80995fb4c0338701501decd42",
+      "protocols.py": "900bdf453592b0c009f7fbe8eddf099ffa24daa0e4241322cd15e5a1f455a05c",
+      "protocols_base.py": "e076dcec67bba8ad97bb254104e5f95fe13fda426268d72b03f2f408d8bd498b",
+      "space.py": "a6065c26b96e543a9c3a0adca7539c81cfdf0dd59af4752960141d1e36e4d12c",
+      "studies.py": "b5a2854cedcc1aeb67fa6f5ce96478f6e73a2ed246111dde38ab0e2c903e02a4"
+    },
+    "variant": 0,
+    "version": 6
+  },
+  "score": {
+    "cases": [
+      {
+        "frequencies": [
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "sample-01",
+        "actual": "Уточнить",
+        "top": [
+          "Настаивать",
+          "Взять паузу"
+        ],
+        "brier": 1.5
+      },
+      {
+        "frequencies": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "sample-02",
+        "actual": "Уйти",
+        "top": [
+          "Признать ошибку",
+          "Предложить решение"
+        ],
+        "brier": 1.5
+      }
+    ],
+    "brier": 1.5,
+    "uniform": 0.9,
+    "unambiguous_hits": 0,
+    "ties": 2,
+    "example": true
+  },
+  "key": "5d3b48ac20ca0bb80dc6b08828e555cc6d2a3dd1740b123574cd61166824c137"
+}

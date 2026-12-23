@@ -1,0 +1,77 @@
+{
+  "version": "pf4-v1",
+  "dev": [
+    100000,
+    100128
+  ],
+  "eval": [
+    200000,
+    200512
+  ],
+  "seeds": "start inclusive, stop exclusive",
+  "strategies": {
+    "pause-ask-plan": [
+      "pause",
+      "ask",
+      "plan"
+    ],
+    "pause-plan-ask": [
+      "pause",
+      "plan",
+      "ask"
+    ],
+    "ask-pause-plan": [
+      "ask",
+      "pause",
+      "plan"
+    ],
+    "ask-plan-pause": [
+      "ask",
+      "plan",
+      "pause"
+    ],
+    "plan-pause-ask": [
+      "plan",
+      "pause",
+      "ask"
+    ],
+    "plan-ask-pause": [
+      "plan",
+      "ask",
+      "pause"
+    ],
+    "control": []
+  },
+  "worlds_rho_gain": {
+    "base": [
+      0.78,
+      0.65
+    ],
+    "fast": [
+      0.5,
+      0.65
+    ],
+    "placebo": [
+      0.78,
+      0.0
+    ],
+    "no_memory": [
+      0.0,
+      0.65
+    ]
+  },
+  "train": 12,
+  "test": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "a": "pause-ask-plan",
+  "criterion": "mean test hit rate, DEV base descending then id ascending, exclude control",
+  "b": "first ranked non-A",
+  "primary": "EVAL base winner minus A",
+  "secondary": "winner minus control and B minus A",
+  "interval": "paired normal 95% MC",
+  "engine_sha256": "5d41d86aef240445b1cfe786513ab30319621ff878ca89a09de38dc62c4626eb"
+}

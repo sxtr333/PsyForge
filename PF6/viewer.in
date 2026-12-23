@@ -1,0 +1,38 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PsyForge · Архив PF6</title>
+<style>
+*{box-sizing:border-box}body{background:#eef1f4;color:#142d39;font:16px/1.5 system-ui;margin:0}main{max-width:1120px;padding:22px;margin:auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #cbd6da;padding-bottom:18px;margin-bottom:22px}header b{font-size:21px}strong{color:#17695d}.top{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#136457;font-weight:650}h1{font-size:clamp(24px,4vw,36px);line-height:1.15;letter-spacing:-.7px;margin:9px 0 16px}h2{font-size:18px;margin:3px 0 14px}small,.hint{color:#526774;font-size:13px}section{border-radius:16px;background:white;padding:22px;margin:16px 0;border:1px solid #dde4e8}button,select{font:inherit;border:1px solid #cdd9de;border-radius:9px;background:#fff;color:inherit;padding:9px 13px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:#267565}.on{background:#15584e;color:white}#clock{font-variant-numeric:tabular-nums}#line{font-size:clamp(21px,3vw,30px);letter-spacing:-.3px;line-height:1.35;min-height:110px;margin:18px 0;overflow-wrap:anywhere}input{width:100%;accent-color:#196655;margin:20px 0}#waves{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}#waves button{text-align:left;padding:12px;min-width:0}#waves span{font-size:22px;display:block;font-weight:600}#waves small{color:inherit}#feed{max-height:405px;overflow:auto}#feed button{display:block;width:100%;text-align:left;border:none;border-bottom:1px solid #dfe6ea;border-radius:0;font-size:15px;overflow-wrap:anywhere}#feed .sel{background:#e2f1ee}#feed b{display:block;color:#12695d}#stats{margin-top:12px}#state{min-height:32px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cols section{margin:0}p{margin:8px 0}#evidence button{margin:3px;font-size:14px}footer{margin-top:18px}@media(max-width:750px){.cols{grid-template-columns:1fr}section{padding:14px}main{padding:11px}#waves button{padding:6px}#waves span{font-size:16px}.row{gap:6px}button{font-size:14px}}
+</style><main><header><b>PsyForge <strong>/ 06</strong></b><small id="source"></small><select id="records" aria-label="Записи"></select></header>
+<div class="top">Энди · реконструкция · текстовая запись</div><h1 id="title"></h1>
+<section><div class="row"><strong id="who"></strong><small id="state"></small></div><div id="line"></div><small id="space"></small>
+<input id="time" type="range" min="0" value="0" aria-label="Момент записи"><div class="row"><button id="prev">‹ Реплика</button><button id="play" class="on">▶ Смотреть</button><button id="next">Реплика ›</button><select id="speed" aria-label="Скорость"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option></select><small id="clock"></small></div></section>
+<section><h2>Как менялись ответы</h2><div id="waves"></div><p id="stats"></p><div id="evidence"></div><p class="hint">Два признака за этап — запрос уточнения при противоречии и принятие явного отказа. T0 до встреч, T1–T3 после встреч, T4 в новой ситуации с доступной памятью. Прочерк означает пропуск. Это описание кодов, текст требует проверки.</p></section>
+<div class="cols"><section><h2>Расшифровка</h2><div id="feed"></div></section><section><h2>Сравнение в T4</h2><div id="compare"></div><p class="hint">S — расстановка, D — личная беседа, K — разбор мысли. В каждой паре одна и та же внешняя ситуация. Различия могут зависеть от формулировок и случайности генерации. Рейтинг эффективности терапии по ним не строится.</p></section></div>
+<footer class="hint">Время чтения рассчитано по длине реплик. Это запись симуляции, реального видео или аудио пациента здесь нет. Пространственная постановка отображается в Godot, когда плеер интегрирован.</footer></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), txt=(id,t)=>$(id).textContent=t, rows=data.records, labels=data.labels, names={world:"Ситуация",guide:"Ведущая",client:"Энди",outside:"Энди вне встречи",representative:"Заместитель",system:"Запись"},states={running:"В процессе",complete:"Завершено",paused:"Пауза участника",withdrawn:"Прекращено",format_error:"Ошибка формата",partial:"Частичная запись",baseline:"Общая исходная точка"};
+function node(parent,type,text,cb){let e=document.createElement(type);e.textContent=text;if(cb)e.onclick=cb;$(parent).appendChild(e);return e}
+const stamp=t=>[Math.floor(t/60000),Math.floor(t/1000)%60].map(x=>String(x).padStart(2,"0")).join(":");
+let r,events,buttons=[],waves=[],i=0,t=0,h=null,last=0;
+txt("source",data.stats.origin=="local"?"LOCAL · ответы Qwen и события среды":"ТЕСТ · искусственные ответы");
+rows.forEach((v,j)=>node("records","option",v.seed+" · "+(data.methods[v.arm]||"Старт")+" · "+states[v.state]).value=j);
+for(let z of data.stats.comparisons){node("compare","p",z.pair+" · "+z.n+"/4 пар · "+(z.pp==null?"нет оценки":z.pp.toFixed(1)+" п.п."));for(let s of z.seeds)node("compare","small","№ "+s.seed+"  "+s.left+"/2 и "+s.right+"/2   ")}
+function pause(){clearInterval(h);h=null;txt("play","▶ Смотреть")}
+function goto(j){pause();t=events[Math.max(0,Math.min(events.length-1,j))].start_ms;paint()}
+function paint(){
+ i=events.findIndex(e=>e.end_ms>t);if(i<0)i=events.length-1;let e=events[i],v=r.summary.waves[e.wave];
+ txt("who",names[e.actor]+(e.role?" · "+e.role:""));txt("line",e.line);
+ txt("state","T"+e.wave+" · "+(e.attempt?"ответ №"+e.attempt:"событие среды")+" · "+(labels[e.action]||e.action));
+ txt("space",Object.entries(e.figures||{}).map(([k,v])=>k+" · "+v).join("   /   "));
+ $("time").value=t;txt("clock",stamp(t)+" / "+stamp(+$("time").max));
+ buttons.forEach((b,j)=>b.className=i===j?"sel":"");waves.forEach((b,j)=>b.className=j===e.wave?"on":"");
+ let goal=v.actions.map(x=>labels[x]||"—").join("  /  "), d=r.summary.changes[e.wave];
+ txt("stats","T"+e.wave+" · "+goal+(e.wave>0&&d!=null?" · Изменение к T0 "+(d>0?"+":"")+d+" из 2":""));
+ $("evidence").replaceChildren();events.forEach((f,j)=>{if(f.wave===e.wave&&f.actor==="outside")node("evidence","button","К ответу "+f.id,()=>goto(j))})
+}
+function select(j){pause();r=rows[j];$("records").value=j;events=r.events;txt("title",data.methods[r.arm]||"Исходная проверка");$("time").max=events.at(-1).end_ms;t=0;
+ $("feed").replaceChildren();buttons=events.map((e,j)=>{let b=node("feed","button","",()=>goto(j));let a=document.createElement("b");a.textContent=stamp(e.start_ms)+" · "+names[e.actor];b.appendChild(a);b.appendChild(document.createTextNode(e.line));return b});
+ $("waves").replaceChildren();waves=r.summary.waves.map((w,k)=>{let j=events.findIndex(e=>e.wave===k),b=node("waves","button","T"+k,()=>goto(j));b.disabled=j<0;let a=document.createElement("span");a.textContent=w.known==2?w.count+"/2":"—";b.appendChild(a);return b});paint()}
+$("records").onchange=e=>select(+e.target.value);$("prev").onclick=()=>goto(i-1);$("next").onclick=()=>goto(i+1);$("time").oninput=e=>{pause();t=+e.target.value;paint()};
+$("play").onclick=()=>{if(h)return pause();if(t>=+$("time").max)t=0;last=performance.now();txt("play","Ⅱ Пауза");h=setInterval(()=>{let now=performance.now();t=Math.min(+$("time").max,t+(now-last)*+$("speed").value);last=now;paint();if(t>=+$("time").max)pause()},120)};
+let j=rows.findIndex(x=>x.summary.spatial);if(j<0)j=rows.findIndex(x=>x.arm!="T0");select(Math.max(0,j))
+</script></html>

@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "A",
+  "week": 6,
+  "event_id": 5,
+  "attempt": 1,
+  "request_sha": "69da5f89631f315e5df131c42a15fb6c9a27a1a52bce47310e2849a9247b0186",
+  "call": 14,
+  "state": "accepted",
+  "raw": "{\"action\": \"ask\", \"line\": \"Когда точно начинаем? Давай уточним время.\", \"note\": \"\"}",
+  "elapsed": 0.849,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "ask",
+    "line": "Когда точно начинаем? Давай уточним время.",
+    "note": ""
+  }
+}

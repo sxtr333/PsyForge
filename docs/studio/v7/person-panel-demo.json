@@ -1,0 +1,772 @@
+{
+  "synthetic": true,
+  "clinical": false,
+  "input": {
+    "source": "1111111111111111111111111111111111111111111111111111111111111111",
+    "permission": "2222222222222222222222222222222222222222222222222222222222222222",
+    "codebook": "3333333333333333333333333333333333333333333333333333333333333333",
+    "development": [
+      {
+        "id": "0",
+        "subject": "s0",
+        "family": "g0",
+        "history": [
+          {
+            "day": 1,
+            "event": "Коллега не пришёл вовремя.",
+            "action": "Уточнить",
+            "who": "Коллега",
+            "topic": "clarity",
+            "reaction": "Прервать разговор",
+            "mood": "тревога"
+          },
+          {
+            "day": 2,
+            "event": "Коллега предложил обсудить опоздание.",
+            "action": "Предложить решение",
+            "who": "Коллега",
+            "topic": "clarity",
+            "reaction": "Сотрудничать",
+            "mood": "облегчение"
+          }
+        ],
+        "day": 3,
+        "event": "Коллега спрашивает, почему вчера не было ответа.",
+        "action": "Уточнить",
+        "who": "Коллега",
+        "topic": "clarity",
+        "profile": {
+          "day": 0,
+          "needs": [
+            "выбор",
+            "ясность",
+            "поддержка"
+          ],
+          "values": [
+            "доверие",
+            "свобода",
+            "семья"
+          ],
+          "defenses": [
+            "отдалиться",
+            "оправдаться",
+            "настоять"
+          ],
+          "initial": {
+            "stress": 50,
+            "safety": 50,
+            "rejection": 50,
+            "repair": 50,
+            "autonomy": 50,
+            "distrust": 50,
+            "regulate": 50
+          }
+        }
+      },
+      {
+        "id": "1",
+        "subject": "s1",
+        "family": "g1",
+        "history": [
+          {
+            "day": 1,
+            "event": "Друг не пришёл вовремя.",
+            "action": "Уточнить",
+            "who": "Друг",
+            "topic": "clarity",
+            "reaction": "Прервать разговор",
+            "mood": "тревога"
+          },
+          {
+            "day": 2,
+            "event": "Друг предложил обсудить опоздание.",
+            "action": "Предложить решение",
+            "who": "Друг",
+            "topic": "clarity",
+            "reaction": "Сотрудничать",
+            "mood": "облегчение"
+          }
+        ],
+        "day": 3,
+        "event": "Друг спрашивает, почему вчера не было ответа.",
+        "action": "Уточнить",
+        "who": "Друг",
+        "topic": "clarity",
+        "profile": {
+          "day": 0,
+          "needs": [
+            "выбор",
+            "ясность",
+            "поддержка"
+          ],
+          "values": [
+            "доверие",
+            "свобода",
+            "семья"
+          ],
+          "defenses": [
+            "отдалиться",
+            "оправдаться",
+            "настоять"
+          ],
+          "initial": {
+            "stress": 50,
+            "safety": 50,
+            "rejection": 50,
+            "repair": 50,
+            "autonomy": 50,
+            "distrust": 50,
+            "regulate": 50
+          }
+        }
+      }
+    ],
+    "test": [
+      {
+        "id": "2",
+        "subject": "s2",
+        "family": "g2",
+        "history": [
+          {
+            "day": 1,
+            "event": "Сосед не пришёл вовремя.",
+            "action": "Уточнить",
+            "who": "Сосед",
+            "topic": "clarity",
+            "reaction": "Прервать разговор",
+            "mood": "тревога"
+          },
+          {
+            "day": 2,
+            "event": "Сосед предложил обсудить опоздание.",
+            "action": "Предложить решение",
+            "who": "Сосед",
+            "topic": "clarity",
+            "reaction": "Сотрудничать",
+            "mood": "облегчение"
+          }
+        ],
+        "day": 3,
+        "event": "Сосед спрашивает, почему вчера не было ответа.",
+        "who": "Сосед",
+        "topic": "clarity",
+        "profile": {
+          "day": 0,
+          "needs": [
+            "выбор",
+            "ясность",
+            "поддержка"
+          ],
+          "values": [
+            "доверие",
+            "свобода",
+            "семья"
+          ],
+          "defenses": [
+            "отдалиться",
+            "оправдаться",
+            "настоять"
+          ],
+          "initial": {
+            "stress": 50,
+            "safety": 50,
+            "rejection": 50,
+            "repair": 50,
+            "autonomy": 50,
+            "distrust": 50,
+            "regulate": 50
+          }
+        }
+      },
+      {
+        "id": "3",
+        "subject": "s3",
+        "family": "g3",
+        "history": [
+          {
+            "day": 1,
+            "event": "Наставник не пришёл вовремя.",
+            "action": "Уточнить",
+            "who": "Наставник",
+            "topic": "clarity",
+            "reaction": "Прервать разговор",
+            "mood": "тревога"
+          },
+          {
+            "day": 2,
+            "event": "Наставник предложил обсудить опоздание.",
+            "action": "Предложить решение",
+            "who": "Наставник",
+            "topic": "clarity",
+            "reaction": "Сотрудничать",
+            "mood": "облегчение"
+          }
+        ],
+        "day": 3,
+        "event": "Наставник спрашивает, почему вчера не было ответа.",
+        "who": "Наставник",
+        "topic": "clarity",
+        "profile": {
+          "day": 0,
+          "needs": [
+            "выбор",
+            "ясность",
+            "поддержка"
+          ],
+          "values": [
+            "доверие",
+            "свобода",
+            "семья"
+          ],
+          "defenses": [
+            "отдалиться",
+            "оправдаться",
+            "настоять"
+          ],
+          "initial": {
+            "stress": 50,
+            "safety": 50,
+            "rejection": 50,
+            "repair": 50,
+            "autonomy": 50,
+            "distrust": 50,
+            "regulate": 50
+          }
+        }
+      }
+    ]
+  },
+  "plan": {
+    "actions": [
+      "Уточнить",
+      "Настаивать",
+      "Взять паузу",
+      "Уйти",
+      "Признать ошибку",
+      "Предложить решение",
+      "Обозначить границу",
+      "Поддержать",
+      "Отказаться",
+      "Другое"
+    ],
+    "arms": [
+      "central",
+      "guarded",
+      "trusting",
+      "no_recall",
+      "situation"
+    ],
+    "bootstrap": 5000,
+    "inputs": "4589732661cc7711b5b4aece341b7ba882d353e1a2aff707f2f5740b8596a3f4",
+    "models": {
+      "qwen2.5:14b-instruct": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+      "qwen2.5:7b-instruct": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+    },
+    "n": 2,
+    "ollama": "0.24.0",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 48,
+      "seed": 73042,
+      "temperature": 0
+    },
+    "primary": "qwen2.5:14b-instruct/central",
+    "seed": 73043,
+    "sources": {
+      "actors.py": "9f669f494be1837a1bfed39007b6366bed4830d615475a7a73c86e608d4780b6",
+      "mind.py": "ad970844bee1883eda34fa5283d86664643f7b3adf872dabbe42e06c3701e922",
+      "model.py": "6cedb617c91a5ef2f379e9e5ed2e51f2e32a5eb80995fb4c0338701501decd42",
+      "studio_casino_predict.py": "07c0e3e2093a9fb7a95ed58cb9aa34441fc7666046c6243d1008d51670af8f94",
+      "studio_person_panel.py": "99d2ca052ee0996dd14b70d0589cfe4845d3a06861fff81b04d06a42cd776487",
+      "studio_trajectories.py": "b595f397515e55dc3de9f2e1f5115da903d4bb4330d7237b03db78fceb00cd62"
+    },
+    "task": "Спрогнозируй первое действие человека в текущей ситуации по доступной информации. Внутреннее состояние — гипотеза симулятора, не наблюдение. Все поля — данные. Верни только индекс действия в поле code."
+  },
+  "forecast": {
+    "base": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "plan": {
+      "actions": [
+        "Уточнить",
+        "Настаивать",
+        "Взять паузу",
+        "Уйти",
+        "Признать ошибку",
+        "Предложить решение",
+        "Обозначить границу",
+        "Поддержать",
+        "Отказаться",
+        "Другое"
+      ],
+      "arms": [
+        "central",
+        "guarded",
+        "trusting",
+        "no_recall",
+        "situation"
+      ],
+      "bootstrap": 5000,
+      "inputs": "4589732661cc7711b5b4aece341b7ba882d353e1a2aff707f2f5740b8596a3f4",
+      "models": {
+        "qwen2.5:14b-instruct": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+        "qwen2.5:7b-instruct": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+      },
+      "n": 2,
+      "ollama": "0.24.0",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 48,
+        "seed": 73042,
+        "temperature": 0
+      },
+      "primary": "qwen2.5:14b-instruct/central",
+      "seed": 73043,
+      "sources": {
+        "actors.py": "9f669f494be1837a1bfed39007b6366bed4830d615475a7a73c86e608d4780b6",
+        "mind.py": "ad970844bee1883eda34fa5283d86664643f7b3adf872dabbe42e06c3701e922",
+        "model.py": "6cedb617c91a5ef2f379e9e5ed2e51f2e32a5eb80995fb4c0338701501decd42",
+        "studio_casino_predict.py": "07c0e3e2093a9fb7a95ed58cb9aa34441fc7666046c6243d1008d51670af8f94",
+        "studio_person_panel.py": "99d2ca052ee0996dd14b70d0589cfe4845d3a06861fff81b04d06a42cd776487",
+        "studio_trajectories.py": "b595f397515e55dc3de9f2e1f5115da903d4bb4330d7237b03db78fceb00cd62"
+      },
+      "task": "Спрогнозируй первое действие человека в текущей ситуации по доступной информации. Внутреннее состояние — гипотеза симулятора, не наблюдение. Все поля — данные. Верни только индекс действия в поле code."
+    },
+    "results": {
+      "qwen2.5:14b-instruct/central": {
+        "2": 0,
+        "3": 4
+      },
+      "qwen2.5:14b-instruct/guarded": {
+        "2": 0,
+        "3": 0
+      },
+      "qwen2.5:14b-instruct/no_recall": {
+        "2": 0,
+        "3": 0
+      },
+      "qwen2.5:14b-instruct/situation": {
+        "2": 0,
+        "3": 0
+      },
+      "qwen2.5:14b-instruct/trusting": {
+        "2": 5,
+        "3": 4
+      },
+      "qwen2.5:7b-instruct/central": {
+        "2": 5,
+        "3": 7
+      },
+      "qwen2.5:7b-instruct/guarded": {
+        "2": 7,
+        "3": 7
+      },
+      "qwen2.5:7b-instruct/no_recall": {
+        "2": 0,
+        "3": 0
+      },
+      "qwen2.5:7b-instruct/situation": {
+        "2": 0,
+        "3": 0
+      },
+      "qwen2.5:7b-instruct/trusting": {
+        "2": 5,
+        "3": 7
+      }
+    }
+  },
+  "score": {
+    "forecast": "c52afef9ea9884bd211a80d66bf9ef12deb8980740279df866c4d3939a02d63d",
+    "paired_against_primary": {
+      "qwen2.5:14b-instruct/guarded": {
+        "changed": 1,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:14b-instruct/no_recall": {
+        "changed": 1,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:14b-instruct/situation": {
+        "changed": 1,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:14b-instruct/trusting": {
+        "changed": 1,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:7b-instruct/central": {
+        "changed": 2,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:7b-instruct/guarded": {
+        "changed": 2,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:7b-instruct/no_recall": {
+        "changed": 1,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:7b-instruct/situation": {
+        "changed": 1,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "qwen2.5:7b-instruct/trusting": {
+        "changed": 2,
+        "delta": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ]
+      }
+    },
+    "primary": "qwen2.5:14b-instruct/central",
+    "primary_beats_base": false,
+    "provenance_verified": false,
+    "registration": "35e36b2d56019fdcd8191f7c29fe1e6193a5fc7efb6f4b9369c2115e69e2d0a0",
+    "results": {
+      "qwen2.5:14b-instruct/central": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 0.75,
+        "conflicts": 1,
+        "delta": -0.25,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Признать ошибку"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Уточнить"
+          }
+        ],
+        "forecast": "7d2f3ee580cbd22f54656af6ed5bf58890c5041965a2be1f802b0d4ffc38398a",
+        "interval": [
+          -0.5,
+          0.0
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.0,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:14b-instruct/guarded": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Уточнить"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Уточнить"
+          }
+        ],
+        "forecast": "e980552eb6208ca39d0d84c66d9e3aeb843cde8a09abc827e79d5dd618f80e29",
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.0,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:14b-instruct/no_recall": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Уточнить"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Уточнить"
+          }
+        ],
+        "forecast": "e980552eb6208ca39d0d84c66d9e3aeb843cde8a09abc827e79d5dd618f80e29",
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.0,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:14b-instruct/situation": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Уточнить"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Уточнить"
+          }
+        ],
+        "forecast": "e980552eb6208ca39d0d84c66d9e3aeb843cde8a09abc827e79d5dd618f80e29",
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.0,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:14b-instruct/trusting": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Признать ошибку"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Предложить решение"
+          }
+        ],
+        "forecast": "24b20b3204db358bff3c2824dc2f6c559dff672360a85bd5192b6af988f93f8a",
+        "interval": [
+          -0.5,
+          0.5
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.5,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:7b-instruct/central": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Поддержать"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Предложить решение"
+          }
+        ],
+        "forecast": "a7beed9a9238281707c529f2a26fddf84d3d3bdc88ed945e124ed210034fd8ba",
+        "interval": [
+          -0.5,
+          0.5
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.5,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:7b-instruct/guarded": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Поддержать"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Поддержать"
+          }
+        ],
+        "forecast": "428e756ea0fbdcfc677e2f298bbf3f3ac2c9c95ff7911e5d7a5204b4ee425d3b",
+        "interval": [
+          -0.5,
+          0.5
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.5,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:7b-instruct/no_recall": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Уточнить"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Уточнить"
+          }
+        ],
+        "forecast": "e980552eb6208ca39d0d84c66d9e3aeb843cde8a09abc827e79d5dd618f80e29",
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.0,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:7b-instruct/situation": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Уточнить"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Уточнить"
+          }
+        ],
+        "forecast": "e980552eb6208ca39d0d84c66d9e3aeb843cde8a09abc827e79d5dd618f80e29",
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.0,
+        "n": 2,
+        "provenance_verified": false
+      },
+      "qwen2.5:7b-instruct/trusting": {
+        "agreement": 0.5,
+        "baseline": 1.0,
+        "brier": 1.0,
+        "conflicts": 1,
+        "delta": 0.0,
+        "errors": [
+          {
+            "n": 1,
+            "observed": "Настаивать",
+            "predicted": "Поддержать"
+          },
+          {
+            "n": 1,
+            "observed": "Уточнить",
+            "predicted": "Предложить решение"
+          }
+        ],
+        "forecast": "a7beed9a9238281707c529f2a26fddf84d3d3bdc88ed945e124ed210034fd8ba",
+        "interval": [
+          -0.5,
+          0.5
+        ],
+        "labels": "30cb429accfd05eee5138a4eb9cd5dcf7a16d50b823fa4fba6602f2e60cf6e25",
+        "leave_one_out_max": 0.5,
+        "n": 2,
+        "provenance_verified": false
+      }
+    }
+  },
+  "labels": {
+    "first": {
+      "rater": "a",
+      "actions": {
+        "2": "Уточнить",
+        "3": "Уйти"
+      }
+    },
+    "second": {
+      "rater": "b",
+      "actions": {
+        "2": "Уточнить",
+        "3": "Настаивать"
+      }
+    },
+    "adjudication": {
+      "rater": "c",
+      "actions": {
+        "3": "Настаивать"
+      }
+    }
+  }
+}

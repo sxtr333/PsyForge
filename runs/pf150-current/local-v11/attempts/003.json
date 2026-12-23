@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "C",
+  "week": 3,
+  "event_id": 2,
+  "attempt": 1,
+  "request_sha": "04e4c5348d294fbb8a078a6a11a84699ddc604e1ee232e8d8f588d3639d47226",
+  "call": 3,
+  "state": "accepted",
+  "raw": "{\"action\": \"respect\", \"line\": \"Ладно, подумаю над временем.\", \"note\": \"Работа, планирование\"}",
+  "elapsed": 0.959,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "respect",
+    "line": "Ладно, подумаю над временем.",
+    "note": "Работа, планирование"
+  }
+}

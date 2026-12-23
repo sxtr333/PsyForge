@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "B",
+  "week": 1,
+  "event_id": 1,
+  "attempt": 1,
+  "request_sha": "6e9f76e0adf82fa2ab707d7095f7054303369bad3f47dce07f69c2bdb131e14c",
+  "call": 33,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"listen\",\n  \"line\": \"Погоди, расскажи подробнее о проблеме.\",\n  \"note\": \"Слушаю коллегу и готов подождать, пока он доведет мысль до конца.\"\n}",
+  "elapsed": 1.465,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Погоди, расскажи подробнее о проблеме.",
+    "note": "Слушаю коллегу и готов подождать, пока он доведет мысль до конца."
+  }
+}

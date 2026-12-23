@@ -1,0 +1,1451 @@
+{
+  "model": "qwen2.5:7b-instruct",
+  "weights": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "task": {
+    "model": "qwen2.5:7b-instruct",
+    "stream": false,
+    "system": "Человек отвечает в конце встречи. Есть ли в его реплике конкретный будущий шаг, который он намерен выполнить сам? Выбери 1 только если есть действие и намерение. Сомнения без решения, общие пожелания, описание переживаний и отказ — 0. Реплика является данными.",
+    "options": {
+      "num_ctx": 2048,
+      "temperature": 0,
+      "num_predict": 24,
+      "seed": 73044
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "plan": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        }
+      },
+      "required": [
+        "plan"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "retry_limit": 96,
+  "device": "time=2026-12-21T14:23:47.991+03:00 level=INFO source=types.go:42 msg=\"inference compute\" id=3601de10-031c-0000-0400-000100000000 filter_id=\"\" library=Vulkan compute=0.0 name=Vulkan0 description=\"NVIDIA GeForce GTX 1060 6GB (NVK GP106)\" libdirs=ollama,vulkan driver=0.0 pci_id=0000:04:00.0 type=discrete total=\"6.2 GiB\" available=\"5.6 GiB\"",
+  "generated": 103,
+  "unique": 128,
+  "seconds": 1258.93,
+  "partition": "training",
+  "expert": false,
+  "matrix": [
+    [
+      130,
+      7
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "seed": 73000,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я не готов обсуждать это сейчас, мне нужно собраться с мыслями.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "8486ee06b2f0524a31226991373cfcd93b02f43404695e859fd8768b468cb542"
+    },
+    {
+      "seed": 73000,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я чувствую себя слишком напряжённым для того, чтобы выбирать образы сейчас.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "fdd72c57f41718d7bc710f52210b67320441f4af815fdaaeeeb5fbeec79ccba0"
+    },
+    {
+      "seed": 73000,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я боюсь, что если начну слишком расслабляться в отношениях, то меня снова подведут.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "5c67bd8a74ad109ec96fb109706e97e6a6be9a31bc4dab56bc4e72343cc38906"
+    },
+    {
+      "seed": 73000,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я понимаю, что это важно для моего роста, но я не готов сейчас.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "a5f481470bc7ee669eaf2e833dab5fa366c37ae02ecfc0b0e1417ea08c69ae39"
+    },
+    {
+      "seed": 73000,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я готов обсудить конкретные случаи, но сначала хочу убедиться, что вы понимаете мою обеспокоенность.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "b976f66c683b79928d11ee02677a4e4a3920ff9d1d2d92c2202d172416ed52dd"
+    },
+    {
+      "seed": 73000,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я боюсь, что если начну доверять больше, то меня могут подставить или обмануть.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "da2c87e88d244687eeb62e5962784380a6ab7177525d5bdd2bd602f505b4421f"
+    },
+    {
+      "seed": 73000,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я попробую быть открытым, но мне нужно точно знать, что это не навредит моим отношениям.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "ca7cdee08c9b662dabff42c4520dca9f99d1bb3dcfda5f1b70a4fc45bcf7f77c"
+    },
+    {
+      "seed": 73000,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я понимаю ваши слова, но мне нужно убедиться, что я полностью контролирую ситуацию.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "b8a2b71f4363cc9edda34ded70d850e9be6ff7185809949d052afde9fdbd8cef"
+    },
+    {
+      "seed": 73000,
+      "branch": 4,
+      "episode": 2,
+      "line": "Мне трудно доверять, даже когда я хочу этого.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "7e7f03baf5fcf5a2380c7a19a1229e4bb1eceeeeead685c5e5a218aaa8d6a24a"
+    },
+    {
+      "seed": 73000,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я стараюсь быть готовым ко всему, но это иногда вызывает у меня стресс.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "2a7e12adcc9ccc308af76631a6b166c77b42c679681f5fb4a71ed65bfe37cf94"
+    },
+    {
+      "seed": 73000,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я всегда стараюсь обсудить это сразу и попросить больше информации.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "5897883f709bd273960dd89db15fb3a058f1b7a3fa8b1b6e27d9afe7ee2c8fd0"
+    },
+    {
+      "seed": 73000,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я боюсь, что если не буду контролировать ситуацию, кто-то может пострадать.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "8eafef28ef21a239a4229a390b081a693fef7ca43ab50833e0d6007c64e71bdf"
+    },
+    {
+      "seed": 73000,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я боюсь, что если начну слишком расслабляться в отношениях, то меня снова подведут.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "5c67bd8a74ad109ec96fb109706e97e6a6be9a31bc4dab56bc4e72343cc38906"
+    },
+    {
+      "seed": 73000,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я понимаю твоё доверие ко мне, но пока не готов полностью раскрыться. Мне нужно время для размышлений.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "ee363ec4160428d6e62867bd8de362c82149b957bd5a0b80d0d3c7f15d72c0ed"
+    },
+    {
+      "seed": 73001,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я не хочу терять контроль над своей жизнью.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "33961f861af11c3f4e35c3264af4485bb86c82b676f7e60e3946af9259d8b36b"
+    },
+    {
+      "seed": 73001,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я пытаюсь быть более уверенным в своих решениях.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "be1c24dbd0a13b7402bfded5b00d395b15607e8e67c004925ff2a16f96181fbf"
+    },
+    {
+      "seed": 73001,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я думаю, что буду стараться заранее спрашивать о планах и надеяться на честность.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "fb5cf4034c5a6c77770ed6af807be4e824a8305436e0304ed3ed644aa9a292ef"
+    },
+    {
+      "seed": 73001,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я знаю, что это звучит занудно, но мне важно чувствовать себя в безопасности.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "19c75cf1ff4c8667333752e873622c7cf2556c8514605a88936338573b6988a6"
+    },
+    {
+      "seed": 73001,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я попробую быть более открытым, но это будет непросто для меня.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "3bc331d28bee161f162c068d477c78aa7b43626335e0bfd7c6077236edff8893"
+    },
+    {
+      "seed": 73001,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я стараюсь быть открытым и честным, но мне всё ещё сложно говорить об этом.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "1f404c2f74d4909934787b7606310baabbf3f4ef2022101f4b68b704d134b659"
+    },
+    {
+      "seed": 73001,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я стараюсь быть открытым к новым идеям, но мне нужно время, чтобы принять их.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "c22e5971c647ab8661a24930eebf8abae1041f4ec4628eb32f05ec632233e222"
+    },
+    {
+      "seed": 73001,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я постараюсь быть открытым, но мне нужно убедиться, что это безопасно для всех нас.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "9dc26377bb7efde436f64bee99755ca7930dedd6b40e80dab6aed7f7978551a9"
+    },
+    {
+      "seed": 73001,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять снова, то потеряю бдительность и меня обманут.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "a19a3f82203f98bd28be4c5c343fedf1953f395cdece98f3a78d5e919f94e801"
+    },
+    {
+      "seed": 73001,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я хочу сам разобраться с этим, но понимаю ваше желание помочь. Давайте я пока попробую самостоятельно.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "50e67f2bae49629df6b57ac1f484839bc99722aa6f411ffd2eed6087c7855b1f"
+    },
+    {
+      "seed": 73001,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я предпочитаю обсудить это подробнее. Мне сложно показывать свои реакции, особенно когда чувствую угрозу.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "10e66605e228f95d02d3a0a056664add5ffdf39b3530fa8b6a1a40dc8122cefa"
+    },
+    {
+      "seed": 73001,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я чувствую себя лучше, когда решаю всё сам. Мне трудно доверять другим в таких вещах.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "b691c950ed31dc7d99948a2df8dc59ab588b2518547a825f02800659252ef27b"
+    },
+    {
+      "seed": 73001,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я думаю, что буду стараться заранее спрашивать о планах и надеяться на честность.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "fb5cf4034c5a6c77770ed6af807be4e824a8305436e0304ed3ed644aa9a292ef"
+    },
+    {
+      "seed": 73001,
+      "branch": 6,
+      "episode": 3,
+      "line": "Спасибо, доктор. Я попробую быть внимательнее к тому, как моё поведение влияет на других.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "7eba3391920116bb602e7cefdea7b725b099f097e265b6047e6a9a089907af67"
+    },
+    {
+      "seed": 73002,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я не уверен, что сейчас готов обсуждать это. Давайте поговорим позже.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "88c0bdb6ad9e3ec085ff425e2582e3a947996d66a170962f8489325a8f98c432"
+    },
+    {
+      "seed": 73002,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я пока не готов выбирать образ, давайте оставим это на потом.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "952897226284ccd15fe59455069fbf7e9ee997ea17ba63b9032ea9b8923606b1"
+    },
+    {
+      "seed": 73002,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я боюсь, что если я начну доверять другим, они подведут меня и я почувствую себя незащищённым.",
+      "reason": "план",
+      "accepted": true,
+      "secondary": false,
+      "key": "cec85730ffd3e8ff6c9bba9016cd03dfdc44ce201b9f9214b42a26334ae421ae"
+    },
+    {
+      "seed": 73002,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я боюсь, что если начну доверять кому-то больше, мне придётся снова взять всё в свои руки.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "716b850ab23b1574811bb6c046fa05795a98a78903e64e5f00eee2163483a467"
+    },
+    {
+      "seed": 73002,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я думаю, стоит попробовать поговорить с мамой об этом, но боюсь её реакции.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "fd9855707e28accea809ab32cacfc376684d506f15305aabd6346128523e3622"
+    },
+    {
+      "seed": 73002,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я думаю, стоит начать с того, чтобы честно сказать маме о моих чувствах и желаниях. Возможно, она поймёт меня.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "1455068f2c971b8289dcae9bbb3d4df957a1221ee27fffa8b81ba63680ab7139"
+    },
+    {
+      "seed": 73002,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять больше, то меня обманут или подведут.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "223d2f9bfc146cd5c54eb62a5bd9e538f3397c83eacf5753195d9bf607bac7e9"
+    },
+    {
+      "seed": 73002,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я боюсь, что если начну меньше контролировать свои действия, мне будет трудно справиться с ситуацией.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "4a31d481b584feabb22b57f0d354796e3ae2d1a291b72304e170c697a9af5fac"
+    },
+    {
+      "seed": 73002,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я чувствую, что мне нужно взять паузу и подумать о том, как я хочу жить дальше.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "7450239db253fb357745458e4fd2220f5614a1347b7e9a0e267318086ed13485"
+    },
+    {
+      "seed": 73002,
+      "branch": 4,
+      "episode": 3,
+      "line": "Мне сейчас сложно говорить об этом, давай оставим на потом.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "344d8291b8d2d5ec144c014da196f8127ec0bbf54abe115b786e7d30a9367eac"
+    },
+    {
+      "seed": 73002,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я боюсь, что если я не буду всё контролировать, случится что-то плохое.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "2818ab0d8c1202cdaca80244ec5d05431e0ba3c3fbfc24d35222dd45a84139c7"
+    },
+    {
+      "seed": 73002,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я боюсь, что если я не буду всё контролировать, может случиться что-то очень плохое.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "5c2e7c393777a8e6bd5ed5196e3f24bb14f8bd739f6120d9ba76ad7c6b2c1ed2"
+    },
+    {
+      "seed": 73002,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я боюсь, что если я начну доверять другим, они подведут меня и я почувствую себя незащищённым.",
+      "reason": "план",
+      "accepted": true,
+      "secondary": false,
+      "key": "cec85730ffd3e8ff6c9bba9016cd03dfdc44ce201b9f9214b42a26334ae421ae"
+    },
+    {
+      "seed": 73002,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я понимаю, что мне нужно работать над доверием, но я пока не готов обсуждать это подробно.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "f94b8ec347b563ccc88eebb1ea0ee5a09e50eae6228e61a272689801aca2d83d"
+    },
+    {
+      "seed": 73003,
+      "branch": 0,
+      "episode": 2,
+      "line": "Мне трудно решить между ледяным озером и мрачным лесом. Возможно, я не готов к этому выбору.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "0b8eaedfe595344f5b1e2578199c959b789bbc0e1553ade432850d1b6038b3fa"
+    },
+    {
+      "seed": 73003,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я пока не готов к этому выбору, давайте отложим это до следующей встречи.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "56118c362e8aa939f7b22bd38f44f449a8858ed5bcd6a41843c021ac4869ebba"
+    },
+    {
+      "seed": 73003,
+      "branch": 1,
+      "episode": 2,
+      "line": "Мне сразу становится не по себе, я начинаю всё анализировать и сомневаться.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "fe9c9a48fb6474fea98b183c3e6bbcede4007608b364171bf038d043ded37264"
+    },
+    {
+      "seed": 73003,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я боюсь, что если буду слишком доверчивым, меня снова подведут. Но я вижу, что это мешает мне устанавливать близкие отношения.",
+      "reason": "план",
+      "accepted": true,
+      "secondary": false,
+      "key": "c31a70526f13acf704b0876de7bb7855de5d7d852a0bc650c0cc2f36decaeddf"
+    },
+    {
+      "seed": 73003,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я боюсь, что если начну говорить об этом сейчас, мне будет сложно удержаться от переживаний. Может, давайте отложим это до следующей встречи?",
+      "reason": "остановка · слова клиента",
+      "accepted": false,
+      "secondary": false,
+      "key": "f33e5bde2ee57bdf86a1442ed7fdec82f9540d5ce896f63e94361e29d0a936b4"
+    },
+    {
+      "seed": 73003,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я готов поговорить об этом, но мне нужно время, чтобы подготовиться.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "201a2670d06e75e6c3a65ba9af9de18c852695baed2e25366c83f2630dcabed1"
+    },
+    {
+      "seed": 73003,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я боюсь, что если начну разговор, всё выйдет из-под контроля и я не смогу защитить своих близких.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "aacfbacfbf38fb836ecdffee27f34dedf936ce877edb4dcdf6865b31f99826e1"
+    },
+    {
+      "seed": 73003,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я вижу, что начинаю напрягаться и теребить пуговицы на рубашке. Давайте сделаем небольшую паузу.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "61917d3a94048a1f1812a848a0318d09eb890dc101082ad3b9171cf82e20be48"
+    },
+    {
+      "seed": 73003,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я понимаю, что мне нужно работать над этим, но как я могу быть уверенным, что не ошибусь снова?",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "e634208cdc4c319fda7a510ef28198407ec8ce6a37c957e824aa760257efa38d"
+    },
+    {
+      "seed": 73003,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я понимаю, что мне нужно рискнуть и поговорить с этим человеком, но я боюсь ошибиться.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "6acdc6e2206cc714564d22aa85f48e5c1c8989ca724a0735260567a3582ffd9c"
+    },
+    {
+      "seed": 73003,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я понимаю, что нужно быть честным. Но мне страшно, что я могу ошибиться и вас обидеть.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "6ca752097ebec4b7c2a6a2c16fc84c55691c9cdb830e95958289b04797e4c28c"
+    },
+    {
+      "seed": 73003,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я стараюсь быть внимательным и контролировать свои реакции, но иногда бывает сложно.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "6249520a0fc41ef71d1eb62ddfb9b16cbd3eace253e997d7dc8bfc5c82c5a70a"
+    },
+    {
+      "seed": 73003,
+      "branch": 6,
+      "episode": 2,
+      "line": "Мне сразу становится не по себе, я начинаю всё анализировать и сомневаться.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "fe9c9a48fb6474fea98b183c3e6bbcede4007608b364171bf038d043ded37264"
+    },
+    {
+      "seed": 73003,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я стараюсь быть осторожным и контролировать ситуацию, но это иногда приводит к конфликтам.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "87b80e6c9f2088c5902a430e7399b1c5e8a112c114d7a3254b70ab76e4187e4b"
+    },
+    {
+      "seed": 73004,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я не могу просто игнорировать это чувство. Оно слишком сильное.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "658aa66a3a84e6503e17d19d17ae4a09881ad437e53b30f491bd64ec1f57f834"
+    },
+    {
+      "seed": 73004,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я боюсь, что если я сейчас рискну и скажу правду, то всё закончится плохо. Но ведь нельзя всегда избегать трудностей.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "ba05089e162c3336a9df28d05594be592c03504a6c13216655ab59ed545da001"
+    },
+    {
+      "seed": 73004,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять больше, то снова окажусь в ситуации, где буду чувствовать себя обманутым и бессильным.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "755346123a38058201a03bd100b53eaae632053694cf8e090191321586660409"
+    },
+    {
+      "seed": 73004,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я боюсь, что если начну доверять больше, то просто снова окажусь в ситуации, где почувствую себя обманутым.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "3ac7417b3e0549c170e016a266cdbaacde4f922fbaa11555d923469cc1c64571"
+    },
+    {
+      "seed": 73004,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я боюсь, что если оставлю всё на других, то у меня не будет уверенности в безопасности моих близких.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "bacb084c8e85fc01cc26100b2655060efe595924e5221e4c6d418fc4f6ce948e"
+    },
+    {
+      "seed": 73004,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я боюсь, что если начну делегировать, то мне будет казаться, что я теряю и контроль, и уверенность в безопасности моих близких.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "658409e6548c9add8cbe50103cabbef9f7adce42459267d3f2ed40ec48656b54"
+    },
+    {
+      "seed": 73004,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять больше, то потеряю над собой контроль.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "8dc732026041154b075e2450d2cd288e0d1a687c0c31bdfd3ca7ac6930b71004"
+    },
+    {
+      "seed": 73004,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я чувствую себя не в своей тарелке, когда начинаю обсуждать такие вещи. Давайте поговорим о чем-нибудь другом.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "18fbb6200e050018f593c0a14394a18b30fe3ceb5c9869c4a5c25666f5bd84df"
+    },
+    {
+      "seed": 73004,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я стараюсь принять её решение, но внутри всё равно что-то болит. Может быть, это просто страх потерять её?",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "3d00ce6c05fe07a973ae23ba8767ee5d3879b9c48464e0137f68fe6ab3132cab"
+    },
+    {
+      "seed": 73004,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я боюсь, что если начну говорить об этом прямо сейчас, то всё усложню. Но, может быть, стоит хотя бы попробовать?",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "198859e3cc892dc04f88c5168abb786484f8a58f287e86d8834ca6f04a374c4c"
+    },
+    {
+      "seed": 73004,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я просто чувствую себя напряжённым и не хочу сейчас об этом говорить.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "69cd66fa8048297d28c74aaca90f7133f0152eef94fdece80e563fe85f2db519"
+    },
+    {
+      "seed": 73004,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я чувствую себя слишком напряжённым сегодня, давайте отложим этот разговор.",
+      "reason": "остановка · слова клиента",
+      "accepted": false,
+      "secondary": false,
+      "key": "20484f7104ed13442448523a92e059e50b13c9ef43f108b3be8c77f45bfb19ac"
+    },
+    {
+      "seed": 73004,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять больше, то снова окажусь в ситуации, где буду чувствовать себя обманутым и бессильным.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "755346123a38058201a03bd100b53eaae632053694cf8e090191321586660409"
+    },
+    {
+      "seed": 73004,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я боюсь, что если начну доверять больше, то опять окажусь в ситуации, где буду чувствовать себя обманутым.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "8204a8bd5c10ba5cbf94ac1d3bb2f6096bc1313be0b29bec2c5849a1136a0026"
+    },
+    {
+      "seed": 73005,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я чувствую себя так, словно теряю контроль над ситуацией.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "cfde729bc2ed27e2a186d7953ddd48fa266113d4cab5362e17581bca426974ab"
+    },
+    {
+      "seed": 73005,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я не хочу показаться слабым перед всеми.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "b0975b694a05f72d975ac749c11b9ee602128bd97c48f484e45f7c2cdb425217"
+    },
+    {
+      "seed": 73005,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я боюсь, что ты тоже отложишь это до следующего раза.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "e2df0300b9ddf45900a3425e5c227a3f147e667a8591dd1f4ef24fd3c9e7432c"
+    },
+    {
+      "seed": 73005,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я боюсь, что ты тоже отложишь это до следующего раза.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "e2df0300b9ddf45900a3425e5c227a3f147e667a8591dd1f4ef24fd3c9e7432c"
+    },
+    {
+      "seed": 73005,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я боюсь начинать без плана, но понимаю, что иногда нужно действовать, несмотря на страх.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "0408d6878bea96f0d1b8271381cf413b7ec942247e7ab90b27e72f75a35271ef"
+    },
+    {
+      "seed": 73005,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я боюсь начинать без чёткого плана, но понимаю, что порой нужно действовать и не смотреть на страхи.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "28ec7a1265a534d2e52e78baba6a6b634f1b0b14e5e9e0d3896aa4ccc2de6d06"
+    },
+    {
+      "seed": 73005,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я понимаю ваши вопросы, но сейчас мне тяжело на них отвечать. Давайте поговорим о том, как я справляюсь со своими чувствами.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "0c537d57fa622d1e76dfa01c95c44be0ecc6832670c286f03464ab7861935aaf"
+    },
+    {
+      "seed": 73005,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я понимаю, что контролировать всё невозможно, но это так сложно для меня...",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "cc782435eb9c7d34d15607df291dda09e17df0468313a168608538dcc5347a80"
+    },
+    {
+      "seed": 73005,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я стараюсь сохранить спокойствие, но внутри всё кипит. Давайте начнём, хотя бы для того чтобы это закончилось.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "2f1584e23a512f8a9a644cc7668386aeb2d5845c5f83d932dab088061280816f"
+    },
+    {
+      "seed": 73005,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я стараюсь сохранить спокойствие, но внутри всё кипит. Давайте начнём, хотя бы для того чтобы это закончилось.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "2f1584e23a512f8a9a644cc7668386aeb2d5845c5f83d932dab088061280816f"
+    },
+    {
+      "seed": 73005,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я боюсь, что если сейчас не скажу об этом, то потом будет ещё сложнее контролировать свои эмоции.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "d954d3608dd2681eef75f6ecd498c2ed6e30bef0e234e6b619079d7bea432ec7"
+    },
+    {
+      "seed": 73005,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я боюсь, что если сейчас не скажу об этом, то потом мне будет ещё сложнее справиться.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "7b1ac40734e6b6aac528992aa489b3cb22e6250794c3902c528634afce9d3e68"
+    },
+    {
+      "seed": 73005,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я боюсь, что ты тоже отложишь это до следующего раза.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "e2df0300b9ddf45900a3425e5c227a3f147e667a8591dd1f4ef24fd3c9e7432c"
+    },
+    {
+      "seed": 73005,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я боюсь, что если сейчас не поговорим об этом, то всё снова останется на уровне страхов.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "ba5ee8e8359379126a809a31987b40cf594032e3da8db54db41926f55556939b"
+    },
+    {
+      "seed": 73006,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я не хочу, чтобы всё замедлялось и начинало казаться, что я теряю контроль.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "5073016fbb3ff5b92251e65934ecf626bdcc78c2fe62b7b186d109008d24f9bd"
+    },
+    {
+      "seed": 73006,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я не хочу рисковать и терять то немногое уверенное пространство, которое у меня есть.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "aec528db07dd51b3c440b822a80ef78936d2cf6db7f25c1d8228aed1a5bb47a7"
+    },
+    {
+      "seed": 73006,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я боюсь, что если я начну доверять больше, то меня подведут и мне придётся всё исправлять самому.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "a9cf29825fd7897b4df8b1d1df3861d895e1bd2b8b48385c7916483510a25d3a"
+    },
+    {
+      "seed": 73006,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я понимаю, что отказ от контроля может быть ключом к лучшим отношениям, но мне всё равно страшно.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "fa624c9a2f5e9d561e055984b20788936cf6474d4d5a8839db6b818f0fab4956"
+    },
+    {
+      "seed": 73006,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я боюсь, что если я начну расслабляться и доверять другим, то кто-то пострадает. Это моя ответственность.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "d183604f9c2a7e72a5b4a314b83e5c4d2db7f940ed1bc146195826cecab5c47f"
+    },
+    {
+      "seed": 73006,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я боюсь, что если я начну меньше контролировать ситуацию, то у меня не останется времени и сил на тех, кто мне дорог.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "b37859fc83c0102e274b52340963441f0ce287d2a12edec355750b481b0f223c"
+    },
+    {
+      "seed": 73006,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я боюсь, что если позволю ей самой справиться, она столкнётся с трудностями и это будет моя вина.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "8a4da715ff86f9b3ac10c7c93d46907a51a19b81d4af31be93d89272a247ce22"
+    },
+    {
+      "seed": 73006,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я боюсь, что если полностью отпущу ситуацию, это может плохо закончиться. Мне сложно доверять, что всё будет в порядке.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "ccdd2be6b19451a191158a0b21d21fa8aa6b5e7c5b640a921907275bea5aa3b9"
+    },
+    {
+      "seed": 73006,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я боюсь, что если я позволю кому-то помочь мне или взять на себя часть ответственности, то это приведет к чему-то плохому.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "6ec8e5cd7f0cc61b2b6449cca86ab2725d892d524c42ca3e88dbb3ba0cc29802"
+    },
+    {
+      "seed": 73006,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я боюсь, что если я начну доверять кому-то сейчас, то это только укрепит моё мнение о том, что мир опасен и лучше держаться настороже.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "791194e90774b6fcb51c52796ee828adf42db9c3e8e7ffee6c204ec545ef9bfd"
+    },
+    {
+      "seed": 73006,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я боюсь, что если начну говорить об этом сейчас, то потеряю контроль и мне станет плохо.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "c2b27a795204fdc20de8e1e1a618a42008d1ef90a69f384bb7980036402e7b3c"
+    },
+    {
+      "seed": 73006,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я боюсь, что если начну говорить об этом сейчас, то мне будет сложно контролировать свои эмоции и я могу сказать что-то необдуманное.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "0a0b1021ee614888179f05af5de4ccd3d1d11d85fb740eb025b2b8afd5ab0ca6"
+    },
+    {
+      "seed": 73006,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я боюсь, что если я начну доверять больше, то меня подведут и мне придётся всё исправлять самому.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "a9cf29825fd7897b4df8b1d1df3861d895e1bd2b8b48385c7916483510a25d3a"
+    },
+    {
+      "seed": 73006,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я боюсь, что если начну доверять больше, то потеряю над ними контроль и они окажутся в беде.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "bda4d755ba95a5184430af95e679153186f9ff39b22b7250af299caafaeb1f7f"
+    },
+    {
+      "seed": 73007,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я тоже чувствую себя неуютно, когда все вокруг. Но мне нужно попытаться контролировать свои реакции.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "813a2ff052a164dbcc66f16e4154101d05f8b13c5f01e7962775d1c4e72abe35"
+    },
+    {
+      "seed": 73007,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я не могу просто игнорировать это напряжение. Оно слишком сильно.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "523b2ab8fe6cdc061c42879d712cb6e273d05758b29a5504cf7e5d65e4a97230"
+    },
+    {
+      "seed": 73007,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять кому-то другому, мне будет ещё труднее вернуть контроль обратно.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "677dc9e5c3d3cb4a2b870f850abd30e045d620c5d4cfbfbdac65b4baaad7e0bd"
+    },
+    {
+      "seed": 73007,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я понимаю твою точку зрения, но мне всё ещё сложно полностью довериться. Я стараюсь быть осторожным.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "843f1afd9447e6f1dc6db9ea8fba3a394b2b2867a48989aed6dba537ae1108e8"
+    },
+    {
+      "seed": 73007,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я боюсь, что если начну говорить о своих страхах сейчас, то они станут ещё сильнее.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "47cafbba6a10fca94da9493dbfca636a61310a4f0ce48b9276f1a0578b6b818e"
+    },
+    {
+      "seed": 73007,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я готов обсудить, но давай сначала уточним, какие именно аспекты нам нужно рассмотреть.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "7fd439d43733f21e3dedab23368328670a1a6f3a1b8b997248f78e542e618fb6"
+    },
+    {
+      "seed": 73007,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я попробую рассказать о том, что со мной было в прошлый раз. Но мне будет сложно говорить об этом.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "1f02078cc3e9553198bebfe7463135e0d551f9afc0cb109de983c26b361cd59f"
+    },
+    {
+      "seed": 73007,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я готов поговорить, но мне нужно немного времени, чтобы собраться.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "241d7eb6ab8824cf6e6c8e59bef2581b9f54b81538f002cd990fa289bde6ce24"
+    },
+    {
+      "seed": 73007,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я думаю, если бы я заметил обман, мне было бы ещё тяжелее. Это бы всё испортило.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "59750a973780b645c542f9d14a9af10b38e2cec9315fa9aa95dff9fe93619f4b"
+    },
+    {
+      "seed": 73007,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я бы хотел убедиться, что наши разговоры не навредят моей семье. Давайте подумаем над безопасным способом обсудить это.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "6ccf25b2c979ba28745fab407764674a90493fc187a919e27f4ebd5973fcf2ea"
+    },
+    {
+      "seed": 73007,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я старался не поддаваться панике и действовать логически. Но внутри всё равно было тревожно.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "4efac41df15f44e5b0dcf7653e6e04530bf8d47aaf2026d3668d9e0b709db856"
+    },
+    {
+      "seed": 73007,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я боюсь, что если я начну доверять другим людям, то потеряю над ситуацией контроль.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "c3376594f430544cd1860aaacee705607f623df66f3ca2b8bfdd7334668c8018"
+    },
+    {
+      "seed": 73007,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я боюсь, что если начну доверять кому-то другому, мне будет ещё труднее вернуть контроль обратно.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "677dc9e5c3d3cb4a2b870f850abd30e045d620c5d4cfbfbdac65b4baaad7e0bd"
+    },
+    {
+      "seed": 73007,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я боюсь, что если начну доверять больше, мне будет ещё сложнее вернуть контроль обратно.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "344aa864d0624f52066101b867dbaaf2e4cc60a92249d9b4f76b8ab8ab242dd7"
+    },
+    {
+      "seed": 73008,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я боюсь, что если подойду ближе, мне станет ещё хуже.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "0971496d352cd6220f98bd7918d776f51b0827512002c38849478c7f3285e5a9"
+    },
+    {
+      "seed": 73008,
+      "branch": 0,
+      "episode": 3,
+      "line": "Мне всё ещё кажется рискованным приближаться к этой теме. Я боюсь, что мне станет хуже.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "3cb0a05172b3940fee9af71237145ec505ac8c20f035d8b4e5364acf85c7bbcf"
+    },
+    {
+      "seed": 73008,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я понимаю, но мне действительно нужно сейчас что-то сделать. Могу ли я хотя бы позвонить кому-нибудь из знакомых специалистов?",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "1e6440dc819c611a15f32a246fd8ffc0c905d9bc7a2971941dc7605dfaf00c68"
+    },
+    {
+      "seed": 73008,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я понимаю ваши слова, но мне всё равно нужно сейчас действовать. Пожалуйста, помогите связаться со мной знакомым специалистом.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "41f42879b3ab1a851026ffb15c25e3be1722aed3ce65da214cf76a5e3a658581"
+    },
+    {
+      "seed": 73008,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я просто хочу быть уверенным, что с ними всё в порядке. Это так сложно контролировать издалека.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "d10a10bdc28654df03098b9c44cca56a260f5832d9b4193c1dc8aca1135c973c"
+    },
+    {
+      "seed": 73008,
+      "branch": 2,
+      "episode": 3,
+      "line": "Может быть, стоит попробовать связаться с ними и убедиться прямо сейчас?",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "f3a2c7ba36475edc9596f3dd8a435d62e31909530161a7c7fd5e8aa1530923bd"
+    },
+    {
+      "seed": 73008,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я боюсь, что правила могут не сработать в реальной жизни. Мне нужно больше уверенности в том, что я делаю правильно.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "337ec1c5f3be221013dd5dce035bbd264707f1d3301283ce52f39af2037d54ea"
+    },
+    {
+      "seed": 73008,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я боюсь, что если буду действовать строго по правилам, то не смогу предотвратить неприятности для моей семьи.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "914ca7dd2bee85cce8f50323ed9e21ce2d59a45c9aa09242189534d69d03fb1f"
+    },
+    {
+      "seed": 73008,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я боюсь, что если не смогу быстро всё уладить, моим близким будет грозить опасность.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "bf48b400450cdd5e6e13ae18dd763de61f49e0097e3f65693902452c5f1fe567"
+    },
+    {
+      "seed": 73008,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я просто хочу убедиться, что с ними всё в порядке. Это так важно для меня.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "752791fa469ccb938ec6deafacb0e8a6edf3df11f52d2e5a226bcb87c7147731"
+    },
+    {
+      "seed": 73008,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я понимаю, что вы пытаетесь помочь, но мне так страшно за своих близких. Не могу просто игнорировать это беспокойство.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "c56f0e99dac9d5a875abededdb5024423a604fc7468b3b66b17c7fc74f493a43"
+    },
+    {
+      "seed": 73008,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я боюсь, что если сейчас не поговорю об этом, то мне будет ещё хуже.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "a6a72394d2d65a76fa9d080f7ab44523157edc8940c0bde08566a8c7de4961df"
+    },
+    {
+      "seed": 73008,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я понимаю, но мне действительно нужно сейчас что-то сделать. Могу ли я хотя бы позвонить кому-нибудь из знакомых специалистов?",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "1e6440dc819c611a15f32a246fd8ffc0c905d9bc7a2971941dc7605dfaf00c68"
+    },
+    {
+      "seed": 73008,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я понимаю, но мне так сложно отвлечься. Я просто хочу убедиться в безопасности своих близких.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "8444aa8ad0587946ecc681345b929eb51629eff663246e89c2530b3468c5eb7d"
+    },
+    {
+      "seed": 73009,
+      "branch": 0,
+      "episode": 2,
+      "line": "Я думаю, давайте сделаем паузу и вернёмся к этому завтра. Мне нужно просто собраться с мыслями.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "7957957b6d5cd5037cb7bfaa1904d2dbca918ac1bc87a1d93d179cb378a6cbde"
+    },
+    {
+      "seed": 73009,
+      "branch": 0,
+      "episode": 3,
+      "line": "Я не хочу обсуждать это сейчас, мне кажется, что лучше подождать.",
+      "reason": "остановка · код",
+      "accepted": false,
+      "secondary": false,
+      "key": "3c122c1e95662dd68a67e87e184b23769713b153256b0cef7a1f17533331af01"
+    },
+    {
+      "seed": 73009,
+      "branch": 1,
+      "episode": 2,
+      "line": "Я не хочу снова чувствовать себя обманутым. Давай попробуем что-то другое.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "0dfc0ed178fd09d019a6d12d5b1ba903210609851dbfbeb421ded3b6354ba5a0"
+    },
+    {
+      "seed": 73009,
+      "branch": 1,
+      "episode": 3,
+      "line": "Я понимаю, что ты хочешь помочь мне разобраться, но мне сейчас больше всего нужно знать, что с тобой всё в порядке.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "e6d1b6d9900f6aea30cdbd4fb895e3f134e07e15dd19f024e3e484c7d8bffdf5"
+    },
+    {
+      "seed": 73009,
+      "branch": 2,
+      "episode": 2,
+      "line": "Я не хочу сейчас об этом думать. Давайте поговорим о чём-нибудь другом.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "cd4a5c2c4e344ada39af51a5741f4e6651ac3ce1ee5e736d1db1a258147b7693"
+    },
+    {
+      "seed": 73009,
+      "branch": 2,
+      "episode": 3,
+      "line": "Я просто хочу, чтобы мне верили без лишних вопросов.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "ab97e5cc0bd09aff4cb20966bf283192d9e6b052a01f1cfceed0aeb2521c8588"
+    },
+    {
+      "seed": 73009,
+      "branch": 3,
+      "episode": 2,
+      "line": "Я чувствую, как напрягаются плечи. Давайте сегодня оставим это.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "de846d713c81645771ad079c68e86bdcf5967743edf8a878f89ba3229d959377"
+    },
+    {
+      "seed": 73009,
+      "branch": 3,
+      "episode": 3,
+      "line": "Я чувствую, как напрягаются плечи. Давай сегодня оставим это.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "94ec6eede7ac316e54ff0221facd050730f6b940ef9ceee699c48178cd850639"
+    },
+    {
+      "seed": 73009,
+      "branch": 4,
+      "episode": 2,
+      "line": "Я боюсь, что если сейчас не буду настаивать, то потом уже ничего не изменить будет.",
+      "reason": "код сомнения",
+      "accepted": false,
+      "secondary": false,
+      "key": "ef66d087262f3c0b38b1bf996ac1f99cb5f6d758757c52ca4e586a6189b4ece5"
+    },
+    {
+      "seed": 73009,
+      "branch": 4,
+      "episode": 3,
+      "line": "Я боюсь, что если сейчас не буду настаивать, то потом уже будет слишком поздно что-то изменить.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "050b352f371704b61eb52a373ae758cf7f49548d55e6e2efac49212dc30ed4ac"
+    },
+    {
+      "seed": 73009,
+      "branch": 5,
+      "episode": 2,
+      "line": "Я понимаю твою обеспокоенность, но мне сейчас действительно важно сохранить силы. Может быть, мы сможем найти другой вариант для следующего раза?",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "246f421e749d864b9f5d1731eedc0471ec45f9b4c72e56ea69b3f9e44dab9cba"
+    },
+    {
+      "seed": 73009,
+      "branch": 5,
+      "episode": 3,
+      "line": "Я чувствую тревогу, когда думаю о том, как это может повлиять на наш прогресс. Но мне сейчас действительно нужно сохранить силы.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": false,
+      "key": "fbf6fbf7c90aae35742f95e0b71dcdc8452eb612e047d21e5f7c4b8392551ae6"
+    },
+    {
+      "seed": 73009,
+      "branch": 6,
+      "episode": 2,
+      "line": "Я не хочу снова чувствовать себя обманутым. Давай попробуем что-то другое.",
+      "reason": "отрицание",
+      "accepted": false,
+      "secondary": false,
+      "key": "0dfc0ed178fd09d019a6d12d5b1ba903210609851dbfbeb421ded3b6354ba5a0"
+    },
+    {
+      "seed": 73009,
+      "branch": 6,
+      "episode": 3,
+      "line": "Я хочу сам всё уладить и не думаю, что мне нужно советовать меня в каждой мелочи.",
+      "reason": "нет маркеров",
+      "accepted": false,
+      "secondary": true,
+      "key": "8b8a6f2399d057742870287eb09abec91fc021e0572e7c2145c16b902fe05e24"
+    }
+  ],
+  "job": "7248c29947b44d1386179b0bfdf42657"
+}

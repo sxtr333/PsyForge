@@ -1,0 +1,3846 @@
+{
+  "job": "7248c29947b44d1386179b0bfdf42657",
+  "model": "qwen2.5:14b-instruct",
+  "weights": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "partition": "training",
+  "commitment": "7a9843f948b6d9a6a2787dfe64e5e7f0920b243876acd45d78256960ebad90e7",
+  "courses": {
+    "Расстановка": {
+      "meetings": 20,
+      "placed": 13,
+      "positions": {
+        "На одной линии": 4,
+        "Большая дистанция": 4,
+        "Двое рядом": 4,
+        "Треугольник": 1
+      },
+      "movements": 117,
+      "blocked": 7,
+      "paths": {
+        "Первая проба": 10,
+        "Разбор препятствия": 7,
+        "Без прежнего плана": 2,
+        "После остановки": 1
+      },
+      "endings": {
+        "код сомнения": 4,
+        "остановка · код": 7,
+        "отрицание": 4,
+        "нет маркеров": 5
+      },
+      "changed": 10
+    },
+    "Психодинамическая": {
+      "meetings": 20,
+      "placed": 0,
+      "positions": {},
+      "movements": 0,
+      "blocked": 0,
+      "paths": {
+        "Первая проба": 10,
+        "Без прежнего плана": 4,
+        "Разбор препятствия": 4,
+        "После остановки": 1,
+        "Границы обсуждения": 1
+      },
+      "endings": {
+        "код сомнения": 10,
+        "нет маркеров": 6,
+        "план": 2,
+        "остановка · код": 1,
+        "отрицание": 1
+      },
+      "changed": 13
+    },
+    "КПТ": {
+      "meetings": 20,
+      "placed": 0,
+      "positions": {},
+      "movements": 0,
+      "blocked": 0,
+      "paths": {
+        "Первая проба": 10,
+        "Разбор препятствия": 5,
+        "Без прежнего плана": 4,
+        "После остановки": 1
+      },
+      "endings": {
+        "нет маркеров": 10,
+        "код сомнения": 8,
+        "остановка · слова клиента": 1,
+        "остановка · код": 1
+      },
+      "changed": 13
+    },
+    "Гештальт": {
+      "meetings": 20,
+      "placed": 0,
+      "positions": {},
+      "movements": 0,
+      "blocked": 0,
+      "paths": {
+        "Первая проба": 10,
+        "Разбор препятствия": 6,
+        "Без прежнего плана": 4
+      },
+      "endings": {
+        "код сомнения": 15,
+        "нет маркеров": 5
+      },
+      "changed": 15
+    },
+    "Схема-терапия": {
+      "meetings": 20,
+      "placed": 0,
+      "positions": {},
+      "movements": 0,
+      "blocked": 0,
+      "paths": {
+        "Первая проба": 10,
+        "Без прежнего плана": 4,
+        "Границы обсуждения": 1,
+        "Разбор препятствия": 5
+      },
+      "endings": {
+        "код сомнения": 16,
+        "нет маркеров": 3,
+        "отрицание": 1
+      },
+      "changed": 13
+    },
+    "ДПТ": {
+      "meetings": 20,
+      "placed": 0,
+      "positions": {},
+      "movements": 0,
+      "blocked": 0,
+      "paths": {
+        "Первая проба": 10,
+        "Разбор препятствия": 6,
+        "Без прежнего плана": 4
+      },
+      "endings": {
+        "нет маркеров": 13,
+        "отрицание": 5,
+        "код сомнения": 1,
+        "остановка · слова клиента": 1
+      },
+      "changed": 10
+    },
+    "Комбинация": {
+      "meetings": 20,
+      "placed": 0,
+      "positions": {},
+      "movements": 0,
+      "blocked": 0,
+      "paths": {
+        "Первая проба": 10,
+        "Без прежнего плана": 6,
+        "Разбор препятствия": 3,
+        "После остановки": 1
+      },
+      "endings": {
+        "код сомнения": 6,
+        "нет маркеров": 10,
+        "план": 1,
+        "отрицание": 2,
+        "остановка · код": 1
+      },
+      "changed": 11
+    }
+  },
+  "rows": [
+    {
+      "seed": 73000,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": [
+        "Видение",
+        "Отец",
+        "Близость"
+      ],
+      "layout": "На одной линии",
+      "movements": 9,
+      "blocked": 1,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 2,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Предложить решение",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73000,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Видение",
+        "Выбор",
+        "Ответственность"
+      ],
+      "layout": "Большая дистанция",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Видение",
+        "Вина",
+        "Страх"
+      ],
+      "layout": "На одной линии",
+      "movements": 9,
+      "blocked": 3,
+      "actual": "Взять паузу",
+      "control": "Настаивать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Настаивать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Настаивать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Настаивать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Настаивать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Настаивать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Настаивать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Настаивать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Настаивать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Настаивать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Настаивать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73001,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Настаивать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Выбор",
+        "Ответственность",
+        "Видение"
+      ],
+      "layout": "На одной линии",
+      "movements": 9,
+      "blocked": 1,
+      "actual": "Поддержать",
+      "control": "Поддержать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Поддержать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 2,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "план",
+      "outcome": "План",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Поддержать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": "expectation",
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": false
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Предложить решение",
+      "control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Поддержать",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Настаивать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Взять паузу",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Поддержать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Предложить решение",
+      "control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Поддержать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Границы обсуждения",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Поддержать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Поддержать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Поддержать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Взять паузу",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "план",
+      "outcome": "План",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Поддержать",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73002,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": "expectation",
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": false
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Взять паузу",
+      "followup": [
+        "Поддержать"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 2,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Уточнить",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "После остановки",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Взять паузу",
+            "match": null
+          }
+        ]
+      },
+      "stages": 1,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "план",
+      "outcome": "План",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 4,
+      "ending": "остановка · слова клиента",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Уточнить",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "После остановки",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Уточнить",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Уточнить",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Уточнить",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73003,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Вина",
+        "Ответственность",
+        "Выбор"
+      ],
+      "layout": "Двое рядом",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Вина",
+        "Ответственность",
+        "Граница"
+      ],
+      "layout": "Большая дистанция",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 3,
+      "ending": "остановка · слова клиента",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73004,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Вина",
+        "Выбор",
+        "Ответственность"
+      ],
+      "layout": "На одной линии",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Ответственность",
+        "Вина",
+        "Страх"
+      ],
+      "layout": "Двое рядом",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Настаивать",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Поддержать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Предложить решение",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Предложить решение",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Настаивать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73005,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Настаивать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": [
+        "Видение",
+        "Выбор",
+        "Вина"
+      ],
+      "layout": "Двое рядом",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Вина",
+        "Ответственность",
+        "Видение"
+      ],
+      "layout": "Двое рядом",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Предложить решение",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Предложить решение",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Отказаться",
+      "control": "Предложить решение",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Предложить решение",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Предложить решение",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Отказаться",
+      "control": "Предложить решение",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73006,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Отказаться",
+      "control": "Предложить решение",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": [
+        "Вина",
+        "Выбор",
+        "Видение"
+      ],
+      "layout": "Большая дистанция",
+      "movements": 9,
+      "blocked": 2,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": [
+        "Выбор",
+        "Видение",
+        "Я в детстве"
+      ],
+      "layout": "Большая дистанция",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 1,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Отказаться",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Признать ошибку",
+      "followup": [
+        "Обозначить границу"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Взять паузу",
+      "followup": [
+        "Обозначить границу"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Признать ошибку",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73007,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": [
+        "Вина",
+        "Выбор",
+        "Ответственность"
+      ],
+      "layout": "Треугольник",
+      "movements": 9,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Обозначить границу",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 2,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Уточнить",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 3,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Обозначить границу",
+      "followup": [
+        "Обозначить границу"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "После остановки",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Уточнить",
+      "followup": [
+        "Обозначить границу"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Обозначить границу",
+      "control": "Обозначить границу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Обозначить границу",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Уточнить",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Обозначить границу",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Уточнить",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Обозначить границу",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Уточнить",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Обозначить границу",
+      "followup": [
+        "Обозначить границу"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Взять паузу",
+      "control": "Уточнить",
+      "followup": [
+        "Обозначить границу"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 3,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Обозначить границу",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73008,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "После остановки",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Уточнить",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 0,
+      "episode": 2,
+      "technique": 0,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 2,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Предложить решение",
+      "control": "Поддержать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 0,
+      "episode": 3,
+      "technique": 0,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Предложить решение",
+            "match": null
+          }
+        ]
+      },
+      "stages": 2,
+      "ending": "остановка · код",
+      "outcome": "Остановка",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Взять паузу",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 1,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Поддержать",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 1,
+      "episode": 3,
+      "technique": 1,
+      "path": "Границы обсуждения",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Взять паузу",
+      "followup": [
+        "Взять паузу"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 2,
+      "episode": 2,
+      "technique": 2,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Поддержать",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 2,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Взять паузу",
+      "followup": [
+        "Настаивать"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 3,
+      "episode": 2,
+      "technique": 3,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Поддержать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 3,
+      "episode": 3,
+      "technique": 3,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 4,
+      "episode": 2,
+      "technique": 4,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "код сомнения",
+      "outcome": "Сомнение",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Настаивать",
+      "control": "Поддержать",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 4,
+      "episode": 3,
+      "technique": 4,
+      "path": "Разбор препятствия",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Настаивать",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Отказаться",
+      "control": "Взять паузу",
+      "followup": [
+        "Признать ошибку"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 5,
+      "episode": 2,
+      "technique": 5,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Признать ошибку",
+      "control": "Поддержать",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 5,
+      "episode": 3,
+      "technique": 5,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Признать ошибку",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Взять паузу",
+      "followup": [
+        "Уточнить"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 6,
+      "episode": 2,
+      "technique": 1,
+      "path": "Первая проба",
+      "trial": {
+        "skill": null,
+        "examples": []
+      },
+      "stages": 5,
+      "ending": "отрицание",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Уточнить",
+      "control": "Поддержать",
+      "followup": [
+        "Отказаться"
+      ]
+    },
+    {
+      "seed": 73009,
+      "branch": 6,
+      "episode": 3,
+      "technique": 2,
+      "path": "Без прежнего плана",
+      "trial": {
+        "skill": null,
+        "examples": [
+          {
+            "day": 1,
+            "action": "Уточнить",
+            "match": null
+          }
+        ]
+      },
+      "stages": 5,
+      "ending": "нет маркеров",
+      "outcome": "План не подтверждён текстом",
+      "cast": null,
+      "layout": null,
+      "movements": 0,
+      "blocked": 0,
+      "actual": "Поддержать",
+      "control": "Взять паузу",
+      "followup": [
+        "Отказаться"
+      ]
+    }
+  ]
+}

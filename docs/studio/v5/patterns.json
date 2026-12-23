@@ -1,0 +1,237 @@
+{
+  "study": "9cbd4029042c4efba4cfcb67cd9a939b",
+  "branches": [
+    {
+      "triples": 3800,
+      "changed": 2409,
+      "returned": 793,
+      "retained": 842,
+      "other": 774,
+      "after": 321,
+      "after_returns": 98,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2072,
+      "returned": 819,
+      "retained": 903,
+      "other": 350,
+      "after": 246,
+      "after_returns": 92,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2106,
+      "returned": 811,
+      "retained": 896,
+      "other": 399,
+      "after": 248,
+      "after_returns": 91,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2390,
+      "returned": 785,
+      "retained": 841,
+      "other": 764,
+      "after": 318,
+      "after_returns": 94,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2072,
+      "returned": 819,
+      "retained": 903,
+      "other": 350,
+      "after": 246,
+      "after_returns": 92,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2164,
+      "returned": 875,
+      "retained": 909,
+      "other": 380,
+      "after": 266,
+      "after_returns": 99,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2087,
+      "returned": 819,
+      "retained": 900,
+      "other": 368,
+      "after": 245,
+      "after_returns": 92,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    },
+    {
+      "triples": 3800,
+      "changed": 2050,
+      "returned": 811,
+      "retained": 910,
+      "other": 329,
+      "after": 245,
+      "after_returns": 92,
+      "example": {
+        "seed": 12050,
+        "sequence": [
+          {
+            "episode": 9,
+            "action": "Настаивать",
+            "load": 22
+          },
+          {
+            "episode": 13,
+            "action": "Уйти",
+            "load": 53
+          },
+          {
+            "episode": 34,
+            "action": "Настаивать",
+            "load": 37
+          }
+        ]
+      }
+    }
+  ]
+}

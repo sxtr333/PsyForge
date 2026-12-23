@@ -1,0 +1,54 @@
+runs/studio/series/7248c29947b44d1386179b0bfdf42657.sqlite
+{
+  "events": 960,
+  "recordings": 30,
+  "same_code": false,
+  "reproduced": true,
+  "model": "qwen2.5:14b-instruct",
+  "unique_draws": 4934,
+  "replays": 7254,
+  "generated": 0
+}
+runs/studio/series/9cbd4029042c4efba4cfcb67cd9a939b.sqlite
+{
+  "events": 120000,
+  "recordings": 150,
+  "same_code": false,
+  "reproduced": true
+}
+runs/studio/series/ad50528c03e048f5ae3fbd5a823597da.sqlite
+{
+  "events": 96,
+  "recordings": 3,
+  "same_code": false,
+  "reproduced": true,
+  "model": "qwen2.5:14b-instruct",
+  "unique_draws": 441,
+  "replays": 688,
+  "generated": 0
+}
+runs/studio/series/d6a40ae570f64c9a9c151e44a01b90e8.sqlite
+{
+  "events": 960,
+  "recordings": 30,
+  "same_code": false,
+  "reproduced": true,
+  "model": "qwen2.5:14b-instruct",
+  "unique_draws": 4735,
+  "replays": 7264,
+  "generated": 0
+}
+runs/studio/series/d83dc5e501784de5819d2d71ee14737f.sqlite
+{
+  "events": 14400,
+  "recordings": 30,
+  "same_code": false,
+  "reproduced": true
+}
+runs/studio/series/dc786b33c64f40869f752af8de65ee0b.sqlite
+{
+  "events": 14400,
+  "recordings": 30,
+  "same_code": false,
+  "reproduced": true
+}

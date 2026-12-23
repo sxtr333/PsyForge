@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PsyForge · Три дня</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#17233c;font:16px/1.48 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:28px 24px}header,.row,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-weight:730;font-size:21px;border-bottom:1px solid #d5dce7;padding-bottom:18px}small,.hint{color:#53647c;font-size:14px;font-weight:450}.label{letter-spacing:.11em;text-transform:uppercase;font-size:12px;font-weight:750;color:#3b5dbc}b{color:#2655b9}h1{font-size:clamp(28px,5vw,43px);line-height:1.16;letter-spacing:-.04em;margin:28px 0 7px}p{margin:6px 0 18px}.tools{margin:20px 0}.group{display:flex;flex-wrap:wrap;gap:6px}button,select{font:inherit;font-weight:550;font-size:14px;color:#243859;background:white;border:1px solid #d1d9e7;border-radius:10px;padding:11px 14px;cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid #86afff}button[aria-pressed=true],button:hover{background:#1d3971;color:white}section{border:1px solid #dbe1ec;background:#fff;border-radius:18px;padding:23px;margin:12px 0}.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}.case{border:1px solid #d8e0ef;padding:18px;border-radius:13px;min-width:0}.case h3{margin:0;font-size:18px}.case p{min-height:50px;margin:12px 0}.time{font-variant-numeric:tabular-nums;font-weight:700;font-size:23px;margin:14px 0 9px}.ok,.no{display:inline-block;font-size:14px;font-weight:600;padding:5px 9px;border-radius:6px;background:#dff4e9;color:#116347}.no{background:#fff0e3;color:#994418}.num{font-variant-numeric:tabular-nums;font-size:30px;font-weight:700;letter-spacing:-.02em}h2{font-size:22px;letter-spacing:-.02em;margin:14px 0 20px;line-height:1.25}.track{display:flex;gap:5px}.track span{padding:7px 1px;text-align:center;flex:1;background:#edf1f7;color:#62718b;border-radius:6px;font-size:13px}.track .marked{color:white;background:#2b5dc6}.split{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.split div{display:flex;flex-direction:column}summary{cursor:pointer;font-weight:600;color:#2a4779}details{margin-top:16px;border-top:1px solid #e1e6f0;padding-top:15px}details p{font-size:15px}#event{min-height:28px}#tag{font-size:14px;padding-top:8px;color:#496182}.tagicon{display:inline-block;width:17px;height:18px;background:linear-gradient(90deg,#2854ca 22%,transparent 22% 39%,#2854ca 39% 61%,transparent 61% 78%,#2854ca 78%);margin-right:8px}
+@media(max-width:670px){main{padding:16px 12px}.compare{grid-template-columns:1fr;gap:10px}section{padding:15px}.case{padding:13px}.case p{min-height:0}.num{font-size:21px}.hint,small{font-size:13px}.tools{gap:7px}button,select{padding:10px 9px;font-size:13px}.split{gap:6px}h2{font-size:19px}}
+</style></head>
+<body><main><header><span><i class="tagicon"></i>PsyForge</span><small>Синтетический пример · Без нейросети</small></header>
+<h1>Час тишины на три дня</h1>
+<p>Одна семья пробует два способа договориться. На третий день меняются планы. Сохранится ли свободный час?</p>
+<div class="tools"><div class="group"><select id="case" aria-label="Номер примера"></select><button id="diff">Где исходы разные</button><button id="counter">Где выигрывает B</button></div><button id="memory" aria-pressed="true">Память включена</button></div>
+<section><div class="row"><span id="who" class="label"></span><div class="group" id="days"><button>День 1</button><button>День 2</button><button>День 3</button></div></div>
+<div id="tag"></div><h2 id="event" aria-live="polite"></h2>
+<div class="compare" id="compare"></div></section>
+<section><span class="label">Третий день · 40 учебных пар</span>
+<div class="split" id="score"></div><p id="ties" class="hint"></p>
+<details open><summary>Что показал полный перебор</summary><p id="exact"></p></details>
+<details><summary>Как устроены правила</summary>
+<p>У мамы и брата по два свободных часа. В A каждый отвечает, подходит ли предложенное время. В B каждый называет лишь один из двух удобных часов. Объём информации в этих ответах может различаться.</p>
+<p>Обе стратегии избегают известных конфликтов, затем выбирают час с наибольшим числом подтверждений. При равенстве они отдают приоритет исходному пожеланию, затем более раннему часу. В конце выбора каждый сообщает, удалось ли договориться.</p>
+<p>Отключение памяти стирает заметки между днями. Подтверждённая бронь на второй день остаётся в общем календаре. На третий день известие о переносе одинаково для обоих вариантов, старая бронь уже не действует.</p>
+<p>Две отладочные группы по 20 примеров используют номера 300–319 и 700–719. Пример 45 подобран отдельно и в доли не входит. В полном переборе сначала равновероятно выбирается допустимая пара расписаний, затем предпочтения сторон и первый час, затем равновероятный допустимый перенос для этой пары. Поэтому комбинации в переборе имеют разный вес.</p>
+</details><small>Эти результаты описывают вымышленные правила. Выводов о людях и об эффективности психотерапии они не дают.</small>
+</section><noscript>Для смены примеров откройте файл в браузере с JavaScript.</noscript></main>
+<script>
+const d=/*DATA*/;
+const $=x=>document.getElementById(x);
+let idx=d.index, day=2, mem=true;
+const num=x=>x.toLocaleString("ru-RU",{maximumFractionDigits:2});
+const data=()=>mem?d.normal:d.off;
+d.normal.forEach((v,i)=>{const o=document.createElement("option");o.value=i;o.textContent="Пример "+v.case_id.split("-").pop();$("case").appendChild(o)});
+function redraw(){
+ const s=d.stats[mem?0:1],r=data()[idx],t=r.days[day],counter=idx===40;
+ $("case").value=String(idx); $("who").textContent=counter?"Отдельный контрпример":"Семья "+r.case_id.split("-").pop();
+ $("days").querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",i===day));
+ $("memory").setAttribute("aria-pressed",mem);$("memory").textContent=mem?"Память включена":"Память выключена";
+ $("tag").textContent=(counter?"Выбран отдельно, вне серии. ":"")+(mem?"Наблюдения предыдущих дней доступны.":"Каждый день начинается без личных заметок.");
+ $("event").textContent=t.event;
+ $("compare").innerHTML=["A","B"].map(key=>{const a=t[key];return '<div class="case"><h3>'+key+(key==="A"?" · Предложить час":" · Сначала спросить")+'</h3><p>'+a.line+'</p><div class="track">'+[18,19,20,21].map(h=>'<span class="'+(a.choice.startsWith(h+":")?"marked":"")+'">'+h+':00</span>').join("")+'</div><div class="time">'+a.choice+'</div><span class="'+(a.ok?"ok":"no")+'">'+a.outcome+'</span></div>'}).join("");
+ $("score").innerHTML=[["Успех A",num(100*s.rate_a)+" %"],["Успех B",num(100*s.rate_b)+" %"],["B − A",num(s.delta_pp)+" п.п."]].map(([l,v])=>'<div><span class="num">'+v+'</span><small>'+l+'</small></div>').join("");
+ $("ties").textContent="Только A — "+s.wins_a+"   ·   Только B — "+s.wins_b+"   ·   Одинаковый исход — "+s.ties;
+ const e=d.exact;
+ $("exact").textContent=mem?"Среди 40 учебных пар нет побед B. При переборе всех "+e.n+" комбинаций расписаний, предпочтений и изменений B выигрывает в "+num(e.probability_b_only*100)+" % взвешенных случаев. A выигрывает в "+num(e.probability_a_only*100)+" %. Остальные исходы совпадают. Нажми «Где выигрывает B» и посмотри, что каждая ветка узнала в первый день.":"Без личных заметок обе ветки получают на третий день одинаковые сведения. Равный результат следует из устройства модели.";
+}
+$("case").onchange=()=>{idx=Number($("case").value);redraw()};
+$("memory").onclick=()=>{mem=!mem;redraw()};
+$("days").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{day=i;redraw()});
+$("diff").onclick=()=>{mem=true;day=2;for(let i=1;i<=40;i++){const j=(idx+i)%40;if(d.normal[j].a!==d.normal[j].b){idx=j;break}}redraw()};
+$("counter").onclick=()=>{idx=40;day=2;mem=true;redraw()};redraw();
+</script></body></html>

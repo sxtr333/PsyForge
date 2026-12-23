@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "B",
+  "week": 1,
+  "event_id": 3,
+  "attempt": 1,
+  "request_sha": "b91808c54addf495f776106705f4ca8a76ba81efd1b6e61453644d5ecac2b247",
+  "call": 17,
+  "state": "accepted",
+  "raw": "{\n  \"action\": \"listen\",\n  \"line\": \"Понимаю, давай подумаем вместе как лучше поступить.\",\n  \"note\": \"Слушание - ключ к пониманию позиции партнера.\"\n}",
+  "elapsed": 1.377,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Понимаю, давай подумаем вместе как лучше поступить.",
+    "note": "Слушание - ключ к пониманию позиции партнера."
+  }
+}

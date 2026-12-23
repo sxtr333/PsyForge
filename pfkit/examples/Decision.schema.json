@@ -1,0 +1,83 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "enum": [
+        "say",
+        "ask",
+        "offer",
+        "disclose",
+        "accept",
+        "reject",
+        "pass"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "slot": {
+      "anyOf": [
+        {
+          "enum": [
+            "18:00",
+            "19:00",
+            "20:00",
+            "21:00"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Slot"
+    },
+    "line": {
+      "maxLength": 110,
+      "minLength": 1,
+      "title": "Line",
+      "type": "string"
+    },
+    "mood": {
+      "enum": [
+        "ожидание",
+        "тревога",
+        "напряжение",
+        "интерес",
+        "удивление",
+        "радость",
+        "спокойствие"
+      ],
+      "title": "Mood",
+      "type": "string"
+    },
+    "dx": {
+      "maximum": 0.6,
+      "minimum": -0.6,
+      "title": "Dx",
+      "type": "number"
+    },
+    "dz": {
+      "maximum": 0.6,
+      "minimum": -0.6,
+      "title": "Dz",
+      "type": "number"
+    },
+    "yaw": {
+      "maximum": 180,
+      "minimum": -180,
+      "title": "Yaw",
+      "type": "number"
+    }
+  },
+  "required": [
+    "action",
+    "slot",
+    "line",
+    "mood",
+    "dx",
+    "dz",
+    "yaw"
+  ],
+  "title": "Decision",
+  "type": "object"
+}

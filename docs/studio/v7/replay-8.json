@@ -1,0 +1,40 @@
+{
+  "by_seed": [
+    {
+      "differences": [
+        0.0,
+        1.0,
+        -1.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 73101,
+      "values": [
+        42.0,
+        41.0,
+        43.0,
+        42.0,
+        40.0,
+        42.0,
+        42.0,
+        42.0
+      ]
+    }
+  ],
+  "checkpoint_bytes": 315392,
+  "database_bytes": 172032,
+  "events": 72,
+  "frozen_at": "2026-12-22T01:35:30+03:00",
+  "generated": 0,
+  "missing": 0,
+  "model": "qwen2.5:14b-instruct",
+  "recordings": 3,
+  "replays": 694,
+  "reproduced": true,
+  "same_code": true,
+  "seconds": 1469,
+  "unique_draws": 485
+}

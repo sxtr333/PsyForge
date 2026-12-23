@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "B",
+  "week": 2,
+  "event_id": 1,
+  "attempt": 1,
+  "request_sha": "106e8291c8167cb20cc495fe7e63ffd76519d89c4878b3358bf276b6f8e664f9",
+  "call": 18,
+  "state": "accepted",
+  "raw": "{\"action\": \"listen\", \"line\": \"Поговорим подробнее, чтобы понять оба.\", \"note\": \"Сначала важно выслушать партнера.\"}",
+  "elapsed": 1.059,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Поговорим подробнее, чтобы понять оба.",
+    "note": "Сначала важно выслушать партнера."
+  }
+}

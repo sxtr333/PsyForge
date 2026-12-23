@@ -1,0 +1,20 @@
+{
+  "seed": 48001,
+  "arm": "A",
+  "week": 5,
+  "event_id": 7,
+  "attempt": 1,
+  "request_sha": "19c296d1d785e2c4d25dc725f2cc9e85ab4e2e3a2286dd3c26300aafacb40231",
+  "call": 13,
+  "state": "accepted",
+  "raw": "{\"action\": \"ask\", \"line\": \"Когда удобно подтвердить новую встречу?\", \"note\": \"\"}",
+  "elapsed": 0.859,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "ask",
+    "line": "Когда удобно подтвердить новую встречу?",
+    "note": ""
+  }
+}

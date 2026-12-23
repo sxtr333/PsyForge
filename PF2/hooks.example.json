@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [{"command": "python3 -I PF2/loop.py prompt", "timeout": 4}],
+    "stop": [{"command": "python3 -I PF2/loop.py stop", "timeout": 4, "loop_limit": 5}]
+  }
+}

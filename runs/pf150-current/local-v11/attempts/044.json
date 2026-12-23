@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "C",
+  "week": 4,
+  "event_id": 3,
+  "attempt": 1,
+  "request_sha": "64c791c11299bb6bd220f616340c4d7c597c55e6bc26b7a51e9fe7521a01186e",
+  "call": 44,
+  "state": "accepted",
+  "raw": "{\"action\": \"ask\", \"line\": \"Когда точно подтвердим? Хочу всё уточнить перед началом смены.\", \"note\": \"Работа, согласование времени\"}",
+  "elapsed": 1.235,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "ask",
+    "line": "Когда точно подтвердим? Хочу всё уточнить перед началом смены.",
+    "note": "Работа, согласование времени"
+  }
+}

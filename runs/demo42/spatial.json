@@ -1,0 +1,773 @@
+{
+  "version": 2,
+  "scenario_id": "quiet-v1",
+  "run_id": "demo42",
+  "session_sha256": "a81a1994c0ecf4c5894aade0883b44d6e26b884c60561e598add308509974841",
+  "units": "m",
+  "branches": {
+    "A": [
+      {
+        "tick": 0,
+        "actor": "client",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 1,
+        "actor": "psych",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 2,
+        "actor": "self",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 3,
+        "actor": "mother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 4,
+        "actor": "brother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 5,
+        "actor": "self",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 6,
+        "actor": "mother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 7,
+        "actor": "brother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 8,
+        "actor": "client",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 9,
+        "actor": "psych",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      }
+    ],
+    "B": [
+      {
+        "tick": 0,
+        "actor": "client",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 1,
+        "actor": "psych",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 2,
+        "actor": "self",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 3,
+        "actor": "mother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 4,
+        "actor": "brother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 5,
+        "actor": "self",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 6,
+        "actor": "mother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 7,
+        "actor": "brother",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 8,
+        "actor": "client",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      },
+      {
+        "tick": 9,
+        "actor": "psych",
+        "objects": [
+          {
+            "id": "cube",
+            "kind": "cube",
+            "xyz": [
+              0.8,
+              0.224,
+              0.98
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          },
+          {
+            "id": "cylinder",
+            "kind": "cylinder",
+            "xyz": [
+              -1.45,
+              0.224,
+              -1.61
+            ],
+            "yaw_deg": 0.0,
+            "held_by": null
+          }
+        ],
+        "action": {
+          "op": "noop",
+          "object_id": null,
+          "target": null
+        },
+        "result": {
+          "accepted": true,
+          "code": null
+        },
+        "path": []
+      }
+    ]
+  }
+}

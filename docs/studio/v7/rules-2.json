@@ -1,0 +1,1292 @@
+{
+  "id": "dc786b33c64f40869f752af8de65ee0b",
+  "date": "2026-12-15T13:08:56+03:00",
+  "version": 5,
+  "params": {
+    "seed": 74020,
+    "count": 60,
+    "repeats": 10,
+    "variant": 0,
+    "endpoint": "demands",
+    "window": "после",
+    "baseline": 10,
+    "followup": 14,
+    "cadence": 3,
+    "order": "discover",
+    "prior": {
+      "parent": "d83dc5e501784de5819d2d71ee14737f",
+      "commitment": "e4cb190cf808810749a8e7012a072b8a09ce535c7961fc1efbb337efeda8b45f",
+      "parent_fingerprint": "538b59e8ce1fd6917cc3344cd9b69c3a267a44837268eacb772435875aa0f299",
+      "through": 74019,
+      "cycle": 2,
+      "previous": [
+        0,
+        2
+      ],
+      "contrasts": [
+        {
+          "mean": 0.007,
+          "n": 10,
+          "bounds": [
+            0.0,
+            0.021
+          ]
+        },
+        {
+          "method": 0,
+          "mean": -0.007,
+          "n": 10,
+          "bounds": [
+            -0.029,
+            0.014
+          ]
+        },
+        {
+          "method": 2,
+          "mean": 0.007,
+          "n": 10,
+          "bounds": [
+            0.0,
+            0.021
+          ]
+        }
+      ],
+      "proposal": [
+        2,
+        0
+      ],
+      "decision": "reverse",
+      "model_digest": null,
+      "engine": "5c0c8ee1845680348de85e402f50ab79e93272262b3378d18d10bc879cdb9ec8",
+      "settings": {
+        "count": 60,
+        "baseline": 10,
+        "followup": 14,
+        "cadence": 3,
+        "variant": 0,
+        "window": "после",
+        "endpoint": "demands"
+      }
+    }
+  },
+  "sources": {
+    "model.py": "6cedb617c91a5ef2f379e9e5ed2e51f2e32a5eb80995fb4c0338701501decd42",
+    "life.py": "a460803f0f0f5f8bd59678997fa2e06df03a7fc170da7cdd0a4ce025dd571b70",
+    "protocols.py": "900bdf453592b0c009f7fbe8eddf099ffa24daa0e4241322cd15e5a1f455a05c",
+    "protocols_base.py": "e076dcec67bba8ad97bb254104e5f95fe13fda426268d72b03f2f408d8bd498b",
+    "space.py": "a6065c26b96e543a9c3a0adca7539c81cfdf0dd59af4752960141d1e36e4d12c",
+    "blind.py": "431af54c10d4e05aa242c123f816eeeaf7b9fb92112a6a8858bafb929efe4525",
+    "studies.py": "e985241497942577c9a75a34d26277be61589f40b3dde3977eab410217ad17e0",
+    "discovery.py": "b0e412e7119bb2a332b73c263fec756603d99ce70b40f582084d44478dd9e7f9",
+    "patterns.py": "f0e4e5db796eb9bca5c3f850fca77c46130acd3643946745b24b9d91750ffadb",
+    "field.py": "1abc1c4c4f482071ed4a349418911ee48b093635bbf65dadb393f506ffeeac74",
+    "document.json": "e79211afaab78945c5a3fc62d3bd3fb25110ca904dc7b87b10ca5de864005ac0"
+  },
+  "discovery": {
+    "plan": {
+      "cycle": 2,
+      "prior": {
+        "parent": "d83dc5e501784de5819d2d71ee14737f",
+        "commitment": "e4cb190cf808810749a8e7012a072b8a09ce535c7961fc1efbb337efeda8b45f",
+        "parent_fingerprint": "538b59e8ce1fd6917cc3344cd9b69c3a267a44837268eacb772435875aa0f299",
+        "through": 74019,
+        "cycle": 2,
+        "previous": [
+          0,
+          2
+        ],
+        "contrasts": [
+          {
+            "mean": 0.007,
+            "n": 10,
+            "bounds": [
+              0.0,
+              0.021
+            ]
+          },
+          {
+            "method": 0,
+            "mean": -0.007,
+            "n": 10,
+            "bounds": [
+              -0.029,
+              0.014
+            ]
+          },
+          {
+            "method": 2,
+            "mean": 0.007,
+            "n": 10,
+            "bounds": [
+              0.0,
+              0.021
+            ]
+          }
+        ],
+        "proposal": [
+          2,
+          0
+        ],
+        "decision": "reverse",
+        "model_digest": null,
+        "engine": "5c0c8ee1845680348de85e402f50ab79e93272262b3378d18d10bc879cdb9ec8",
+        "settings": {
+          "count": 60,
+          "baseline": 10,
+          "followup": 14,
+          "cadence": 3,
+          "variant": 0,
+          "window": "после",
+          "endpoint": "demands"
+        }
+      },
+      "training": {
+        "profiles": [
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": -0.033333
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": -0.033333
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 237,
+              "returned": 72,
+              "retained": 85,
+              "other": 80,
+              "after": 93,
+              "after_returns": 27,
+              "example": {
+                "seed": 74020,
+                "sequence": [
+                  {
+                    "episode": 4,
+                    "action": "Уйти",
+                    "load": 54
+                  },
+                  {
+                    "episode": 19,
+                    "action": "Взять паузу",
+                    "load": 26
+                  },
+                  {
+                    "episode": 29,
+                    "action": "Уйти",
+                    "load": 55
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": -0.00303
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 202,
+              "returned": 68,
+              "retained": 97,
+              "other": 37,
+              "after": 75,
+              "after_returns": 27,
+              "example": {
+                "seed": 74020,
+                "sequence": [
+                  {
+                    "episode": 4,
+                    "action": "Уйти",
+                    "load": 54
+                  },
+                  {
+                    "episode": 19,
+                    "action": "Взять паузу",
+                    "load": 26
+                  },
+                  {
+                    "episode": 29,
+                    "action": "Уйти",
+                    "load": 55
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": -0.012121
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 204,
+              "returned": 69,
+              "retained": 95,
+              "other": 40,
+              "after": 78,
+              "after_returns": 27,
+              "example": {
+                "seed": 74020,
+                "sequence": [
+                  {
+                    "episode": 4,
+                    "action": "Уйти",
+                    "load": 54
+                  },
+                  {
+                    "episode": 19,
+                    "action": "Уточнить",
+                    "load": 26
+                  },
+                  {
+                    "episode": 29,
+                    "action": "Уйти",
+                    "load": 55
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": -0.033333
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": -0.018182
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 236,
+              "returned": 72,
+              "retained": 90,
+              "other": 74,
+              "after": 94,
+              "after_returns": 28,
+              "example": {
+                "seed": 74020,
+                "sequence": [
+                  {
+                    "episode": 4,
+                    "action": "Уйти",
+                    "load": 54
+                  },
+                  {
+                    "episode": 19,
+                    "action": "Взять паузу",
+                    "load": 26
+                  },
+                  {
+                    "episode": 29,
+                    "action": "Уйти",
+                    "load": 55
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": -0.00303
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 202,
+              "returned": 68,
+              "retained": 97,
+              "other": 37,
+              "after": 75,
+              "after_returns": 27,
+              "example": {
+                "seed": 74020,
+                "sequence": [
+                  {
+                    "episode": 4,
+                    "action": "Уйти",
+                    "load": 54
+                  },
+                  {
+                    "episode": 19,
+                    "action": "Взять паузу",
+                    "load": 26
+                  },
+                  {
+                    "episode": 29,
+                    "action": "Уйти",
+                    "load": 55
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "early": {
+              "n": 10,
+              "observations": 30,
+              "delta": 0.066667
+            },
+            "late": {
+              "n": 10,
+              "observations": 330,
+              "delta": 0.030303
+            },
+            "cycles": {
+              "triples": 360,
+              "changed": 211,
+              "returned": 68,
+              "retained": 99,
+              "other": 44,
+              "after": 78,
+              "after_returns": 30,
+              "example": {
+                "seed": 74020,
+                "sequence": [
+                  {
+                    "episode": 4,
+                    "action": "Уйти",
+                    "load": 54
+                  },
+                  {
+                    "episode": 19,
+                    "action": "Взять паузу",
+                    "load": 26
+                  },
+                  {
+                    "episode": 29,
+                    "action": "Уйти",
+                    "load": 55
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "proposal": [
+          0,
+          3
+        ],
+        "ties": [
+          2,
+          1
+        ],
+        "training_control": {
+          "triples": 360,
+          "changed": 202,
+          "returned": 68,
+          "retained": 97,
+          "other": 37,
+          "after": 75,
+          "after_returns": 27,
+          "example": {
+            "seed": 74020,
+            "sequence": [
+              {
+                "episode": 4,
+                "action": "Уйти",
+                "load": 54
+              },
+              {
+                "episode": 19,
+                "action": "Взять паузу",
+                "load": 26
+              },
+              {
+                "episode": 29,
+                "action": "Уйти",
+                "load": 55
+              }
+            ]
+          }
+        },
+        "combination": {
+          "triples": 360,
+          "changed": 202,
+          "returned": 66,
+          "retained": 98,
+          "other": 38,
+          "after": 76,
+          "after_returns": 27,
+          "example": {
+            "seed": 74020,
+            "sequence": [
+              {
+                "episode": 4,
+                "action": "Уйти",
+                "load": 54
+              },
+              {
+                "episode": 19,
+                "action": "Взять паузу",
+                "load": 26
+              },
+              {
+                "episode": 29,
+                "action": "Уйти",
+                "load": 55
+              }
+            ]
+          }
+        }
+      },
+      "candidate": [
+        2,
+        0
+      ],
+      "config": {
+        "seed": 74020,
+        "count": 60,
+        "repeats": 10,
+        "variant": 0,
+        "endpoint": "demands",
+        "window": "после",
+        "baseline": 10,
+        "followup": 14,
+        "cadence": 3,
+        "order": "discover",
+        "prior": {
+          "parent": "d83dc5e501784de5819d2d71ee14737f",
+          "commitment": "e4cb190cf808810749a8e7012a072b8a09ce535c7961fc1efbb337efeda8b45f",
+          "parent_fingerprint": "538b59e8ce1fd6917cc3344cd9b69c3a267a44837268eacb772435875aa0f299",
+          "through": 74019,
+          "cycle": 2,
+          "previous": [
+            0,
+            2
+          ],
+          "contrasts": [
+            {
+              "mean": 0.007,
+              "n": 10,
+              "bounds": [
+                0.0,
+                0.021
+              ]
+            },
+            {
+              "method": 0,
+              "mean": -0.007,
+              "n": 10,
+              "bounds": [
+                -0.029,
+                0.014
+              ]
+            },
+            {
+              "method": 2,
+              "mean": 0.007,
+              "n": 10,
+              "bounds": [
+                0.0,
+                0.021
+              ]
+            }
+          ],
+          "proposal": [
+            2,
+            0
+          ],
+          "decision": "reverse",
+          "model_digest": null,
+          "engine": "5c0c8ee1845680348de85e402f50ab79e93272262b3378d18d10bc879cdb9ec8",
+          "settings": {
+            "count": 60,
+            "baseline": 10,
+            "followup": 14,
+            "cadence": 3,
+            "variant": 0,
+            "window": "после",
+            "endpoint": "demands"
+          }
+        }
+      },
+      "model_digest": null,
+      "engine": "5c0c8ee1845680348de85e402f50ab79e93272262b3378d18d10bc879cdb9ec8",
+      "records": "43ab6fd41eb693ee9ecc1ccea23823696b8b114d9e72325fc36ed15d064e2526",
+      "rule": "early-late-v1"
+    },
+    "commitment": "03409eac73ed3572a89a4c993a0d69d9ff38c4acb0d9af031b300bd5504d62be"
+  },
+  "directions": [
+    {
+      "higher": 1,
+      "equal": 7,
+      "lower": 2
+    },
+    {
+      "higher": 2,
+      "equal": 8,
+      "lower": 0
+    },
+    {
+      "higher": 0,
+      "equal": 10,
+      "lower": 0
+    },
+    {
+      "higher": 1,
+      "equal": 8,
+      "lower": 1
+    },
+    {
+      "higher": 2,
+      "equal": 8,
+      "lower": 0
+    },
+    {
+      "higher": 2,
+      "equal": 8,
+      "lower": 0
+    },
+    {
+      "higher": 0,
+      "equal": 10,
+      "lower": 0
+    },
+    {
+      "higher": 2,
+      "equal": 8,
+      "lower": 0
+    }
+  ],
+  "model": null,
+  "model_digest": null,
+  "unique_draws": 0,
+  "stops": {},
+  "casts": {},
+  "strata": null,
+  "training_scores": [
+    47,
+    44,
+    45,
+    45,
+    44,
+    47
+  ],
+  "techniques": {
+    "0": 480,
+    "1": 400,
+    "2": 520,
+    "3": 360,
+    "4": 360,
+    "5": 400
+  },
+  "methods": [
+    "Расстановка",
+    "Психодинамическая",
+    "КПТ",
+    "Гештальт",
+    "Схема-терапия",
+    "ДПТ",
+    "Комбинация",
+    "Без терапии"
+  ],
+  "training": [
+    {
+      "Настаивать": 225,
+      "Уйти": 233,
+      "Взять паузу": 114,
+      "Уточнить": 28
+    },
+    {
+      "Настаивать": 233,
+      "Уйти": 315,
+      "Взять паузу": 37,
+      "Уточнить": 15
+    },
+    {
+      "Настаивать": 231,
+      "Уйти": 314,
+      "Взять паузу": 35,
+      "Уточнить": 20
+    },
+    {
+      "Настаивать": 228,
+      "Уйти": 239,
+      "Взять паузу": 109,
+      "Уточнить": 24
+    },
+    {
+      "Настаивать": 233,
+      "Уйти": 315,
+      "Взять паузу": 37,
+      "Уточнить": 15
+    },
+    {
+      "Настаивать": 249,
+      "Уйти": 291,
+      "Взять паузу": 41,
+      "Уточнить": 19
+    },
+    {
+      "Настаивать": 237,
+      "Уйти": 303,
+      "Взять паузу": 41,
+      "Уточнить": 19
+    },
+    {
+      "Настаивать": 234,
+      "Уйти": 315,
+      "Взять паузу": 37,
+      "Уточнить": 14
+    }
+  ],
+  "validation": [
+    {
+      "Уточнить": 17,
+      "Настаивать": 226,
+      "Взять паузу": 58,
+      "Уйти": 299
+    },
+    {
+      "Уточнить": 19,
+      "Настаивать": 226,
+      "Взять паузу": 28,
+      "Уйти": 327
+    },
+    {
+      "Уточнить": 25,
+      "Настаивать": 224,
+      "Взять паузу": 28,
+      "Уйти": 323
+    },
+    {
+      "Уточнить": 17,
+      "Настаивать": 228,
+      "Взять паузу": 51,
+      "Уйти": 304
+    },
+    {
+      "Уточнить": 19,
+      "Настаивать": 226,
+      "Взять паузу": 28,
+      "Уйти": 327
+    },
+    {
+      "Уточнить": 23,
+      "Настаивать": 240,
+      "Взять паузу": 28,
+      "Уйти": 309
+    },
+    {
+      "Уточнить": 25,
+      "Настаивать": 223,
+      "Взять паузу": 38,
+      "Уйти": 314
+    },
+    {
+      "Уточнить": 17,
+      "Настаивать": 225,
+      "Взять паузу": 28,
+      "Уйти": 330
+    }
+  ],
+  "pairs": [
+    {
+      "equal": 7,
+      "plans": 52,
+      "observable": 52,
+      "aligned": 11,
+      "stress_up": 9,
+      "return": 127,
+      "more": 2,
+      "less": 1
+    },
+    {
+      "equal": 9,
+      "plans": 44,
+      "observable": 0,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 127,
+      "more": 1
+    },
+    {
+      "equal": 9,
+      "plans": 44,
+      "observable": 44,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 127,
+      "less": 1
+    },
+    {
+      "equal": 5,
+      "plans": 52,
+      "observable": 52,
+      "aligned": 11,
+      "stress_up": 9,
+      "return": 128,
+      "more": 4,
+      "less": 1
+    },
+    {
+      "equal": 9,
+      "plans": 44,
+      "observable": 0,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 127,
+      "more": 1
+    },
+    {
+      "more": 8,
+      "plans": 44,
+      "observable": 44,
+      "aligned": 4,
+      "stress_up": 9,
+      "return": 127,
+      "equal": 2
+    },
+    {
+      "equal": 6,
+      "plans": 49,
+      "observable": 49,
+      "aligned": 4,
+      "stress_up": 9,
+      "return": 128,
+      "more": 1,
+      "less": 3
+    },
+    {
+      "equal": 10,
+      "plans": 0,
+      "observable": 0,
+      "aligned": 0,
+      "stress_up": 9,
+      "return": 126
+    }
+  ],
+  "first": 74030,
+  "candidate": [
+    2,
+    0
+  ],
+  "indices": [
+    [
+      "training",
+      74020,
+      "0504c8770f2ee55dedb2e3dac6d5e7f52a62f971ea6407f37092000d0ba829a1"
+    ],
+    [
+      "training",
+      74021,
+      "999bb12d069f757e8394b3367dd33f3472d3730d725d5552f26ea9c97aa93576"
+    ],
+    [
+      "training",
+      74022,
+      "c43f3cf26254408fa01835a33dedfda390f99af10b0c0b46432148a8e8fb8605"
+    ],
+    [
+      "training",
+      74023,
+      "7c2c71b730dfac6b59d9180ecf375b0999c25c24e0d06c9082a0530e87ee0083"
+    ],
+    [
+      "training",
+      74024,
+      "40fd77e3e728bb4d0f1d329a4c5e71f437cbd8ce04debde48fa1bb4a8b6857e3"
+    ],
+    [
+      "training",
+      74025,
+      "dadd99eede6010474df6afe22658009d717782034d6530402a46deebaf58d086"
+    ],
+    [
+      "training",
+      74026,
+      "eebda8af5342de7c0f31f82843ec5eadbca66f9bd61cd01315de37e4f84618a9"
+    ],
+    [
+      "training",
+      74027,
+      "7b00c8bff729531d9816e497bdbf1222ea52781d61a0eae291d40150f6d1f2a0"
+    ],
+    [
+      "training",
+      74028,
+      "5f9755080ad8073a57cf41debe799adc266f1c1da40161b2f346355ca5e6b8e2"
+    ],
+    [
+      "training",
+      74029,
+      "06530e5ab3b31e64abdfa2e6082d8b1a1cb4f4cbabeb890e0573c975d78e4aa1"
+    ],
+    [
+      "validation",
+      74030,
+      "6f0c2c3773e8a4005ce28654ed0eb15e19eff5ccd1e00589955c5728336bd391"
+    ],
+    [
+      "validation",
+      74031,
+      "1c35b2d81195c85bff4ef6843afad49b3831143e058719006b0425e7ed216952"
+    ],
+    [
+      "validation",
+      74032,
+      "4a7a5f26dc21a6d83181c7c1bcb05a92e9e1b9a0b292b35aeb237d2d498d6a83"
+    ],
+    [
+      "validation",
+      74033,
+      "0020bed06fb3a14db5787f60e2dbbba45e8711ec825caf609cae5b2d0507210d"
+    ],
+    [
+      "validation",
+      74034,
+      "d673c95eeaedb6fa457f733d6580d1de66084110a4774c4805d05c7046674307"
+    ],
+    [
+      "validation",
+      74035,
+      "b80b0b7f86d99e75729e9660272d920d82a8b0ac6ede60543f1ada251815beb2"
+    ],
+    [
+      "validation",
+      74036,
+      "44493e5842bd3e4189d445a55373cd7da94052e0b2c0f745ae5f2c43846c884a"
+    ],
+    [
+      "validation",
+      74037,
+      "86335fa7debf1b796851bdf9ae38fcf56794cfbf00a69d9c9feab9c41519ce6f"
+    ],
+    [
+      "validation",
+      74038,
+      "a22076991fac73113ff6c74de866c502108811e7d0ce5df3e3128f3d3551e792"
+    ],
+    [
+      "validation",
+      74039,
+      "71e91f548f53a3fe362e94b4aed0a1eefa5e67cd3889af1dc30faf464fe0798e"
+    ],
+    [
+      "neutral",
+      74030,
+      "1a521dc6211a947ec5576f450be76b2b5a7a1715ebb5b79c73db2c59cad4d457"
+    ],
+    [
+      "neutral",
+      74031,
+      "3c4a58acd3759fff974f52537e6cbe3e17002cc4a8d76481e86bee4a7251889f"
+    ],
+    [
+      "neutral",
+      74032,
+      "d7408799f2f6c56dc1f9ceb2cea4ed725e44647c248cd19b9afee10b250091f7"
+    ],
+    [
+      "neutral",
+      74033,
+      "1100a56f05ea3c54a2351f2ecae4373c192076712aa41cdd43d712f2c795d9a3"
+    ],
+    [
+      "neutral",
+      74034,
+      "8b392a88565ff8ae058e6f7c0e91c1df2418e22abd244d5bb02a7b8e4cc716dd"
+    ],
+    [
+      "neutral",
+      74035,
+      "e096a20e53158deb36b8fe2e698c3f3ab1199264ff461967716099a7a8550898"
+    ],
+    [
+      "neutral",
+      74036,
+      "e4e9b0dc974e243226a3752fd6e2fcb74c95968c5c00f16583b11fba8b7a1a2c"
+    ],
+    [
+      "neutral",
+      74037,
+      "26a42091c3905c2be8165323c32d4f5205434b23b4ee5b60102c85117fb0da0a"
+    ],
+    [
+      "neutral",
+      74038,
+      "4e116496a54915e6e5c1cc57c2d36763ee9ae66c27faf3b0c8f8fa97b5e82ce9"
+    ],
+    [
+      "neutral",
+      74039,
+      "d6657f52a9bdf6c72b75cf3d4c5e2723057f683c8dd9a2a0b838f08fc5ffb4a8"
+    ]
+  ],
+  "sample": [
+    {
+      "seed": 74030,
+      "first": 32,
+      "differences": 4
+    },
+    {
+      "seed": 74031,
+      "first": 29,
+      "differences": 6
+    },
+    {
+      "seed": 74032,
+      "first": 18,
+      "differences": 8
+    },
+    {
+      "seed": 74033,
+      "first": 26,
+      "differences": 4
+    },
+    {
+      "seed": 74034,
+      "first": 27,
+      "differences": 10
+    },
+    {
+      "seed": 74035,
+      "first": 14,
+      "differences": 5
+    },
+    {
+      "seed": 74036,
+      "first": 15,
+      "differences": 17
+    },
+    {
+      "seed": 74037,
+      "first": 18,
+      "differences": 6
+    },
+    {
+      "seed": 74038,
+      "first": 12,
+      "differences": 7
+    },
+    {
+      "seed": 74039,
+      "first": 23,
+      "differences": 5
+    }
+  ],
+  "contrasts": [
+    {
+      "method": 2,
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": 0,
+      "mean": -0.007,
+      "n": 10,
+      "bounds": [
+        -0.036,
+        0.014
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "mean": 0.021,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.043
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mean": 0.014,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.036
+      ]
+    },
+    {
+      "mean": 0.014,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.036
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mean": -0.0,
+      "n": 10,
+      "bounds": [
+        -0.021,
+        0.021
+      ]
+    },
+    {
+      "mean": 0.014,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.036
+      ]
+    },
+    {
+      "mean": 0.0,
+      "n": 10,
+      "bounds": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 132,
+        "withdrawals": 182,
+        "strain": 20472,
+        "ruptures": 248,
+        "n": 360
+      },
+      "после": {
+        "demands": 39,
+        "withdrawals": 92,
+        "strain": 8174,
+        "ruptures": 111,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 135,
+        "withdrawals": 204,
+        "strain": 20649,
+        "ruptures": 275,
+        "n": 360
+      },
+      "после": {
+        "demands": 36,
+        "withdrawals": 98,
+        "strain": 8215,
+        "ruptures": 114,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 131,
+        "withdrawals": 202,
+        "strain": 20572,
+        "ruptures": 270,
+        "n": 360
+      },
+      "после": {
+        "demands": 38,
+        "withdrawals": 96,
+        "strain": 8208,
+        "ruptures": 112,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 135,
+        "withdrawals": 183,
+        "strain": 20514,
+        "ruptures": 252,
+        "n": 360
+      },
+      "после": {
+        "demands": 38,
+        "withdrawals": 96,
+        "strain": 8209,
+        "ruptures": 113,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 135,
+        "withdrawals": 204,
+        "strain": 20649,
+        "ruptures": 275,
+        "n": 360
+      },
+      "после": {
+        "demands": 36,
+        "withdrawals": 98,
+        "strain": 8215,
+        "ruptures": 114,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 149,
+        "withdrawals": 186,
+        "strain": 20495,
+        "ruptures": 265,
+        "n": 360
+      },
+      "после": {
+        "demands": 36,
+        "withdrawals": 98,
+        "strain": 8214,
+        "ruptures": 114,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 130,
+        "withdrawals": 193,
+        "strain": 20502,
+        "ruptures": 261,
+        "n": 360
+      },
+      "после": {
+        "demands": 38,
+        "withdrawals": 96,
+        "strain": 8206,
+        "ruptures": 112,
+        "n": 140
+      }
+    },
+    {
+      "до": {
+        "demands": 55,
+        "withdrawals": 25,
+        "strain": 5316,
+        "ruptures": 27,
+        "n": 100
+      },
+      "курс": {
+        "demands": 134,
+        "withdrawals": 207,
+        "strain": 20690,
+        "ruptures": 277,
+        "n": 360
+      },
+      "после": {
+        "demands": 36,
+        "withdrawals": 98,
+        "strain": 8215,
+        "ruptures": 114,
+        "n": 140
+      }
+    }
+  ],
+  "totals": {
+    "episodes": 14400,
+    "meetings": 2520
+  },
+  "probe": [
+    3,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    3
+  ],
+  "neutral_checked": 10,
+  "fingerprint": "79892e2e291e14974fcc46f6aca2d694d326abe7c9085637bc17513efe169ee1",
+  "units": "paired seeds",
+  "synthetic": true,
+  "checks": {
+    "events": 14400,
+    "recordings": 30,
+    "same_code": true
+  },
+  "seconds": 1.4981095639996056
+}

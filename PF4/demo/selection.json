@@ -1,0 +1,25 @@
+{
+  "winner": "ask-plan-pause",
+  "b": "ask-plan-pause",
+  "rank": [
+    "ask-plan-pause",
+    "plan-ask-pause",
+    "ask-pause-plan",
+    "plan-pause-ask",
+    "pause-plan-ask",
+    "pause-ask-plan"
+  ],
+  "tied_top": [
+    "ask-plan-pause",
+    "plan-ask-pause"
+  ],
+  "dev": {
+    "pause-ask-plan": 0.42578125,
+    "pause-plan-ask": 0.431640625,
+    "ask-pause-plan": 0.4453125,
+    "ask-plan-pause": 0.447265625,
+    "plan-pause-ask": 0.439453125,
+    "plan-ask-pause": 0.447265625,
+    "control": 0.34765625
+  }
+}

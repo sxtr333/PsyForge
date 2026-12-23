@@ -1,0 +1,43 @@
+{
+  "version": "v1.1",
+  "seeds": [
+    48001,
+    48002
+  ],
+  "arms": [
+    "C",
+    "A",
+    "B"
+  ],
+  "deck": {
+    "48001": [
+      3,
+      1,
+      2,
+      0,
+      7,
+      5,
+      6,
+      4
+    ],
+    "48002": [
+      1,
+      0,
+      2,
+      3,
+      6,
+      5,
+      4,
+      7
+    ]
+  },
+  "previous": 23,
+  "cap": 72,
+  "previous_hash": "e785e23dc43471facb52a54c7c877352bbef6ed48ebeda8fcc8ab1a70f157dcb",
+  "model": "qwen2.5:7b-instruct",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "profile_sha": "52fa0e96876810c2baae53c7438f347458b44f0d6bf23aacc075368f4e4c2a2b",
+  "code": "ce9ef18f585cf0ce9b422f8e75600b7c5f494f63784b66c5d17602f93e332749",
+  "scoring": "weeks 5-8, complete triples only",
+  "max_attempts": 2
+}

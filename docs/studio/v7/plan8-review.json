@@ -1,0 +1,206 @@
+[
+  {
+    "study": "7248c29947b44d1386179b0bfdf42657",
+    "version": 7,
+    "totals": {
+      "meetings": 280,
+      "stopped_or_doubt": 150,
+      "recorded": 6,
+      "rescored": 0
+    },
+    "changed": [
+      {
+        "part": "training",
+        "seed": 73002,
+        "branch": 1,
+        "episode": 2,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если я начну доверять другим, они подведут меня и я почувствую себя незащищённым."
+      },
+      {
+        "part": "training",
+        "seed": 73002,
+        "branch": 6,
+        "episode": 2,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если я начну доверять другим, они подведут меня и я почувствую себя незащищённым."
+      },
+      {
+        "part": "training",
+        "seed": 73003,
+        "branch": 1,
+        "episode": 3,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если буду слишком доверчивым, меня снова подведут. Но я вижу, что это мешает мне устанавливать близкие отношения."
+      },
+      {
+        "part": "validation",
+        "seed": 73010,
+        "branch": 1,
+        "episode": 3,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если начну доверять снова, меня просто используют и подведут."
+      },
+      {
+        "part": "validation",
+        "seed": 73013,
+        "branch": 1,
+        "episode": 3,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если начну говорить об этом сейчас, то меня подведут."
+      },
+      {
+        "part": "validation",
+        "seed": 73019,
+        "branch": 5,
+        "episode": 3,
+        "method": 5,
+        "recorded": true,
+        "assessment": {
+          "reason": "нет действия",
+          "evidence": null
+        },
+        "line": "Я думаю, стоит подождать и посмотреть, что будет дальше."
+      }
+    ]
+  },
+  {
+    "study": "d6a40ae570f64c9a9c151e44a01b90e8",
+    "version": 7,
+    "totals": {
+      "meetings": 280,
+      "recorded": 7,
+      "rescored": 0,
+      "stopped_or_doubt": 155
+    },
+    "changed": [
+      {
+        "part": "training",
+        "seed": 73020,
+        "branch": 0,
+        "episode": 3,
+        "method": 0,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если начну, не смогу остановиться."
+      },
+      {
+        "part": "training",
+        "seed": 73023,
+        "branch": 1,
+        "episode": 2,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если перестану постоянно проверять людей, они меня подведут."
+      },
+      {
+        "part": "training",
+        "seed": 73023,
+        "branch": 1,
+        "episode": 3,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если перестану постоянно проверять людей, они меня подведут."
+      },
+      {
+        "part": "training",
+        "seed": 73023,
+        "branch": 6,
+        "episode": 2,
+        "method": 1,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если перестану постоянно проверять людей, они меня подведут."
+      },
+      {
+        "part": "training",
+        "seed": 73023,
+        "branch": 6,
+        "episode": 3,
+        "method": 2,
+        "recorded": true,
+        "assessment": {
+          "reason": "условие или сомнение",
+          "evidence": null
+        },
+        "line": "Я боюсь, что если перестану постоянно проверять людей, они меня подведут."
+      },
+      {
+        "part": "training",
+        "seed": 73028,
+        "branch": 4,
+        "episode": 3,
+        "method": 4,
+        "recorded": true,
+        "assessment": {
+          "reason": "нет действия",
+          "evidence": null
+        },
+        "line": "Я понимаю, что мне нужно попробовать довериться, но это так сложно..."
+      },
+      {
+        "part": "validation",
+        "seed": 73034,
+        "branch": 4,
+        "episode": 2,
+        "method": 4,
+        "recorded": true,
+        "assessment": {
+          "reason": "нет действия",
+          "evidence": null
+        },
+        "line": "Я чувствую, что мне нужно делиться своими переживаниями с близкими людьми. Возможно, это поможет."
+      }
+    ]
+  },
+  {
+    "study": "87b888312b804fe5a5d99e178610af4d",
+    "version": 8,
+    "totals": {
+      "meetings": 28,
+      "stopped_or_doubt": 13,
+      "recorded": 0,
+      "rescored": 0
+    },
+    "changed": []
+  }
+]

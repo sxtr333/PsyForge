@@ -1,0 +1,1 @@
+{"agreed_wrong":3,"agreement":32,"direct":{"errors":[10,20,28],"false_stop":3,"missed":0},"n":32,"positive":16,"predictions":"17c5698bde77bbee9cde14fcf470efdc1b0e5629ca956cb6dfa5a88b9e90d196","reverse":{"errors":[10,20,28],"false_stop":3,"missed":0},"rule":{"errors":[4,6,7,8,10,11,12,13,15,22,28,29,31],"false_stop":2,"missed":11},"same_text":0}

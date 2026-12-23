@@ -1,0 +1,20 @@
+{
+  "seed": 48002,
+  "arm": "C",
+  "week": 3,
+  "event_id": 2,
+  "attempt": 1,
+  "request_sha": "06611cb44944cbedf9f5c148b28e003228b3c4543b66152baf016063f6cd6628",
+  "call": 43,
+  "state": "accepted",
+  "raw": "{\"action\": \"listen\", \"line\": \"Понимаю, ты ещё не закончила. Расскажи всё по порядку.\", \"note\": \"Работа, помощь в ремонте\"}",
+  "elapsed": 1.26,
+  "model": "qwen2.5:7b-instruct",
+  "done": true,
+  "done_reason": "stop",
+  "response": {
+    "action": "listen",
+    "line": "Понимаю, ты ещё не закончила. Расскажи всё по порядку.",
+    "note": "Работа, помощь в ремонте"
+  }
+}

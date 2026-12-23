@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" fill="none" role="img" aria-labelledby="name description">
+  <title id="name">PsyForge · Studio 7</title>
+  <desc id="description">Из одной начальной точки расходятся восемь траекторий поведения.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".38">
+      <stop stop-color="#0D1C2C"/><stop offset="1" stop-color="#102B3D"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#33F0C0" stop-opacity=".18"/><stop offset="1" stop-color="#33F0C0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#AEC5DB" opacity=".21"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="334" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="334" fill="url(#night)"/>
+    <rect x="570" width="630" height="334" fill="url(#grid)"/>
+    <ellipse cx="743" cy="165" rx="247" ry="206" fill="url(#light)"/>
+    <g transform="translate(78 64)" stroke="#57E4C8" stroke-width="2.8">
+      <ellipse rx="23" ry="10" transform="rotate(-45)"/>
+      <ellipse rx="23" ry="10" transform="rotate(45)"/>
+      <circle r="2.4" fill="#57E4C8"/>
+    </g>
+    <g font-family="DejaVu Sans, Arial, sans-serif">
+      <text x="121" y="71" font-size="19" font-weight="bold" letter-spacing="4.3" fill="#6BE7CF">STUDIO 7</text>
+      <text x="52" y="186" font-size="103" font-weight="bold" letter-spacing="-6" fill="#F4F9FF">PsyForge</text>
+      <text x="60" y="264" font-size="26" fill="#C5D8E8">Одна личность. Восемь траекторий.</text>
+    </g>
+    <g stroke="#84DCCA" stroke-opacity=".22">
+      <circle cx="731" cy="167" r="57"/><circle cx="731" cy="167" r="97" stroke-dasharray="3 7"/>
+      <path d="M731 29V305M600 167H1150" stroke-dasharray="3 7"/>
+    </g>
+    <g stroke-linecap="round" stroke-width="2.9">
+      <path stroke="#69EBD4" d="M731 167C825 167 811 34 955 34H1109"/>
+      <path stroke="#5296BA" d="M731 167C850 167 841 72 977 72H1137"/>
+      <path stroke="#92B3F9" d="M731 167C851 167 902 110 996 110H1083"/>
+      <path stroke="#6DE6CD" d="M731 167C858 167 943 148 1020 148H1154"/>
+      <path stroke="#977BDC" d="M731 167C858 167 943 186 1020 186H1107"/>
+      <path stroke="#99B9FF" d="M731 167C851 167 902 224 996 224H1136"/>
+      <path stroke="#64D7BC" d="M731 167C850 167 841 262 977 262H1082"/>
+      <path stroke="#FFBE78" d="M731 167C825 167 811 300 955 300H1115" stroke-dasharray="5 8"/>
+    </g>
+    <g stroke-width="3.5" fill="#12293A">
+      <circle cx="1109" cy="34" r="7" stroke="#69EBD4"/><circle cx="1137" cy="72" r="7" stroke="#5296BA"/>
+      <circle cx="1083" cy="110" r="7" stroke="#92B3F9"/><circle cx="1154" cy="148" r="7" stroke="#6DE6CD"/>
+      <circle cx="1107" cy="186" r="7" stroke="#977BDC"/><circle cx="1136" cy="224" r="7" stroke="#99B9FF"/>
+      <circle cx="1082" cy="262" r="7" stroke="#64D7BC"/><circle cx="1115" cy="300" r="7" stroke="#FFBE78"/>
+    </g>
+    <g fill="#B2F7E5">
+      <circle cx="1020" cy="34" r="4"/><circle cx="932" cy="77" r="4"/>
+      <circle cx="1000" cy="110" r="4"/><circle cx="1067" cy="148" r="4"/>
+      <circle cx="916" cy="181" r="4"/><circle cx="976" cy="223" r="4"/>
+      <circle cx="1023" cy="262" r="4"/><circle cx="971" cy="300" r="4" fill="#FFBE78"/>
+      <circle cx="731" cy="167" r="27" fill="#163E49" stroke="#49D8B8" stroke-width="1.8"/>
+      <circle cx="731" cy="167" r="13" fill="#65EAD1"/>
+      <circle cx="731" cy="167" r="6" fill="#E0FFF9"/>
+    </g>
+  </g>
+</svg>
