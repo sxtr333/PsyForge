@@ -2,6 +2,7 @@ import * as T from './three.js'
 // Preserve bearings and distances in the recorded floor plane for figures and props.
 export const fieldPoint = p => ({x:(p.x-1)*2.36,z:(p.z-1)*2.36,look:p.look})
 export const colors={'Я в детстве':'#468787','Страх':'#725699','Вина':'#b55741','Ответственность':'#278061','Я сегодня':'#465e82','Близость':'#a55d79','Граница':'#00796c','Гнев':'#b64f30','Забота':'#38778c','Выбор':'#815691','Мать':'#8c5792','Отец':'#41738c','Сотрудник':'#287d72','Коллега':'#a96a21','Наставник':'#466bc4','Видение':'#16877e','Изначальный запрос':'#506fb1','Выздоровление':'#cf7142','Клиент':'#485467','Ведущая':'#9876a6','Терапевт':'#9876a6'}
+Object.assign(colors,{'Участник 1':'#4370ad','Участник 2':'#9a5f93','Участник 3':'#217e70'})
 const scene=new T.Scene(),camera=new T.OrthographicCamera(-6,6,4,-4,.1,80)
 scene.background=new T.Color(0xf1f5f6)
 let renderer
@@ -103,6 +104,12 @@ export function stopRoom(){
   drag=null
 }
 export function room(el,positions,state,selected,choose,move,token,speaker){
+  const live=el.classList.contains('onAir')
+  const priorMarker=marker.visible?marker.position.clone():null
+  if(live){
+    el.querySelectorAll('.label,.direction').forEach(n=>n.remove())
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)move=false
+  }
   marker.visible=!!token
   if(token){
     const p=fieldPoint(token)
@@ -114,6 +121,7 @@ export function room(el,positions,state,selected,choose,move,token,speaker){
   for(const [name,a] of Object.entries(actors))a.group.visible=!!positions[name]
   const entries=Object.entries(positions)
   const continuous=move&&entries.length===Object.keys(previous).length&&entries.every(([name])=>previous[name])
+  const endMarker=token?marker.position.clone():null
   const caption=document.createElement('span')
   caption.className='tag direction'
   caption.style.cssText='position:absolute;bottom:8px;left:8px;max-width:calc(100% - 16px);pointer-events:none;white-space:normal'
@@ -138,7 +146,8 @@ export function room(el,positions,state,selected,choose,move,token,speaker){
     a.label.onclick=()=>choose(name)
     el.append(a.label)
     a.head.rotation.x=state[name]?.conflict ? .29 : .04
-    a.start=continuous?previous[name]:p
+    a.start=continuous?(live?{x:a.group.position.x,z:a.group.position.z}:previous[name]):p
+    a.angle=a.body.rotation.y
   }
   previous=positions
   const start=performance.now()
@@ -156,6 +165,7 @@ export function room(el,positions,state,selected,choose,move,token,speaker){
     const ctx=renderer?null:canvas.getContext('2d')
     if(renderer)renderer.setSize(w,h,false)
     else {canvas.width=w;canvas.height=h}
+    if(live&&continuous&&priorMarker&&endMarker)marker.position.lerpVectors(priorMarker,endMarker,u)
     if(ctx&&token){
       const xy=marker.position.clone().project(camera)
       ctx.fillStyle='#cc8721';ctx.beginPath()
@@ -168,7 +178,9 @@ export function room(el,positions,state,selected,choose,move,token,speaker){
       a.group.position.set(x,0,z)
       const origin=positions[p.look]?actors[p.look].start:target
       const dx=origin.x+(target.x-origin.x)*u-x,dz=origin.z+(target.z-origin.z)*u-z
-      a.body.rotation.y=Math.atan2(dx,dz)
+      const goal=Math.atan2(dx,dz)
+      const delta=goal-a.angle
+      a.body.rotation.y=live&&continuous?a.angle+Math.atan2(Math.sin(delta),Math.cos(delta))*u:goal
       if(name===selected){
         const distance=Math.hypot(dx,dz)
         gaze.visible=!!positions[p.look]&&distance>1.3
@@ -214,7 +226,7 @@ export function room(el,positions,state,selected,choose,move,token,speaker){
   }
   observer.observe(el)
   update()
-  el.querySelector('.tag').textContent=renderer?'3D  ·  Запись':'2D  ·  WebGL недоступен'
+  el.querySelector('.tag').textContent=renderer?(live?'3D  ·  В процессе':'3D  ·  Запись'):'2D  ·  WebGL недоступен'
   el.querySelectorAll('[data-camera]').forEach(b=>b.onclick=()=>{
     const k=b.dataset.camera
     if(k==='reset'){angle=0;zoom=1}

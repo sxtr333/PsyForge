@@ -135,7 +135,89 @@ export function engineSelect(available,mass){
   <div class="modelChoice"><label>Локальная модель<select name="model">${known.map(k=>'<option>'+k+'</option>').join('')}</select></label>
   <small>${known.length?'Диалог агентов сохраняется в процессе расчёта. Очередь доступна в шапке.':'Нет доступных моделей. Проверьте Ollama.'}</small></div>`
 }
+// Isolate the live camera and canvas from the archive, even if playback is open.
+function livePreview(){
+  let module,stamp,context,frame,selected
+  function draw(move){
+    const {host,positions,state,marker,role}=frame
+    module.room(host,positions,state,selected,name=>{
+      selected=name
+      draw(false)
+      Array.from(host.querySelectorAll('.label')).find(b=>b.getAttribute('aria-pressed')==='true')?.focus({preventScroll:true})
+    },move,marker,role)
+  }
+  function clear(){
+    module?.stopRoom()
+    frame=stamp=context=selected=null
+    const preview=document.querySelector('#taskPreview')
+    if(preview){preview.hidden=true;preview.replaceChildren()}
+  }
+  async function show(job){
+    const panel=document.querySelector('#taskPreview'),f=job?.live
+    if(!f||job.series||!panel||!panel.closest('dialog').open)return clear()
+    const group=[job.id,job.method,job.day,f.stage].join(':')
+    const key=group+':'+f.seq
+    if(stamp===key)return
+    module??=await import('./room.js?preview')
+    if(!panel.isConnected||!panel.closest('dialog').open)return
+    const continuing=group===context&&frame?.host.isConnected
+    if(panel.hidden){
+      panel.hidden=false
+      panel.innerHTML=`<div class="previewTitle"><b></b><small></small></div>
+        <div class="stage onAir"><div class="row between overlay"><span class="tag"></span>
+        <div class="tools"><button data-camera="-0.15" aria-label="Отдалить">−</button><button data-camera="0.15" aria-label="Приблизить">+</button><button data-camera="reset" aria-label="Исходный вид">↺</button></div></div></div>
+        <div class="nowSpeaking" aria-live="polite" aria-atomic="true"><strong></strong><p></p></div>`
+      panel.closest('dialog').addEventListener('close',clear,{once:true})
+    }
+    const host=panel.querySelector('.stage')
+    const positions=Object.create(null)
+    if(f.stage==='field'){
+      for(const [name,p] of Object.entries(f.places))positions[name]=module.fieldPoint(p)
+    }else{
+      const peer=f.peer
+      if(!peer)return clear()
+      positions.Клиент={x:-1.55,z:0,look:peer}
+      positions[peer]={x:1.55,z:0,look:'Клиент'}
+    }
+    if(!positions[f.role])return clear()
+    const state=continuing?frame.state:{}
+    state[f.role]={feel:f.feeling}
+    if(!continuing||!positions[selected]||selected===frame.role)selected=f.role
+    context=group
+    stamp=key
+    frame={host,positions,state,marker:f.marker,role:f.role}
+    panel.querySelector('.previewTitle b').textContent=job.branch+' · День '+job.date
+    panel.querySelector('.previewTitle small').textContent=f.stage==='field'?'Положение в начале раунда':f.stage==='life'?'Жизненное событие':'Встреча'
+    panel.querySelector('strong').textContent=f.role+' · '+f.feeling
+    panel.querySelector('p').textContent=f.line
+    draw(!!continuing)
+  }
+  return {show,clear}
+}
+function scalePanel(s){
+  if(!s?.state)return ''
+  if(s.state==='unavailable')return '<p class="caution">Сводка большой серии временно недоступна. Повторяем чтение.</p>'
+  const labels={running:'Идёт расчёт',paused:'На паузе',interrupted:'Процесс остановлен',
+    pausing:'Завершаем шаг',between:'Проверяем блок',error:'Ошибка расчёта',done:'Блоки записаны'}
+  const num=n=>Number(n).toLocaleString('ru-RU')
+  const meter=(title,n,target)=>`<div><div class="row between wrap"><span>${title}</span>
+    <b>${num(n)} из ${num(target)}</b></div><progress aria-label="${title}" value="${n}" max="${target}"></progress></div>`
+  const cursor=s.cursor
+  return `<div class="row between wrap"><b>Большая серия · Qwen 14B</b><span class="pill">${labels[s.state]}</span></div>
+    <div class="jobStats">
+      <div><small>Блок</small><b>${s.block} из ${s.blocks}</b></div>
+      <div><small>Ответов в базе</small><b>${num(s.answers)}</b></div>
+      <div><small>За все запуски</small><b>${Math.floor(s.seconds/3600)} ч ${Math.floor(s.seconds/60)%60} мин</b></div>
+    </div>
+    ${cursor?`<div>${partNames[cursor.part]} · ${esc(cursor.branch)} · <span style="white-space:nowrap">эпизод ${cursor.episode} из 44</span></div>`:''}
+    ${meter('Основные встречи',s.main,s.mainTarget)}
+    ${meter('Повторы без переноса',s.neutral,s.neutralTarget)}
+    <small>Записано блоков · ${s.finished} из ${s.blocks}. Встречи считаются по пройденным эпизодам, включая досрочные остановки. При восстановлении счётчик временно возвращается назад.</small>
+    <small>Серия запущена отдельно от обычной очереди. Управление через терминал.</small>`
+}
+
 export function monitor(api,popup,refresh){
+  const preview=livePreview()
   const shortcut=document.querySelector('#tasks')
   const labels={running:'Расчёт',pausing:'Завершаем шаг',paused:'Пауза',done:'Готово',error:'Прервано'}
   let busy=false, rendered=null
@@ -143,11 +225,19 @@ export function monitor(api,popup,refresh){
     if(busy)return
     busy=true
     try{
-      const list=await api('jobs'),active=list.find(j=>['running','pausing'].includes(j.state))
-      shortcut.textContent=active?'● В работе':'Расчёты'+(list.length?' · '+list.length:'')
-      shortcut.classList.toggle('busy',!!active)
+      const [list,scale]=await Promise.all([api('jobs'),api('scale-status').catch(()=>({state:'unavailable'}))])
+      const active=list.find(j=>['running','pausing'].includes(j.state))
+      const running=active||scale.active
+      shortcut.textContent=running?'● В работе':'Расчёты'+(list.length?' · '+list.length:'')
+      shortcut.classList.toggle('busy',!!running)
       const panel=document.querySelector('#taskList')
-      if(!panel||!panel.closest('dialog').open)return
+      if(!panel||!panel.closest('dialog').open)return preview.clear()
+      const card=document.querySelector('#scalePanel'),summary=scalePanel(scale)
+      if(card.dataset.last!==summary){
+        card.innerHTML=summary
+        card.dataset.last=summary
+        card.hidden=!summary
+      }
       const requested=panel.dataset.job
       if(requested)list.sort((a,b)=>Number(b.id===requested)-Number(a.id===requested))
       const missing=requested&&!list.some(j=>j.id===requested)
@@ -170,20 +260,22 @@ export function monitor(api,popup,refresh){
           ${j.commitment?'<small class="fingerprint">План зафиксирован до проверки · '+esc(j.commitment)+'</small>':''}
           ${j.state==='done'?button('Открыть '+(j.series?'результаты':'запись'),'finished:'+j.id,'primary'):`
           <progress aria-label="Ход расчёта" value="${progress}" max="1"></progress><p>${partNames[j.part]||''} ${j.series&&j.seed!=null?'· №'+j.seed+' ·':''} ${j.branch?j.branch+' · эп. '+(j.day+1)+' / '+j.count+' · ':''}${esc(j.error||j.status)}</p>
-          ${(j.lines||[]).slice(-3).map(f=>'<div><small>'+esc(f.role)+'</small><p>'+esc(f.line)+'</p></div>').join('')}
+          ${(j.lines||[]).slice(-3,j.live?-1:undefined).map(f=>'<div><small>'+esc(f.role)+'</small><p>'+esc(f.line)+'</p></div>').join('')}
           ${j.state==='running'?button('Пауза','pauseTask:'+j.id):j.state==='pausing'?'':button('Продолжить','resumeTask:'+j.id)}`}</div>`
-      }).join('')||'<p>Запущенные опыты и серии с ИИ появятся здесь.</p>'
+      }).join('')||(summary?'':'<p>Запущенные опыты и серии с ИИ появятся здесь.</p>')
       if(rendered!==html){
         const focus=panel.contains(document.activeElement)?document.activeElement.dataset.go:null
         panel.innerHTML=html
         rendered=html
         if(focus)panel.querySelector('[data-go="'+CSS.escape(focus)+'"]')?.focus({preventScroll:true})
       }
+      await preview.show(active)
       if(panel.dataset.disconnected){
         delete panel.dataset.disconnected
         document.querySelector('#taskError').textContent=''
       }
     }catch(error){
+      preview.clear()
       shortcut.textContent='Нет связи'
       const panel=document.querySelector('#taskList')
       if(panel){
@@ -194,13 +286,15 @@ export function monitor(api,popup,refresh){
     finally{busy=false}
   }
   function show(selected){
+    preview.clear()
     rendered=null
-    popup('Расчёты с ИИ','<small>Окно можно закрыть. Сервер продолжит расчёт. Пауза срабатывает после ответа модели. При перезапуске продолжите из сохранённой точки.</small><output id="taskError"></output><section class="stack" id="taskList"></section>')
+    popup('Расчёты с ИИ','<small>Окно можно закрыть. Сервер продолжит расчёт. Пауза срабатывает после ответа модели. При перезапуске продолжите из сохранённой точки.</small><output id="taskError"></output><section id="taskPreview" aria-label="Сцена текущего опыта" hidden></section><section id="scalePanel" class="stack detail" aria-label="Большая серия" hidden></section><section class="stack" id="taskList"></section>')
     if(typeof selected==='string')document.querySelector('#taskList').dataset.job=selected
     poll()
   }
   shortcut.onclick=()=>show()
-  setInterval(poll,2600)
+  setInterval(()=>{if(document.querySelector('dialog[open] #taskList'))poll()},900)
+  setInterval(()=>{if(!document.querySelector('dialog[open] #taskList'))poll()},2600)
   poll()
   return {show,async control(action,key){
     try{

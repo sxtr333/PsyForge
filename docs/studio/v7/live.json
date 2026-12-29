@@ -1,0 +1,136 @@
+{
+  "model": {
+    "model": "qwen2.5:14b-instruct",
+    "seq": 2,
+    "state": "running",
+    "stage": "meeting",
+    "errors": []
+  },
+  "synthetic": {
+    "simulated": true,
+    "positions": 36,
+    "first": -1.652,
+    "last": -0.1180000000000001,
+    "errors": []
+  },
+  "archive": [
+    "159.0.8154.6 ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "speed 0.5 elapsed ms 10040",
+    "speed 1 elapsed ms 5038",
+    "speed 2 elapsed ms 2553",
+    "speed 4 elapsed ms 1293",
+    "PASS WebGL · rotation zoom reset fullscreen · 5 roles · focus and speech · movement gaze marker conflicts · seek phases speeds pause reload · 2-person life · 390px"
+  ],
+  "access": [
+    {
+      "name": "chromium",
+      "version": "159.0.8154.6",
+      "errors": [],
+      "scans": [
+        {
+          "page": "Лаборатория",
+          "axe": "4.10.3",
+          "passes": 20,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        {
+          "page": "Личность",
+          "axe": "4.10.3",
+          "passes": 22,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        {
+          "page": "История",
+          "axe": "4.10.3",
+          "passes": 17,
+          "incomplete": [],
+          "violations": []
+        },
+        {
+          "page": "Параллельные жизни",
+          "axe": "4.10.3",
+          "passes": 17,
+          "incomplete": [],
+          "violations": []
+        },
+        {
+          "page": "Аналитика",
+          "axe": "4.10.3",
+          "passes": 23,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        {
+          "page": "Исследования",
+          "axe": "4.10.3",
+          "passes": 26,
+          "incomplete": [],
+          "violations": []
+        }
+      ]
+    },
+    {
+      "name": "firefox",
+      "version": "153.0",
+      "errors": [],
+      "scans": [
+        {
+          "page": "Лаборатория",
+          "axe": "4.10.3",
+          "passes": 20,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        {
+          "page": "Личность",
+          "axe": "4.10.3",
+          "passes": 22,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        {
+          "page": "История",
+          "axe": "4.10.3",
+          "passes": 17,
+          "incomplete": [],
+          "violations": []
+        },
+        {
+          "page": "Параллельные жизни",
+          "axe": "4.10.3",
+          "passes": 17,
+          "incomplete": [],
+          "violations": []
+        },
+        {
+          "page": "Аналитика",
+          "axe": "4.10.3",
+          "passes": 23,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        {
+          "page": "Исследования",
+          "axe": "4.10.3",
+          "passes": 26,
+          "incomplete": [],
+          "violations": []
+        }
+      ]
+    }
+  ]
+}

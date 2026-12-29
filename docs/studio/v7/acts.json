@@ -1,0 +1,511 @@
+{
+  "rows": 1145,
+  "ids": 1120,
+  "duplicate_ids": 13,
+  "removed_rows": 38,
+  "missing": 3,
+  "primary": {
+    "n": 1104,
+    "disagreements": 547,
+    "agreement": 0.5045289855072463,
+    "kappa": 0.320144237210093,
+    "codes": [
+      "amend",
+      "commit",
+      "deliver",
+      "greet",
+      "propose",
+      "refuse",
+      "remind",
+      "request"
+    ],
+    "matrix": [
+      [
+        4,
+        1,
+        7,
+        0,
+        3,
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        9,
+        15,
+        1,
+        6,
+        0,
+        4,
+        8
+      ],
+      [
+        19,
+        23,
+        296,
+        34,
+        28,
+        2,
+        35,
+        51
+      ],
+      [
+        5,
+        3,
+        19,
+        32,
+        7,
+        0,
+        3,
+        5
+      ],
+      [
+        4,
+        5,
+        46,
+        1,
+        28,
+        0,
+        4,
+        26
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        6,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        46,
+        4,
+        8,
+        1,
+        13,
+        11
+      ],
+      [
+        7,
+        6,
+        42,
+        3,
+        29,
+        0,
+        9,
+        169
+      ]
+    ],
+    "by_code": {
+      "amend": {
+        "first": 20,
+        "second": 42,
+        "both": 4,
+        "agreement": 0.12903225806451613
+      },
+      "commit": {
+        "first": 44,
+        "second": 50,
+        "both": 9,
+        "agreement": 0.19148936170212766
+      },
+      "deliver": {
+        "first": 488,
+        "second": 473,
+        "both": 296,
+        "agreement": 0.6160249739854319
+      },
+      "greet": {
+        "first": 74,
+        "second": 75,
+        "both": 32,
+        "agreement": 0.42953020134228187
+      },
+      "propose": {
+        "first": 114,
+        "second": 110,
+        "both": 28,
+        "agreement": 0.25
+      },
+      "refuse": {
+        "first": 11,
+        "second": 9,
+        "both": 6,
+        "agreement": 0.6
+      },
+      "remind": {
+        "first": 88,
+        "second": 73,
+        "both": 13,
+        "agreement": 0.16149068322981366
+      },
+      "request": {
+        "first": 265,
+        "second": 272,
+        "both": 169,
+        "agreement": 0.6294227188081937
+      }
+    }
+  },
+  "with_empty": {
+    "n": 1107,
+    "disagreements": 548,
+    "agreement": 0.5049683830171635,
+    "kappa": 0.32204139928788394,
+    "codes": [
+      "amend",
+      "commit",
+      "deliver",
+      "greet",
+      "propose",
+      "refuse",
+      "remind",
+      "request",
+      "{}"
+    ],
+    "matrix": [
+      [
+        4,
+        1,
+        7,
+        0,
+        3,
+        0,
+        4,
+        1,
+        0
+      ],
+      [
+        1,
+        9,
+        15,
+        1,
+        6,
+        0,
+        4,
+        8,
+        0
+      ],
+      [
+        19,
+        23,
+        296,
+        34,
+        28,
+        2,
+        35,
+        51,
+        0
+      ],
+      [
+        5,
+        3,
+        19,
+        32,
+        7,
+        0,
+        3,
+        5,
+        0
+      ],
+      [
+        4,
+        5,
+        46,
+        1,
+        28,
+        0,
+        4,
+        26,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        6,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        46,
+        4,
+        8,
+        1,
+        13,
+        11,
+        0
+      ],
+      [
+        7,
+        6,
+        42,
+        3,
+        29,
+        0,
+        9,
+        169,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ],
+    "by_code": {
+      "amend": {
+        "first": 20,
+        "second": 42,
+        "both": 4,
+        "agreement": 0.12903225806451613
+      },
+      "commit": {
+        "first": 44,
+        "second": 50,
+        "both": 9,
+        "agreement": 0.19148936170212766
+      },
+      "deliver": {
+        "first": 488,
+        "second": 473,
+        "both": 296,
+        "agreement": 0.6160249739854319
+      },
+      "greet": {
+        "first": 74,
+        "second": 75,
+        "both": 32,
+        "agreement": 0.42953020134228187
+      },
+      "propose": {
+        "first": 114,
+        "second": 110,
+        "both": 28,
+        "agreement": 0.25
+      },
+      "refuse": {
+        "first": 11,
+        "second": 9,
+        "both": 6,
+        "agreement": 0.6
+      },
+      "remind": {
+        "first": 88,
+        "second": 74,
+        "both": 13,
+        "agreement": 0.16049382716049382
+      },
+      "request": {
+        "first": 265,
+        "second": 272,
+        "both": 169,
+        "agreement": 0.6294227188081937
+      },
+      "{}": {
+        "first": 3,
+        "second": 2,
+        "both": 2,
+        "agreement": 0.8
+      }
+    }
+  },
+  "all_rows": {
+    "n": 1145,
+    "disagreements": 572,
+    "agreement": 0.5004366812227075,
+    "kappa": 0.3218868389473477,
+    "codes": [
+      "amend",
+      "commit",
+      "deliver",
+      "greet",
+      "propose",
+      "refuse",
+      "remind",
+      "request",
+      "{}"
+    ],
+    "matrix": [
+      [
+        4,
+        1,
+        7,
+        0,
+        3,
+        0,
+        4,
+        1,
+        0
+      ],
+      [
+        1,
+        9,
+        15,
+        1,
+        6,
+        0,
+        4,
+        8,
+        0
+      ],
+      [
+        19,
+        23,
+        298,
+        40,
+        31,
+        2,
+        35,
+        51,
+        0
+      ],
+      [
+        5,
+        3,
+        22,
+        41,
+        10,
+        0,
+        3,
+        5,
+        0
+      ],
+      [
+        4,
+        5,
+        46,
+        4,
+        28,
+        0,
+        7,
+        26,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        6,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        46,
+        4,
+        8,
+        1,
+        13,
+        11,
+        0
+      ],
+      [
+        7,
+        6,
+        42,
+        3,
+        29,
+        3,
+        9,
+        172,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ],
+    "by_code": {
+      "amend": {
+        "first": 20,
+        "second": 42,
+        "both": 4,
+        "agreement": 0.12903225806451613
+      },
+      "commit": {
+        "first": 44,
+        "second": 50,
+        "both": 9,
+        "agreement": 0.19148936170212766
+      },
+      "deliver": {
+        "first": 499,
+        "second": 478,
+        "both": 298,
+        "agreement": 0.6100307062436029
+      },
+      "greet": {
+        "first": 89,
+        "second": 93,
+        "both": 41,
+        "agreement": 0.45054945054945056
+      },
+      "propose": {
+        "first": 120,
+        "second": 116,
+        "both": 28,
+        "agreement": 0.23728813559322035
+      },
+      "refuse": {
+        "first": 11,
+        "second": 12,
+        "both": 6,
+        "agreement": 0.5217391304347826
+      },
+      "remind": {
+        "first": 88,
+        "second": 77,
+        "both": 13,
+        "agreement": 0.15757575757575756
+      },
+      "request": {
+        "first": 271,
+        "second": 275,
+        "both": 172,
+        "agreement": 0.63003663003663
+      },
+      "{}": {
+        "first": 3,
+        "second": 2,
+        "both": 2,
+        "agreement": 0.8
+      }
+    }
+  },
+  "exploratory": {
+    "disagreements": 547,
+    "swapped": 0,
+    "any_common": 34
+  },
+  "source": "2b90354a06295510ff69b6184fb9e4ea718b45257f18bf0b1499b17ee868a0b9",
+  "plan": "a6f9da294158be97b5cb2746fdd72df6cee3a63c409d05b66abfaafd10d75088",
+  "credit": "Sappelli et al. (2016), doi:10.1016/j.ins.2016.03.002"
+}

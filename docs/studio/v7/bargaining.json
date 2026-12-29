@@ -1,0 +1,62 @@
+{
+  "accuracy_evaluated": false,
+  "cutoff": "2013-01-01",
+  "dataset": "NBER w24306 Best Offer",
+  "independent_mod100": {
+    "affected": 5,
+    "affected6": 4,
+    "buyers": 22350,
+    "eligible": 2052,
+    "late": 5,
+    "linked": 1138,
+    "unknown": 0
+  },
+  "plan_sha256": "83e449dcf437e2ef8dbd939fb351a8aebf9b125a4ca37f38f7ffe8d776bfbc37",
+  "runner_sha256": "07d42ffdc89bde126b6f57301c6e1c79e8204bc28123c5eb15f3c6780ae88fe7",
+  "scanner_sha256": "667f2b6710c7f2a3e149db54cd6c6e8f570a00d51b097d00417b5468ce2756c5",
+  "source_sha256": "f6faeb797a8ed2f0c84d0e3c6e9b82f0ad2bd971df354d57c902b478e757dee9",
+  "totals": {
+    "accounts": 7260247,
+    "all": {
+      "affected": 747,
+      "affected6": 698,
+      "after": 755,
+      "after_next": 461,
+      "ambiguous": 11,
+      "at_next": 0,
+      "before_next": 111358,
+      "beyond_cut": 314,
+      "buyers": 2216938,
+      "distinct": 340332,
+      "eligible": 200805,
+      "equal": 0,
+      "few_days": 1876595,
+      "late": 755,
+      "linked": 111819,
+      "repeated": 139527,
+      "unknown": 0
+    },
+    "incoming": 10173122,
+    "rows": 47377200,
+    "sample": {
+      "affected": 5,
+      "affected6": 4,
+      "after": 5,
+      "after_next": 4,
+      "ambiguous": 1,
+      "at_next": 0,
+      "before_next": 1134,
+      "beyond_cut": 1,
+      "buyers": 22350,
+      "distinct": 3493,
+      "eligible": 2052,
+      "equal": 0,
+      "few_days": 18856,
+      "late": 5,
+      "linked": 1138,
+      "repeated": 1441,
+      "unknown": 0
+    }
+  },
+  "verifier_sha256": "f118971484b85484953acbdd5feb7cfe7f578e83e586418d45fb3be276023c77"
+}

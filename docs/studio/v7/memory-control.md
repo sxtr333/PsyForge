@@ -9,10 +9,10 @@
 Добавьте эти сравнения в протокол перед сбором данных. Имена переменных и папок соответствуют [руководству для хранителя](holdout.md). Фиксацию выполняют после регистрации основного плана, когда в P уже есть input.json, receipt.json и plan.json, до запуска predict.
 
 ```bash
-python3 -m tools.studio_memory_control lock "$P" --receipt "$RECEIPT" --registration "$REGISTRATION"
+python3 -m tools.studio_holdout lock "$P" --receipt "$RECEIPT" --registration "$REGISTRATION"
 ```
 
-Сохраните напечатанную сумму MEMORY у хранителя до прогнозирования. В папку C вместе с планом и итоговым прогнозом скопируйте memory-lock.json. Хранитель выполняет обычный шаг score, затем дополнительный расчёт. Для него запуск Ollama не требуется.
+Сохраните напечатанную сумму MEMORY у хранителя до прогнозирования. В шаге 3 добавьте к команде predict аргумент `--memory "$MEMORY"`. В папку C вместе с планом и итоговым прогнозом скопируйте memory-lock.json. Хранитель выполняет обычный шаг score, затем дополнительный расчёт. Для него запуск Ollama не требуется.
 
 ```bash
 python3 -m tools.studio_memory_control score "$C" --receipt "$RECEIPT" --registration "$REGISTRATION" --key "$KEY" --memory "$MEMORY"

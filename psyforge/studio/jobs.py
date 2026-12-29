@@ -1,5 +1,6 @@
 """A durable queue for one local model. An interrupted job resumes from sealed draws."""
 import json
+from copy import deepcopy
 import re
 import threading
 import time
@@ -26,6 +27,34 @@ def persist(path, value):
     tmp.replace(path)
 
 
+class LiveInterview(Interview):
+    """Expose a public snapshot only after an answer has been committed."""
+    peer = None
+    lead = None
+
+    def ask(self, role, task, view, codes, seed):
+        reply = super().ask(role, task, view, codes, seed)
+        frame = dict(role=role, line=reply['line'], feeling=reply['feeling'])
+        if codes == mind.ACTIONS or codes == mind.REACTIONS:
+            if codes == mind.ACTIONS and view.get('собеседник'):
+                self.peer = view['собеседник']
+            if codes == mind.REACTIONS:
+                self.peer = role
+            frame.update(stage='life', peer=self.peer)
+        elif role.startswith('Участник ') and 'места' in view:
+            # All participants in the wave see the same pre-movement positions.
+            # Never attach their private views or the alias-to-role mapping.
+            frame.update(stage='field',
+                         places={n:dict(x=v['x'],z=v['z']) for n,v in view['места'].items()},
+                         marker={k:view['метка'][k] for k in ('x','z')})
+        else:
+            if role != 'Клиент':
+                self.lead = role
+            frame.update(stage='meeting',peer=self.lead or 'Терапевт')
+        self.emit({'live':frame})
+        return reply
+
+
 class Queue:
     def __init__(self, archive, models):
         self.archive=archive
@@ -36,6 +65,7 @@ class Queue:
         self.active=None
         self.stop=threading.Event()
         self.recent=[]
+        self.live=None
         self.loaded=studies.sources(True)
 
     def path(self, key):
@@ -50,6 +80,8 @@ class Queue:
                 data["state"]="paused"
             if key==self.active:
                 data["lines"]=self.recent.copy()
+                if self.live and not data["series"]:
+                    data["live"]=deepcopy(self.live)
             return data
 
     def listing(self):
@@ -91,6 +123,7 @@ class Queue:
                 self.stop.set()
                 task["state"]="pausing"
                 task.pop("lines",None)
+                task.pop("live",None)
                 persist(self.path(key),task)
                 return task
             if command=="resume" and task["state"] in ("paused","error"):
@@ -108,6 +141,7 @@ class Queue:
             self.active=task["id"]
             self.stop.clear()
             self.recent=[]
+            self.live=None
             task.update(state="running",status="Подготовка",error=None)
             persist(self.path(self.active),task)
             self.thread=threading.Thread(target=self.worker,args=(task,),daemon=True)
@@ -120,10 +154,21 @@ class Queue:
         cache=path.with_suffix(".sqlite")
         start=time.monotonic()
         elapsed=task.get("seconds",0)
+        sequence=0
         def update(event):
+            nonlocal sequence
             with self.lock:
                 if self.stop.is_set():
                     raise Paused()
+                if "live" in event:
+                    sequence+=1
+                    self.live=dict(event["live"], seq=sequence)
+                    return
+                if "method" in event and not task["series"]:
+                    self.live=None
+                    self.recent=[]
+                    actor.peer=None
+                    actor.lead="Ведущая" if event["method"]==0 else "Терапевт"
                 if "line" in event:
                     self.recent=(self.recent+[dict(role=event["role"],line=event["line"])])[-6:]
                     return
@@ -132,11 +177,15 @@ class Queue:
                     if task.get("commitment") and task["commitment"]!=event["commitment"]:
                         raise ValueError("Гипотеза изменилась во время восстановления")
                     task.setdefault("frozen_at",now())
+                if "part" in event and "seed" in event:
+                    for field in ("method", "branch", "day", "date", "phase", "count"):
+                        task.pop(field, None)
                 task.update(event)
                 persist(path,task)
         try:
             p=task["params"].copy()
-            with closing(Interview(cache,task["model"],task["digest"],update)) as actor:
+            interview=Interview if task["series"] else LiveInterview
+            with closing(interview(cache,task["model"],task["digest"],update)) as actor:
                 if task["series"]:
                     if not (self.archive/"series"/(key+".sqlite")).exists():
                         studies.create(self.archive/"series",p,update,actor,key)
@@ -163,4 +212,5 @@ class Queue:
                     task["seconds"]=elapsed+int(time.monotonic()-start)
                     persist(path,task)
                 finally:
+                    self.live=None
                     self.active=None

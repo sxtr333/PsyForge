@@ -1,0 +1,97 @@
+{
+  "credit": "Meyers & Meneely (2023), doi:10.5281/zenodo.10079441, CC BY 4.0. Recalculated aggregates.",
+  "archive": "708ca80e51a1ef35d7c1b73b71b535d8cf356d03935c78fb4d2440b141eaeee8",
+  "plan": "acd76cd128b4c0af3d794a35003b27e93783574ce700668c7af431e7f024f2ca",
+  "threshold_mismatch": 0,
+  "excluded": {
+    "Mp": 1,
+    "empty": 1
+  },
+  "overall": {
+    "tp": 364,
+    "fp": 149,
+    "fn": 1,
+    "tn": 723,
+    "precision": 0.7095516569200779,
+    "recall": 0.9972602739726028,
+    "f1": 0.8291571753986332,
+    "accuracy": 0.8787388843977365
+  },
+  "sources": {
+    "Commit": {
+      "tp": 3,
+      "fp": 5,
+      "fn": 1,
+      "tn": 228,
+      "precision": 0.375,
+      "recall": 0.75,
+      "f1": 0.5,
+      "accuracy": 0.9746835443037974
+    },
+    "Issue": {
+      "tp": 306,
+      "fp": 123,
+      "fn": 0,
+      "tn": 71,
+      "precision": 0.7132867132867133,
+      "recall": 1.0,
+      "f1": 0.8326530612244898,
+      "accuracy": 0.754
+    },
+    "Pull Request": {
+      "tp": 55,
+      "fp": 21,
+      "fn": 0,
+      "tn": 424,
+      "precision": 0.7236842105263158,
+      "recall": 1.0,
+      "f1": 0.8396946564885496,
+      "accuracy": 0.958
+    }
+  },
+  "agreement": {
+    "n": 1235,
+    "disagreements": 30,
+    "agreement": 0.9757085020242915,
+    "kappa": 0.9424759113026683
+  },
+  "paired": {
+    "resolved": {
+      "tp": 364,
+      "fp": 149,
+      "fn": 1,
+      "tn": 721,
+      "precision": 0.7095516569200779,
+      "recall": 0.9972602739726028,
+      "f1": 0.8291571753986332,
+      "accuracy": 0.8785425101214575
+    },
+    "bounds": {
+      "precision": {
+        "min": 0.6978557504873294,
+        "max": 0.7563352826510721,
+        "undefined_possible": false
+      },
+      "recall": {
+        "min": 0.9972144846796658,
+        "max": 0.9974293059125964,
+        "undefined_possible": false
+      },
+      "f1": {
+        "min": 0.8211009174311926,
+        "max": 0.8603104212860311,
+        "undefined_possible": false
+      },
+      "accuracy": {
+        "min": 0.8736842105263158,
+        "max": 0.8979757085020242,
+        "undefined_possible": false
+      }
+    },
+    "support": [
+      359,
+      389
+    ],
+    "ambiguous": 30
+  }
+}

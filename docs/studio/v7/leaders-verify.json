@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "forecast": "ab673cf9e7e9ed07566cd12cfa33914f48aa1943e40e869ef43ea1a3ee3a6e82",
+  "train": 432,
+  "people": 256,
+  "sessions": 16,
+  "models": 6,
+  "segments": 6,
+  "comparisons": 5,
+  "max_abs_gradient": {
+    "own": 3.3552875105050117e-12,
+    "social": 9.119108333038861e-11
+  }
+}

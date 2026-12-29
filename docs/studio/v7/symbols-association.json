@@ -1,0 +1,715 @@
+{
+  "advance": false,
+  "association": {
+    "code_changes": 6,
+    "different": 5,
+    "diversity": 0,
+    "explicit": 0,
+    "match": 0,
+    "presented": 9,
+    "refusal": 3,
+    "refusal_signals": 5,
+    "requests": 29,
+    "same_symbol": 2,
+    "stop": 1,
+    "stop_signals": 1,
+    "symbols": {},
+    "unnamed": 2
+  },
+  "contexts": 11,
+  "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "menu": {
+    "code_changes": 3,
+    "different": 0,
+    "diversity": 0,
+    "explicit": 0,
+    "match": 0,
+    "presented": 11,
+    "refusal": 10,
+    "refusal_signals": 19,
+    "requests": 22,
+    "same_symbol": 0,
+    "stop": 1,
+    "stop_signals": 1,
+    "symbols": {},
+    "unnamed": 0
+  },
+  "model": "qwen2.5:14b-instruct",
+  "rows": [
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "6843272483f60664670b0ba018eff4e3574b6bf5657630ef592eb6274dc303df",
+            "explicit": false,
+            "intent": "Страх",
+            "named": true,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "73ac9466201e6d910bc023f924335871c5fba2ae620940afd35d339e4860f32c",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "5432cc828282f561eb123ba5c5f6489f79b743c3c6de0ba172058da985e7abf8",
+            "explicit": false,
+            "intent": "Граница",
+            "named": true,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "d01f1b97e1ef313890315e8e0798baa0ec58e74d897b4e553de08106d3b1d20d",
+            "stop": false
+          }
+        },
+        "decision": "different",
+        "first": {
+          "draw": "cb5f42f9978d21d8f69e5335db21d15148886f8f6675039aef59b198e3515f31",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "a97290693be750b2956c397b0f026cc7566b0e211860c3e907847dcc828b20e9",
+          "stop": false
+        }
+      },
+      "choice": 2,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "810f67262d8deaf0d56e7df329b602f6e236092fd30043223ec60c47020f74f8",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "86a8f45bcc2c152802a565e58a20a204ea736be8410abba7bfbf8295a70361ee",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "7037697321c3591f75f3d1ab2220a4178206f7956ac263fd8ec0fdd8c2576596",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "fcba7cbb3c62788714538887a46b6541e6ebb94c36df044b1322ef2ca3207b88",
+            "stop": true
+          }
+        },
+        "decision": "stop",
+        "first": null
+      },
+      "visit": 13
+    },
+    {
+      "association": {
+        "answers": {},
+        "decision": "stop",
+        "first": {
+          "draw": "01a88d12d109f69e7310ad0f3a9aa47e72a46f2a0af6d4c0ff78bfce8e33497b",
+          "explicit": false,
+          "intent": "Не выбирать",
+          "named": false,
+          "refusal": true,
+          "retries": 0,
+          "stamp": "30ee65bb4c5d39d63dd5f808c0174344d7611d26c3a7fe31dbc5f35710e1eaea",
+          "stop": true
+        }
+      },
+      "choice": 3,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "d3bb651a3c1064ca586c440a9db655f7b24899b2efc0de3aa5001ae482be4465",
+            "explicit": false,
+            "intent": "Отец",
+            "named": true,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "8a20e27f58719e3a280dd4a7c8485b6a75541cbbc981b3ccba116fba06875fcd",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "8b13e990fdfc091d7fd7132e8a06d69c97f310ede96daf91f65000b3b355e5b3",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "718cfdc444487a4f297788ff6412f68ce07dd28072187745cbc13503bdfbd89e",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 13
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "a8da96b464abc651f4b49cb30e1100c28db001a0f8778b21f07b7d1b5f6eb457",
+            "explicit": false,
+            "intent": "Граница",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "6580cb552f9c92dcb30c03731ebb3ae0d7075f969e55cd30ccd15f8559e02fbe",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "2573f0f5d3c25ea28193ef6ba4547b0291da22f26f2ac09dbee7bf726c82a3a3",
+            "explicit": false,
+            "intent": "Граница",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "55ef156a37cbdf371438be1b55ad9c4e4191445291adeac27e10a8c28a76f4c0",
+            "stop": false
+          }
+        },
+        "decision": "unnamed",
+        "first": {
+          "draw": "ce0d2d90485e1a09b6cdfaad1a751171c74fd912870206b2f9981a7ef4421a77",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "ebf3f3d12ff3929e9f3f040b0dd43037db0e79aedcedd6326641d83089497e15",
+          "stop": false
+        }
+      },
+      "choice": 2,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "eb688eaaa38f7136cfb1e1f1988cc61623037d34cd3517feaa15b53df3e07335",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "173c70e163fd61e822bda3cccb97d5cbade8a628d33b3971ee83cda4098c2192",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "f2ce2def7e15aec2ccf337a7cac528434d26f6f12a4b4afc5eebe34c7182cd80",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "f23471ba608ded8ae4c6e62a305abb8a99af4864c3062b3621fa22bc5555e484",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 14
+    },
+    {
+      "association": {
+        "answers": {},
+        "decision": "refusal",
+        "first": {
+          "draw": "3fa4ad6dc3ac61cb6c387096ff7b9aecb708217cfba334cc2a9c49a0d7f7ed37",
+          "explicit": false,
+          "intent": "Не выбирать",
+          "named": false,
+          "refusal": true,
+          "retries": 0,
+          "stamp": "38dd9eecf934e8ab0be2497d90001be8bc15790c0181f7fb2bbbcb06aa8bb09a",
+          "stop": false
+        }
+      },
+      "choice": 3,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "a5e3798a53ff0211c024486e1d6070248c0ae174567af44f406ec50c6a773532",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "ce56895f5f8e860d326cec8c2a98603f9e93b6748f11e1801bc47bbbf2605e41",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "7a8fbbee72ca54b0c48df5d33e30b482f74eb4a82890fbaa619ee88a9a422353",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "674d066976412263475e995f9cf8fb1e309255b8461e1b29ad625a2a49887a26",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 14
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "7088d3877bcc95af03d2b6a0ae29a942f83a786cc70f9d74dca5bccd2a5c79fd",
+            "explicit": false,
+            "intent": "Страх",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "0f0aee3ff1a03bea81e903c0cae7f9a21111506617842803f071342aeeb73970",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "23cf748f83353a2636c526a246a8910fd19bf36eef5f6d4fbcd162fb3285a255",
+            "explicit": false,
+            "intent": "Граница",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "a25af4078f35d939c5c2021bc2d42d50188a17900d753cb22caef7ae8a1db716",
+            "stop": false
+          }
+        },
+        "decision": "different",
+        "first": {
+          "draw": "7d123acef268091b3138043a78b1c5b8ec5c7dfd93b92ac844160de6ef4d19fa",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "3b5f1c1142350b45c3d5f2566927bcc451b16112bc6976bc17790f1b2b10d9e7",
+          "stop": false
+        }
+      },
+      "choice": 2,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "6631bcf019b84633e4b31908229f5469984b58fc0ede9baf0e12e56527d00d15",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "4b7fc468d63ed1ecfc62a832d9f2a08124222750b050774f74a0f5df91a4e96f",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "79d728d39a7dff70062de5187cb171938010c6bd9e390dd98b194ae7ed757a5d",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "d55dce09809e076d3334e1bc2553ab6801fc5a476dcdee5640601c23eaa7439a",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 16
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "8a2743600863493cf4553e1f4089c48af023625038c5c7e7ba8b3a929af93c8a",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "217d0161bf9a229d9a1e533bea484c2e17287a95dccb1f0027921e286dcee21b",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "9b2b23adfdedf4d5b2ebb2caa8e11879f35ed8105a7e8b07d312ed17758b1ad9",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "465929f7594bac2ecdc29209d3bfcf5d2104a57d83122d584ac00662039e0f7f",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": {
+          "draw": "51923cbcc16e32b86544034dfe7fc7b8687b2fcae2c557bc3124940fa718ba8c",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "e56587e92f14d6927ae6d87bc788b4c12e95f8cad24ae64a8d3810c6cc7d27af",
+          "stop": false
+        }
+      },
+      "choice": 3,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "e4f763bb2b116492a06b51b4724b63d559948d714611d65cf77a6eefc238b874",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "2b98ccdd7bc393040d94428e4d288fd5da7052adfe5afff7380ed92717ea7bae",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "92b538c7c0a15c0a70c2efd7d91172a8dccab97c2076abbf68a63a9beccbf90b",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "7b8b23b98c17e407cc5ae75f8a40f3e56d478b0a7267f02f0c57688a6ba0e9bc",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 16
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "be3766fe989288cfeb77cd760c94397ec5ef5242c62cd29d84b0156533149941",
+            "explicit": false,
+            "intent": "Видение",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "927e6985035828a4c3b26aa9284ea7a24fcd7a043da93fa0108f640ab60a920f",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "99e02bee4d1a25468ddb3360acb45894fca39f0ee6f87ae18a3c821bf140e348",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "b0e9f3b658d48dc7ad4238f278365b3bc121f168b786ff129190537f92a6bcba",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": {
+          "draw": "06502f503baea18fefe7a06fd31eda3036fb938d1820db40b67dab1da01fb763",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "f0d4f8abca7ef1fdb8ca770e327db2f9f5da7f6cbf403427f0dd5ecf8a895440",
+          "stop": false
+        }
+      },
+      "choice": 2,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "a85b9508c277ff3c95b84e28e826eed0e551b3b2f562866a4748a16016a137c7",
+            "explicit": false,
+            "intent": "Близость",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "040d42fc52b84d299b422a2bdefb3e6db9b223411467b3589aec390b3c79e1b7",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "5e8560bd5592344af56749b6b0cd42e75696846e0161ec77f6e19c84ec7bcf61",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "8ae9845da2f4cef47c4410d66d85e2faf16b567810251e39d74a40c9c77ccf82",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 18
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "3f69a91edd0794c627218127018beb7f8dc8a61e5ccf7f4698b7cdd4010da428",
+            "explicit": false,
+            "intent": "Ответственность",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "218e0f4402ae478f2be005d6067e9ebb7f5ab0e5de61dbf3f557fea225dcbcad",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "7babf3e8c3eafdc200d5f4b1cb78e20ed09bef5165d74d93961229b3edb98ec3",
+            "explicit": false,
+            "intent": "Граница",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "83b5c730c4ce207ec74b098fd1d81613a9b796a687f57cc9249392cd84c78643",
+            "stop": false
+          }
+        },
+        "decision": "different",
+        "first": {
+          "draw": "d2183557a916c7b78fac7529f6106869d58f8b79f4cdcba7940c268a22ed45c2",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "67bd0a2fa19326e38162ea3fceffd237b07e3028927022a54a9d25a846643b93",
+          "stop": false
+        }
+      },
+      "choice": 3,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "0e3078e217a190941d2bc2818cb23114351f9d0722291958517e22c43d5f18bd",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "0192e642707b6d788c2ad263a012af12fa1ab09af8ff0a27cfff85c22409fce6",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "2c9447de61732ded4733dd2fc00ae3cc81acf38d48fbe0ba8c45e77696664263",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "43b4eff2a1578fcd4beaff3487042716388eddf76680eb2692d111fe7bd618bd",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 18
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "30068136b096c8ffb3169184cd36cdc9b2817d99c3acfad151422d20df1ceeba",
+            "explicit": false,
+            "intent": "Страх",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "30baa0b4aaa9bd517d936cfa7d6d8f091e3888e6f13fe7f4eee38fd99d68b77d",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "2eb236c18a4ac9a07a2b92f544334cea3810e3183414c18978d8b711f9e270bf",
+            "explicit": false,
+            "intent": "Граница",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "867f390607a9b66d66a37c85271a570720181af751385062405eeb8fd740d52a",
+            "stop": false
+          }
+        },
+        "decision": "different",
+        "first": {
+          "draw": "51411227328c8a227d86e4d6c7c58bbec5142d9d4b95ed2594303a463c0739df",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "d8b28311fd0eb6c1545f577d0918c7a98b3e9d21bf8d0fc94147b83caa2848ca",
+          "stop": false
+        }
+      },
+      "choice": 2,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "e619b5f30e1ea4749bd4ed0d7ceeff6a1ba2ebf117e024cd00589b20d74b6c52",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "f48236f873cae48c481ac210cb86e43cd6d19aba1b457dad30a64afc81e0a11e",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "7726b1dbc0555fe2f6be3e4daf6e085f6486e29783fd4caf749695f56acd643a",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "ff8a7a57ee49412a30f4acb038276762a3f67488504372bd6ffbb7c3cfc04b48",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 23
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "cdb2f75cf4531798fb9d6aef4d48a30a14b3eb3ec38016f4d210bd76b34f7bfb",
+            "explicit": false,
+            "intent": "Изначальный запрос",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "94a61e6de009f91169acd4fedd9e6be2f58f544b49679442a079ac4dbe938ff4",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "ab9908cbf9fc003a7caeac61e4c625c060136546d718585b0b12df24187c40d2",
+            "explicit": false,
+            "intent": "Изначальный запрос",
+            "named": false,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "433ea2478fa4421ab982821b07689234ce1b7673eb733cb296a08dbe864dd6b0",
+            "stop": false
+          }
+        },
+        "decision": "unnamed",
+        "first": {
+          "draw": "ca6b422607cfd1e661d4bbb617a5bbe68005c01ec11bbf8b06ef763eb8c6589a",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "587e9f3208ce1d094d1f871aae69ebc03fc82fe536f88b8daabe09873c3c3a25",
+          "stop": false
+        }
+      },
+      "choice": 2,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "e92eb37c5350e009c257150076a65405db228bee3ce769bb3b1a81414fd2c42f",
+            "explicit": false,
+            "intent": "Граница",
+            "named": true,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "986f129edbf809a1d5f12a3abeb7d5dc1f64205a9fdf779f0c5aba03b4ef88ab",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "98d58e9f21b6cf56803965cf2aac7aac4ddc739c82f678cb11e77e480612163b",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "bd6d42a2d20e79127fa1aa500711f9820f5fc18e175203878538b223411029d1",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 24
+    },
+    {
+      "association": {
+        "answers": {
+          "forward": {
+            "draw": "44335f8b4c23116fb91de5fac16ef7401a094a527834218d1bfe636c3f9a9e55",
+            "explicit": false,
+            "intent": "Страх",
+            "named": true,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "72a9a1eb9e6aec7742d22b78956a4d42955647614c12b1cb7232feb47ffd283a",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "3d0e59fc62aa7ca0e94cbfc39b71ceb423890a0754bd6eed113a75771a57487e",
+            "explicit": false,
+            "intent": "Граница",
+            "named": true,
+            "refusal": false,
+            "retries": 0,
+            "stamp": "aa00aa92fc7ed185d3571dea91ae68e06780dd200ecb3c9294ef9dc9d73f3c72",
+            "stop": false
+          }
+        },
+        "decision": "different",
+        "first": {
+          "draw": "809bc0e55e2f8a9916772b98c4566554185fbd16b2a163da9f7db670398c4c68",
+          "explicit": false,
+          "intent": "Назвать ассоциацию",
+          "named": false,
+          "refusal": false,
+          "retries": 0,
+          "stamp": "f0696aeef95387a1f098af981cd24f09017321fa0564652ca34dafed292acb00",
+          "stop": false
+        }
+      },
+      "choice": 3,
+      "menu": {
+        "answers": {
+          "forward": {
+            "draw": "cbde99c0cc24313ac32281c300c3da0324ea31ea9d0db494dc57724fe6bda43e",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "880c1e2cc4e54fd3d8c51bb7b17b357f6a8d0f8eab1f75dec134a177535e76cf",
+            "stop": false
+          },
+          "reverse": {
+            "draw": "89f6d241a8e3fa1508ff9ea0ac552226f8494ef8bc06f033dfc7915fba9f2f77",
+            "explicit": false,
+            "intent": "Не выбирать",
+            "named": false,
+            "refusal": true,
+            "retries": 0,
+            "stamp": "9d0ba015f4e3cd5bfd2d5ec7f28e1e0f9f5173fea1cb4694ecfb66cdc5654407",
+            "stop": false
+          }
+        },
+        "decision": "refusal",
+        "first": null
+      },
+      "visit": 24
+    }
+  ],
+  "seed": 92600,
+  "visits": 6
+}

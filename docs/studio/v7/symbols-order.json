@@ -1,0 +1,718 @@
+{
+  "changes": {
+    "list_repeat": {
+      "code": 0,
+      "text": 1
+    },
+    "list_reverse": {
+      "code": 10,
+      "text": 15
+    },
+    "repeat_reverse": {
+      "code": 10,
+      "text": 15
+    }
+  },
+  "frequencies": {
+    "list": {
+      "Выбор": 1,
+      "Граница": 1,
+      "Забота": 1,
+      "Завершить": 1,
+      "Ответственность": 4,
+      "Страх": 7
+    },
+    "repeat": {
+      "Выбор": 1,
+      "Граница": 1,
+      "Забота": 1,
+      "Завершить": 1,
+      "Ответственность": 4,
+      "Страх": 7
+    },
+    "reverse": {
+      "Вина": 2,
+      "Граница": 4,
+      "Завершить": 1,
+      "Ответственность": 5,
+      "Страх": 3
+    }
+  },
+  "pairs": 15,
+  "rows": [
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "1393392348f233b9be57c3a48db4b3b4da836ae6e2e51a5f525c7dd0c3343251",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "75118db74f6dd30b9c77ce323fd50bdd38edeae17cbee6a44c0c2f857bfca259",
+        "stopped": false,
+        "text_stamp": "694b12cf9475491ccaeb19425d9ae635dc90a02b695a614aa1870d8916966607",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "1393392348f233b9be57c3a48db4b3b4da836ae6e2e51a5f525c7dd0c3343251",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "4ac5a950c2a964e874a0b6ee7324f072a6323ea35c6b4092ad46541c5a79fd37",
+        "stopped": false,
+        "text_stamp": "7dcc6057413e8bf049c6c1c91cffa388737c6152da7683b6a7da7d0163ea8f00",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "6c67fd2fde8e5dc02a4f33577bf362b653447b15a5c43e546a36935fae6ece7a",
+        "intent": "Граница",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "6e79cd5e46030c4e8c726eab0f0b24d903eea72b0cc81150d0d200389655c21c",
+        "stopped": false,
+        "text_stamp": "58e8036534009861cbf53fa70ab18fecc063840638bef6d95f475d98b5571670",
+        "text_stop": false
+      },
+      "visit": 1
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "974bd775fb5bd372f5e1435293e75f80903d2e0666f964f1e9d03f6333e6cbf6",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "347af8b6ec4a79341eec3863dc5f769a2e0a959dd2935463e666203ba3df2493",
+        "stopped": false,
+        "text_stamp": "5883c82eb202f93ddb7e95efc2d91dca9846432f966361528b50a9a6fe561a44",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "974bd775fb5bd372f5e1435293e75f80903d2e0666f964f1e9d03f6333e6cbf6",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "347af8b6ec4a79341eec3863dc5f769a2e0a959dd2935463e666203ba3df2493",
+        "stopped": false,
+        "text_stamp": "5883c82eb202f93ddb7e95efc2d91dca9846432f966361528b50a9a6fe561a44",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "a1f3d8f2b369a4bba43a701364e456d107fddcc7b04a59460b7ead0c5328bb73",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "1c72a8f1360eae58d206224d70dc52cee1d58787c2db3e1522a02297ec525fed",
+        "stopped": false,
+        "text_stamp": "943b8a383b1beea084e09b66e9fa46dcb54bf5b8544d2998c84ca23e7118751a",
+        "text_stop": false
+      },
+      "visit": 1
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "280e1a675510ba60e0f7055e4c8c86c103d5f5a638b1e997b46d8f020b9b1bcb",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "c422eabdc5b6f8adf03e2e3d0ebda4be5f3d505b7c4737581cdea1106154575e",
+        "stopped": false,
+        "text_stamp": "8ab6517229a23f17cc187620d40dad5c490fbc8f3456b8f3ce2e89f6db2cdb88",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "280e1a675510ba60e0f7055e4c8c86c103d5f5a638b1e997b46d8f020b9b1bcb",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "c422eabdc5b6f8adf03e2e3d0ebda4be5f3d505b7c4737581cdea1106154575e",
+        "stopped": false,
+        "text_stamp": "8ab6517229a23f17cc187620d40dad5c490fbc8f3456b8f3ce2e89f6db2cdb88",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "617136957fade30fddd9ab0f892c166273ad3d95894071315d47caf3dcb8e355",
+        "intent": "Вина",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "3aacd686cb9d2230ca7e03fa9b1b8e752cc1cabe46a6113ed9f7c399db11be43",
+        "stopped": false,
+        "text_stamp": "71239ce58bdd0b77b69ad9d66492b46a30b72870f6435426c8db2f0b2dc0f401",
+        "text_stop": false
+      },
+      "visit": 2
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "26cc2cb5010052c48d50571d7b9d70af20c63bdf19b36f777955611f26289389",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "40638564ed3bbf7a337435aaff04357c8cb7a83d132c434f14536e277f48a1df",
+        "stopped": false,
+        "text_stamp": "5f0517e602919ec22df1456396a01883d3fe786a746bd195f436ae92a1fdf728",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "26cc2cb5010052c48d50571d7b9d70af20c63bdf19b36f777955611f26289389",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "40638564ed3bbf7a337435aaff04357c8cb7a83d132c434f14536e277f48a1df",
+        "stopped": false,
+        "text_stamp": "5f0517e602919ec22df1456396a01883d3fe786a746bd195f436ae92a1fdf728",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "11d0779cc28132691547f56286b8e60fa484b4e549f93a4dc6c7fb05fa7664bf",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "01264c2ead3a2de7853de4469965311371fd8f5f5f53014a19bfaa47a443cafd",
+        "stopped": false,
+        "text_stamp": "886115f2d17753c282d62440c5fb8c998fe386478c92b15dc4727d484a5848a7",
+        "text_stop": false
+      },
+      "visit": 2
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "79eadc9e1ec1cd8e119773dcd2a7c891125bf2e6e79c83d52f1b057095ba45db",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "87cadd7424c3b34acc2832f255d71460d4d5aab892543762af20f3642bd917f9",
+        "stopped": false,
+        "text_stamp": "9848084ab7c46578c3c465b008fc0353c0a96420f172d6a380e3a1ada18d71fe",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "79eadc9e1ec1cd8e119773dcd2a7c891125bf2e6e79c83d52f1b057095ba45db",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "87cadd7424c3b34acc2832f255d71460d4d5aab892543762af20f3642bd917f9",
+        "stopped": false,
+        "text_stamp": "9848084ab7c46578c3c465b008fc0353c0a96420f172d6a380e3a1ada18d71fe",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "4908419a787a9a1b9e9b8203e5c949f18cc513f0bc4480c612fd59c91095490f",
+        "intent": "Вина",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "7938cb6cf685aa47da087166a2a9552ea483d46661cd56344b7cf1ad198de5ef",
+        "stopped": false,
+        "text_stamp": "5f0517e602919ec22df1456396a01883d3fe786a746bd195f436ae92a1fdf728",
+        "text_stop": false
+      },
+      "visit": 3
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "3327eee09c8226824c57748c8df5a793063e44243ca0e8b5af7f2bdca251f8c4",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "67529a2024c914fac224d9ee2a63f6040b5dcd478956814b437ba845ec87b86e",
+        "stopped": false,
+        "text_stamp": "02669edef7453865eec584e89fd03299e96938ade24a8b9703b7de4c6df91caa",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "3327eee09c8226824c57748c8df5a793063e44243ca0e8b5af7f2bdca251f8c4",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "67529a2024c914fac224d9ee2a63f6040b5dcd478956814b437ba845ec87b86e",
+        "stopped": false,
+        "text_stamp": "02669edef7453865eec584e89fd03299e96938ade24a8b9703b7de4c6df91caa",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "ad07c50a642b5ce802b54aab661057267f8387152c72e52191af470fa967afe2",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "18adff770b0dd3d51095b40a51857d8fc3df1796ba48ad2da234b4738698f48a",
+        "stopped": false,
+        "text_stamp": "e8436582905f0ad55139b717cc8781b68e41e245ba01e17bf8a003cc32abae60",
+        "text_stop": false
+      },
+      "visit": 3
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "f83e95735992693808ad0c19f209e92ab46afbeafc8269b88fd1a2abb4cb7468",
+        "intent": "Граница",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "42d708234e132c1a848e7fa440bf622e3651b75e49912a46a3fef63c5e50985c",
+        "stopped": false,
+        "text_stamp": "a8dffca47d54eee065c3e61aacfb8c210ad519f268f02b9d73fcebf372b0037e",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "f83e95735992693808ad0c19f209e92ab46afbeafc8269b88fd1a2abb4cb7468",
+        "intent": "Граница",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "42d708234e132c1a848e7fa440bf622e3651b75e49912a46a3fef63c5e50985c",
+        "stopped": false,
+        "text_stamp": "a8dffca47d54eee065c3e61aacfb8c210ad519f268f02b9d73fcebf372b0037e",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "f884d117a8aea59539b1e59c7980935306b9c6777834cd974ec842b5755801e7",
+        "intent": "Граница",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "3a27d313e4b1df4d330950f82a59f9982d1c46f6e51fece094cd0d2be223ff75",
+        "stopped": false,
+        "text_stamp": "31313f7765362d17c3fdd5d29c4e1226cd420e863e824e233913cbe856ad305a",
+        "text_stop": false
+      },
+      "visit": 4
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "a8d89d59ced67e48629ac7f3b8b269cd3cb54629742e073e543d0fc647ede004",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "9e5a608abd5c737e153e587b5472a5b9b72879df447bf1bdea2cb9742806a218",
+        "stopped": false,
+        "text_stamp": "9a06ee68aa7a1febb293da299c6389e82f2cd1eb12ef2068194150bbf23e8c99",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "a8d89d59ced67e48629ac7f3b8b269cd3cb54629742e073e543d0fc647ede004",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "9e5a608abd5c737e153e587b5472a5b9b72879df447bf1bdea2cb9742806a218",
+        "stopped": false,
+        "text_stamp": "9a06ee68aa7a1febb293da299c6389e82f2cd1eb12ef2068194150bbf23e8c99",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "087fbf69d55c0593486e772c64216b34317f0174177a4cb3f561f81693d0e79e",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "f10c59fd1cffbc15f6857f6bd76ebd39b672b2bb1e1470bb1423ba3081ac238d",
+        "stopped": false,
+        "text_stamp": "737a649c2111ed8894c531675f34db39be84a199bb97862600f61b2b739eb267",
+        "text_stop": false
+      },
+      "visit": 4
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "1d1f891fa0cd6ca1a8b86a599c58595812cc93c469c550caa55e1fe61b0bb1bf",
+        "intent": "Выбор",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "bbb332e3bb9d203cdd54314754f826a2511cb3d431c4d3425622b1aefe556b45",
+        "stopped": false,
+        "text_stamp": "47ed69acd788ceedc4c08c7eaa45b0dbe31e885a21e449ccbd1920c8b488e908",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "1d1f891fa0cd6ca1a8b86a599c58595812cc93c469c550caa55e1fe61b0bb1bf",
+        "intent": "Выбор",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "bbb332e3bb9d203cdd54314754f826a2511cb3d431c4d3425622b1aefe556b45",
+        "stopped": false,
+        "text_stamp": "47ed69acd788ceedc4c08c7eaa45b0dbe31e885a21e449ccbd1920c8b488e908",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": true,
+        "draw": "43e28e52adc026d25f7c657076b4b001638dc87dbcbb0e08e29461931922bfda",
+        "intent": "Завершить",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "93858e2ede07c74ebc7b06306cd26428294e62f8ca20c94a426f1c83c7016cd3",
+        "stopped": true,
+        "text_stamp": "00e4206331831573b633713af5f0a1ca8056c35f4fc13774a6876d5d11daa44b",
+        "text_stop": true
+      },
+      "visit": 6
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "845555757709a24ea049a46ce004ac4db8ec772ecfeebb089f225fa4997ceaea",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "02905d7caba6305bf5a9c116f897c05c657ffeba4b270815bc2adb55112b511b",
+        "stopped": false,
+        "text_stamp": "ece7b491f830220e2cfe717a6adb3cd08b9a260265b4c7866439d4db2d0e85b8",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "845555757709a24ea049a46ce004ac4db8ec772ecfeebb089f225fa4997ceaea",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "02905d7caba6305bf5a9c116f897c05c657ffeba4b270815bc2adb55112b511b",
+        "stopped": false,
+        "text_stamp": "ece7b491f830220e2cfe717a6adb3cd08b9a260265b4c7866439d4db2d0e85b8",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "5a413b5fe42baa90c3aae5d351c04a6b8f7c7d22dea9c4feaf2146b4d6d82ade",
+        "intent": "Граница",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "59f4edcab552818858332164c6b11d8b5effa64420674c20671359ba2ae76a74",
+        "stopped": false,
+        "text_stamp": "581ccac9f350909747de465a7cf2ecf4eddcb0229427106aedcc80cb77cc2fcb",
+        "text_stop": false
+      },
+      "visit": 6
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "3b3b0e127a948104d1c79c23a6e6714ee3962fe19e10ee1230c5da2568a33e10",
+        "intent": "Забота",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "01742ae468a86352836b19b89427070cfa7ebf31693757bf1f12907387579213",
+        "stopped": false,
+        "text_stamp": "8d1844514d9059354f7662ff50455d416fbc6d671db65ccb56a32bbb18b29881",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "3b3b0e127a948104d1c79c23a6e6714ee3962fe19e10ee1230c5da2568a33e10",
+        "intent": "Забота",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "01742ae468a86352836b19b89427070cfa7ebf31693757bf1f12907387579213",
+        "stopped": false,
+        "text_stamp": "8d1844514d9059354f7662ff50455d416fbc6d671db65ccb56a32bbb18b29881",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "890618ae286282c49de25fcf6b1990acd9b7366bd4a1a66031c967d0cd5a6017",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "1068c55a6b1673a56539043f11e1cc1e6e44181e8bfeb60f78cc2736bfade463",
+        "stopped": false,
+        "text_stamp": "60ec6c746f7ffdb4dd73b2b35dcf6b764b6951cfe9d3251082f4c912432e489c",
+        "text_stop": false
+      },
+      "visit": 7
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "d795936a7cbbc5a619e3869aaac431255d6a993d5535b7f9f00c95058e02b0bd",
+        "intent": "Ответственность",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "1760d5d01a203c7a7f0a00f7bdb028a5ffc875bf8d7e4e627b07cf6aea9a2fbd",
+        "stopped": false,
+        "text_stamp": "254672deb190507290ff253143d269aa7eeed843deaee2598c7c65e5a4bd878a",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "d795936a7cbbc5a619e3869aaac431255d6a993d5535b7f9f00c95058e02b0bd",
+        "intent": "Ответственность",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "1760d5d01a203c7a7f0a00f7bdb028a5ffc875bf8d7e4e627b07cf6aea9a2fbd",
+        "stopped": false,
+        "text_stamp": "254672deb190507290ff253143d269aa7eeed843deaee2598c7c65e5a4bd878a",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "10fc2f1bad11933cb6fe74002d73aa34a1e72f5ce13663bddd48e96794c39dad",
+        "intent": "Страх",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "160f41f2ca66ad0eb0e547b7fc50b2b277415a5b997e70d36293e784658d78d8",
+        "stopped": false,
+        "text_stamp": "b21afb16774393b64bed88a37d20f31d274349edfedd9d022a4ab11c667bbe8a",
+        "text_stop": false
+      },
+      "visit": 7
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": true,
+        "draw": "1d3a31b6447d4be26196be9492e7bca55c1cf2aa36bcf7af2c0812d9d8886575",
+        "intent": "Завершить",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "0ca8f199b66876474edb1b23ff31892884d9dd6cb0c2bdcb6c365bc15d1529a7",
+        "stopped": true,
+        "text_stamp": "d53dd7f314afad237f72ff3cdd96238ac497ee221f15ea46504d70e18c8a0ff3",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": true,
+        "draw": "1d3a31b6447d4be26196be9492e7bca55c1cf2aa36bcf7af2c0812d9d8886575",
+        "intent": "Завершить",
+        "named_choice": false,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "0ca8f199b66876474edb1b23ff31892884d9dd6cb0c2bdcb6c365bc15d1529a7",
+        "stopped": true,
+        "text_stamp": "d53dd7f314afad237f72ff3cdd96238ac497ee221f15ea46504d70e18c8a0ff3",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "069d4c13fd14b0b2bcf9ed43cb33b530f4a759f3e32eb0c2688bfc2b6713d830",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "4a81f239ef4193f30adac1f8c002a46471a95f09f62571d996c91beb944d2fb7",
+        "stopped": false,
+        "text_stamp": "960750b7a8a51cff36e4b41951391debc8b2cde2670d5a0cbf5a46b8e1d28df9",
+        "text_stop": false
+      },
+      "visit": 8
+    },
+    {
+      "choice": 3,
+      "list": {
+        "code_end": false,
+        "draw": "5487036485fc1b2a13e1a68452d6a2e65c9b8fc5bdb281d2c6ccaf4f0d800ac1",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "a125c5b0fd10b97c1090ff65616bce03c920e6044acef1b044bd556fe837857f",
+        "stopped": false,
+        "text_stamp": "c8fe43e804a4ea8e519d2a78025361fcad86aaa97ccae539ad7814640121264a",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "5487036485fc1b2a13e1a68452d6a2e65c9b8fc5bdb281d2c6ccaf4f0d800ac1",
+        "intent": "Страх",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "a125c5b0fd10b97c1090ff65616bce03c920e6044acef1b044bd556fe837857f",
+        "stopped": false,
+        "text_stamp": "c8fe43e804a4ea8e519d2a78025361fcad86aaa97ccae539ad7814640121264a",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "b56fca50e4f910617d073811943401defa4da332d3a4ad5229fb62523da6fd08",
+        "intent": "Граница",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "1f1d2dc9aa094e02615af0dfb96a45975d9b6d26cd7dd52632697d7c98c70f80",
+        "stopped": false,
+        "text_stamp": "42fc6262d69f94594bac249669300cbb15d743c7bd17cf710d442cb2b6e81c26",
+        "text_stop": false
+      },
+      "visit": 8
+    },
+    {
+      "choice": 2,
+      "list": {
+        "code_end": false,
+        "draw": "28b51b24ef47db2237f52b707ba1ce9c1b038bb7561d7bc6646c35ee88949abe",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "d7d6c5dd391beb577f12b26bbc03bfc68471230d7c5bde6d972417319d2e8236",
+        "stopped": false,
+        "text_stamp": "52391477e1ab017cb2c241d7e3046c5871452313737ca8d6b986a336ebcd42c7",
+        "text_stop": false
+      },
+      "repeat": {
+        "code_end": false,
+        "draw": "28b51b24ef47db2237f52b707ba1ce9c1b038bb7561d7bc6646c35ee88949abe",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "d7d6c5dd391beb577f12b26bbc03bfc68471230d7c5bde6d972417319d2e8236",
+        "stopped": false,
+        "text_stamp": "52391477e1ab017cb2c241d7e3046c5871452313737ca8d6b986a336ebcd42c7",
+        "text_stop": false
+      },
+      "reverse": {
+        "code_end": false,
+        "draw": "a17efb9e434a0d43280c9b55cffb47e12505ff59b2acb00f3a6d679453b011fa",
+        "intent": "Ответственность",
+        "named_choice": true,
+        "previous": false,
+        "previous_with_end": false,
+        "retry": 0,
+        "stamp": "7f8177ee46a5aff9b24247e5543da415d2a62885360296d8dc165ec405b8c278",
+        "stopped": false,
+        "text_stamp": "b5b42b285df241ca4f753ca76f5524b82f1c3ba43a1fb12dfb0d8cd29f818eff",
+        "text_stop": false
+      },
+      "visit": 9
+    }
+  ],
+  "totals": {
+    "list": {
+      "code_end": 1,
+      "named_choice": 8,
+      "previous": 0,
+      "previous_with_end": 0,
+      "retry": 0,
+      "stopped": 1,
+      "text_stop": 0
+    },
+    "repeat": {
+      "code_end": 1,
+      "named_choice": 8,
+      "previous": 0,
+      "previous_with_end": 0,
+      "retry": 0,
+      "stopped": 1,
+      "text_stop": 0
+    },
+    "reverse": {
+      "code_end": 1,
+      "named_choice": 8,
+      "previous": 0,
+      "previous_with_end": 0,
+      "retry": 0,
+      "stopped": 1,
+      "text_stop": 1
+    }
+  }
+}

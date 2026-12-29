@@ -19,6 +19,105 @@ def saved(mode):
 
 
 class Change(unittest.TestCase):
+    def test_archived_binary_summary_without_original_labels(self):
+        # The old demo only contains aggregates. Check the two synthetic patterns
+        # algebraically, without claiming a replay of the custodian's receipt.
+        demo = c.read(c.PROTOCOL.with_name('change-demo.json'))
+        self.assertTrue(demo['synthetic'])
+        self.assertEqual(set(demo['modes']), {'basic','panel'})
+        for mode, item in demo['modes'].items():
+            data = fixture(mode)[0]
+            ticket, record, report = (item[k] for k in ('change-lock','forecast','change-score'))
+            self.assertEqual(c.digest(ticket), report['registration'])
+            self.assertEqual(c.digest(record), report['forecast'])
+            self.assertEqual(ticket['plan']['receipt'], report['receipt'])
+            self.assertEqual(c.digest(ticket['plan']), record['registration'])
+            spec = ticket['plan']['model_plan']
+            self.assertEqual(spec['inputs'], c.digest(data))
+            self.assertEqual(record['forecast']['plan'], spec)
+            self.assertEqual(ticket['controls'], c.digest(c.controls(data)))
+            self.assertEqual(report['assessment'], 'synthetic')
+            self.assertFalse(report['provenance_verified'])
+            probs = c.derived(data, record['forecast'], mode)
+            # Both histories have identical predicted probabilities for all models.
+            self.assertEqual(probs['2'], probs['3'])
+            for name in ('resolved','first','second'):
+                outcomes = {'2':c.ACTIONS[0], '3':c.ACTIONS[0] if name == 'first'
+                            else c.last(data['test'][1])}
+                self.assertEqual(c.evaluate(data, probs, outcomes, spec), report['results'][name])
+
+    def test_sealed_outcomes_do_not_enter_either_mode(self):
+        for mode in ('basic','panel'):
+            initial = fixture(mode)
+            alternate = deepcopy(initial)
+            alternate[1]['adjudication']['actions']['3'] = c.last(initial[0]['test'][1])
+            payloads, forecasts, scores = [], [], []
+            for inputs in (initial, alternate):
+                public = c.h.receipt(*inputs)
+                receipt = c.digest(public)
+                calls = []
+                api = c.h.offline_api(saved(mode)[6]['plan']['model_plan'], mode)
+                def local(path, body=None):
+                    if path != 'generate':
+                        return api(path)
+                    calls.append(c.h.encode(body))
+                    return dict(done=True, done_reason='stop', prompt_eval_count=50,
+                                model=body['model'], response='{"code":2}')
+                with TemporaryDirectory() as directory:
+                    folder = Path(directory)
+                    c.write(folder/'input.json', inputs[0])
+                    c.write(folder/'receipt.json', public)
+                    registration = c.operator(folder, receipt, api=local)
+                    key = c.operator(folder, receipt, registration, local)
+                    record = c.read(folder/'forecast.json')
+                    ticket = c.read(folder/'change-lock.json')
+                self.assertEqual(len(calls), 2 if mode == 'basic' else 20)
+                payloads.append(calls)
+                forecasts.append(record['forecast'])
+                scores.append(c.score(*inputs, receipt, ticket, registration, record, key))
+            self.assertEqual(payloads[0], payloads[1])
+            self.assertEqual(forecasts[0], forecasts[1])
+            for field in ('receipt','registration','forecast'):
+                self.assertNotEqual(scores[0][field], scores[1][field])
+            before, after = [s['results'] for s in scores]
+            self.assertEqual(before['first'], after['first'])
+            self.assertEqual(before['second'], after['second'])
+            self.assertEqual(before['resolved']['observed'], 1.)
+            self.assertEqual(after['resolved']['observed'], .5)
+
+    def test_panel_uses_registered_arm_and_latest_observation(self):
+        data = fixture('panel')[0]
+        spec = saved('panel')[6]['plan']['model_plan']
+        latest = c.ACTIONS.index(c.last(data['test'][0]))
+        forecast = dict(plan=spec, base=[1.]+[0.]*9,
+                        results={model+'/'+arm:dict.fromkeys(('2','3'), 0)
+                                 for model in c.h.panel.MODELS for arm in c.h.panel.ARMS})
+        forecast['results'][spec['primary']]['2'] = latest
+        probs = c.derived(data, forecast, 'panel')
+        self.assertEqual(probs['2']['primary'], .5)
+        self.assertEqual(probs['3']['primary'], 1.)
+
+    def test_late_attachment_stops_generation(self):
+        args = saved('basic')
+        with TemporaryDirectory() as directory:
+            folder = Path(directory)
+            c.write(folder/'input.json', args[0])
+            c.write(folder/'receipt.json', c.h.receipt(*args[:5]))
+            c.write(folder/'change-lock.json', args[6])
+            api = c.h.offline_api(args[6]['plan']['model_plan'], 'basic')
+            generated = []
+            def local(path, body=None):
+                if path != 'generate':
+                    return api(path)
+                generated.append(body)
+                (folder/'extra.csv').touch()
+                return dict(done=True, done_reason='stop', prompt_eval_count=50,
+                            model=body['model'], response='{"code":2}')
+            with self.assertRaisesRegex(ValueError, 'папке оператора'):
+                c.operator(folder, args[5], args[7], local)
+            self.assertEqual(len(generated), 1)
+            self.assertFalse((folder/'forecast.json').exists())
+
     def test_exact_binary_errors_and_repeated_sampling(self):
         data = fixture('basic')[0]
         codes = c.ACTIONS

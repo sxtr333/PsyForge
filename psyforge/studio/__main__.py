@@ -16,7 +16,7 @@ from urllib.parse import urlsplit
 
 from psyforge.pf6.client_map import build_map, DATA, ROOT
 from .model import trajectory
-from . import studies, blind, patterns, jobs, actors
+from . import studies, blind, patterns, jobs, actors, scale_status
 from .protocols import GUIDES
 
 STATIC = Path(__file__).parent / "static"
@@ -124,9 +124,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(blind.EXAMPLE)
         if name=="example-labels":
             return self.send(blind.LABELS)
+        if name=="scale-status":
+            return self.send(scale_status.snapshot(ARCHIVE/"scale10"))
         if name=="jobs":
             return self.send(queue.listing())
-        if name in ("positions-blind.json","positions-score.json","forced-blind.json","forced-score.json",
+        if name in ("symbols-association.json","symbols-early.json","symbols-late.json","symbols-order.json","symbols-course.json","positions-blind.json","positions-score.json","forced-blind.json","forced-score.json",
                     "empathy-summary.json","empathy-archive.json","empathy-new.json","empathy-roles.json","deepseek-cost.json"):
             path=ROOT/"docs"/"studio"/"v7"/name
             if not path.is_file():
@@ -145,7 +147,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send({"error":"Не удалось проверить сохранённые данные"},status=422)
             except (BrokenPipeError,ConnectionResetError):
                 return
-        if name in ("index.html", "app.js", "workspace.js", "research.js", "blind.js", "map.js", "room.js", "atlas.css", "atlas.js", "inner.js", "observations.js", "course7.js", "discovery.js", "three.js", "style.css"):
+        if name in ("index.html", "app.js", "workspace.js", "research.js", "fielddata.js", "fieldstudies.js", "learning.js", "blind.js", "map.js", "room.js", "atlas.css", "atlas.js", "inner.js", "observations.js", "course7.js", "discovery.js", "three.js", "style.css"):
             mime = {"html":"text/html","js":"text/javascript","css":"text/css"}[name.split(".")[-1]]
             return self.send((STATIC / name).read_bytes(), mime)
         self.send_error(404)

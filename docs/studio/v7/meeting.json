@@ -1,0 +1,245 @@
+{
+  "version": {
+    "archive": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+    "plan": "2393c80e9caca589568df31f7f9635797d2671f512210c65f3e6923f537b4b3d",
+    "code": "a91b7bccae0cbbf3f71643e8723a74069e8b0fb9160c02141d6330420ae1d21f"
+  },
+  "forecast": "2eacd1720cfd854c3753ca1dea72cbb4255c04c98bccbd3fea62db8080bf2eb7",
+  "counts": {
+    "bad_time": 0,
+    "boundary": 2,
+    "history_missing": 0,
+    "test_missing": 0,
+    "turns": 111500,
+    "short_history": 382
+  },
+  "eligible": 150,
+  "n": 150,
+  "meetings": 43,
+  "respondents": 22,
+  "credit": "ICSI Meeting Corpus, core annotations v1.0. Janin et al. and Shriberg et al. CC BY 4.0. Aggregate calculations by PsyForge.",
+  "status": "exploratory",
+  "overall": {
+    "n": 150,
+    "observed": 0.17333333333333334,
+    "models": {
+      "base": {
+        "brier": 0.16821611361325758,
+        "predicted": 0.2816537601009939,
+        "matrix": [
+          [
+            117,
+            7
+          ],
+          [
+            26,
+            0
+          ]
+        ]
+      },
+      "context": {
+        "brier": 0.1588545814612999,
+        "predicted": 0.31055185686919434,
+        "matrix": [
+          [
+            106,
+            18
+          ],
+          [
+            18,
+            8
+          ]
+        ]
+      },
+      "personal": {
+        "brier": 0.1580993630750157,
+        "predicted": 0.24926690866980464,
+        "matrix": [
+          [
+            123,
+            1
+          ],
+          [
+            26,
+            0
+          ]
+        ]
+      },
+      "full": {
+        "brier": 0.15131948076755375,
+        "predicted": 0.26483680703277734,
+        "matrix": [
+          [
+            119,
+            5
+          ],
+          [
+            24,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "by_kind": {
+    "closed": {
+      "n": 85,
+      "observed": 0.29411764705882354,
+      "models": {
+        "base": {
+          "brier": 0.21695855870152156,
+          "predicted": 0.27368203588461243,
+          "matrix": [
+            [
+              57,
+              3
+            ],
+            [
+              25,
+              0
+            ]
+          ]
+        },
+        "context": {
+          "brier": 0.23472760892128322,
+          "predicted": 0.39264944438592225,
+          "matrix": [
+            [
+              44,
+              16
+            ],
+            [
+              17,
+              8
+            ]
+          ]
+        },
+        "personal": {
+          "brier": 0.2166779060482947,
+          "predicted": 0.2492409958088007,
+          "matrix": [
+            [
+              59,
+              1
+            ],
+            [
+              25,
+              0
+            ]
+          ]
+        },
+        "full": {
+          "brier": 0.21882206454888292,
+          "predicted": 0.31515721136578645,
+          "matrix": [
+            [
+              56,
+              4
+            ],
+            [
+              23,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "open": {
+      "n": 65,
+      "observed": 0.015384615384615385,
+      "models": {
+        "base": {
+          "brier": 0.10447599311322008,
+          "predicted": 0.29207832253780047,
+          "matrix": [
+            [
+              60,
+              4
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "context": {
+          "brier": 0.05963600709055255,
+          "predicted": 0.2031934731934732,
+          "matrix": [
+            [
+              62,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "personal": {
+          "brier": 0.08149665303303545,
+          "predicted": 0.24930079471880978,
+          "matrix": [
+            [
+              64,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "full": {
+          "brier": 0.06304687120735408,
+          "predicted": 0.1990332013665347,
+          "matrix": [
+            [
+              63,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "full-personal": {
+      "delta": -0.006779882307461943,
+      "without_one_meeting": [
+        -0.009496893531464977,
+        -0.005097939372228105
+      ],
+      "without_one_speaker": [
+        -0.009048915198012562,
+        -0.0017087628498029064
+      ]
+    },
+    "full-context": {
+      "delta": -0.007535100693746163,
+      "without_one_meeting": [
+        -0.010835124576994986,
+        -0.0036673285959755767
+      ],
+      "without_one_speaker": [
+        -0.01871815100935133,
+        -0.0005577244491094732
+      ]
+    },
+    "context-base": {
+      "delta": -0.009361532151957654,
+      "without_one_meeting": [
+        -0.01454307721513138,
+        -0.006645808873648308
+      ],
+      "without_one_speaker": [
+        -0.013313575808634336,
+        -0.00045696331447199094
+      ]
+    }
+  }
+}

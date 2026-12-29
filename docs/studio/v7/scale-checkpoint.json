@@ -1,0 +1,29 @@
+{
+  "before": 9,
+  "after": 61,
+  "preserved": true,
+  "model": "qwen2.5:14b-instruct",
+  "checkpoint": {
+    "blocks": 0,
+    "lives": 0,
+    "meetings": 0,
+    "stops": 0,
+    "neutral_lives": 0,
+    "neutral_meetings": 0,
+    "neutral_stops": 0,
+    "saved_answers": 61,
+    "seconds": 145,
+    "checkpoint": {
+      "id": "feb35796783f4f3fa28775c2ee8f9148",
+      "state": "paused",
+      "part": "training",
+      "seed": 92600,
+      "method": 0,
+      "day": 5,
+      "reused": 9,
+      "error": null
+    },
+    "non_stopped": 0,
+    "complete": false
+  }
+}

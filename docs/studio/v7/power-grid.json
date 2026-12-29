@@ -1,0 +1,366 @@
+{
+  "synthetic": true,
+  "plan": "74124b89ca6fe406dd5c41570995f045228225c04a0bbbf16b152330eed7419c",
+  "numpy": "1.26.4",
+  "repeats": 1000,
+  "program": "6536a1db14e446644ea8105717fc41883058c8b74c1fba3be7183ff82fa8d3a9",
+  "scenarios": [
+    {
+      "skew": false,
+      "accuracy": 0.325,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": -1.942890293094024e-16,
+          "pass_rate": 0.018,
+          "simulation_interval": [
+            0.011415740009567934,
+            0.028273255170507005
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": -1.942890293094024e-16,
+          "pass_rate": 0.019,
+          "simulation_interval": [
+            0.012196885750791054,
+            0.02948445591231278
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": -1.942890293094024e-16,
+          "pass_rate": 0.03,
+          "simulation_interval": [
+            0.021093738828834904,
+            0.042503414147586724
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": -1.942890293094024e-16,
+          "pass_rate": 0.027,
+          "simulation_interval": [
+            0.018621382774295182,
+            0.03899873075303977
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": -1.942890293094024e-16,
+          "pass_rate": 0.016,
+          "simulation_interval": [
+            0.009872242002277518,
+            0.02583206021173964
+          ]
+        }
+      ]
+    },
+    {
+      "skew": false,
+      "accuracy": 0.35,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": -0.02499999999999966,
+          "pass_rate": 0.042,
+          "simulation_interval": [
+            0.0312208855461657,
+            0.05628442522660261
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": -0.02499999999999966,
+          "pass_rate": 0.076,
+          "simulation_interval": [
+            0.06114944807170271,
+            0.09409564312404785
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": -0.02499999999999966,
+          "pass_rate": 0.108,
+          "simulation_interval": [
+            0.09024119856255235,
+            0.1287589800901227
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": -0.02499999999999966,
+          "pass_rate": 0.199,
+          "simulation_interval": [
+            0.17542720578942161,
+            0.22487650281888244
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": -0.02499999999999966,
+          "pass_rate": 0.36,
+          "simulation_interval": [
+            0.33083772977189724,
+            0.3902337626040581
+          ]
+        }
+      ]
+    },
+    {
+      "skew": false,
+      "accuracy": 0.4,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": -0.07500000000000001,
+          "pass_rate": 0.147,
+          "simulation_interval": [
+            0.12640395855176717,
+            0.1702977329390346
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": -0.07500000000000001,
+          "pass_rate": 0.33,
+          "simulation_interval": [
+            0.30155554052043115,
+            0.35974555736465746
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": -0.07500000000000001,
+          "pass_rate": 0.568,
+          "simulation_interval": [
+            0.5370956553028262,
+            0.5983839055431385
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": -0.07500000000000001,
+          "pass_rate": 0.939,
+          "simulation_interval": [
+            0.9224198811757168,
+            0.9522202248739661
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": -0.07500000000000001,
+          "pass_rate": 1.0,
+          "simulation_interval": [
+            0.9961732415144452,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "skew": false,
+      "accuracy": 0.45,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": -0.12499999999999986,
+          "pass_rate": 0.377,
+          "simulation_interval": [
+            0.3474870934016297,
+            0.4074542891858168
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": -0.12499999999999986,
+          "pass_rate": 0.716,
+          "simulation_interval": [
+            0.6872658654245992,
+            0.7430809749096411
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": -0.12499999999999986,
+          "pass_rate": 0.937,
+          "simulation_interval": [
+            0.9202050762953544,
+            0.9504503367882706
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": -0.12499999999999986,
+          "pass_rate": 1.0,
+          "simulation_interval": [
+            0.9961732415144452,
+            1.0
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": -0.12499999999999986,
+          "pass_rate": 1.0,
+          "simulation_interval": [
+            0.9961732415144452,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "skew": true,
+      "accuracy": 0.35,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": 0.06250000000000008,
+          "pass_rate": 0.002,
+          "simulation_interval": [
+            0.0005486435881207445,
+            0.007262807863491949
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": 0.06250000000000008,
+          "pass_rate": 0.0,
+          "simulation_interval": [
+            0.0,
+            0.0038267584855549135
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": 0.06250000000000008,
+          "pass_rate": 0.0,
+          "simulation_interval": [
+            0.0,
+            0.0038267584855549135
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": 0.06250000000000008,
+          "pass_rate": 0.0,
+          "simulation_interval": [
+            0.0,
+            0.0038267584855549135
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": 0.06250000000000008,
+          "pass_rate": 0.0,
+          "simulation_interval": [
+            0.0,
+            0.0038267584855549135
+          ]
+        }
+      ]
+    },
+    {
+      "skew": true,
+      "accuracy": 0.4,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": 0.018749999999999975,
+          "pass_rate": 0.011,
+          "simulation_interval": [
+            0.006153174098086733,
+            0.01958939570078597
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": 0.018749999999999975,
+          "pass_rate": 0.009,
+          "simulation_interval": [
+            0.004742060667477143,
+            0.01701581616533778
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": 0.018749999999999975,
+          "pass_rate": 0.003,
+          "simulation_interval": [
+            0.0010207838811386468,
+            0.008783014053502937
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": 0.018749999999999975,
+          "pass_rate": 0.002,
+          "simulation_interval": [
+            0.0005486435881207445,
+            0.007262807863491949
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": 0.018749999999999975,
+          "pass_rate": 0.0,
+          "simulation_interval": [
+            0.0,
+            0.0038267584855549135
+          ]
+        }
+      ]
+    },
+    {
+      "skew": true,
+      "accuracy": 0.45,
+      "results": [
+        {
+          "n": 50,
+          "expected_delta": -0.024999999999999925,
+          "pass_rate": 0.055,
+          "simulation_interval": [
+            0.04249742737476875,
+            0.07090838767737513
+          ]
+        },
+        {
+          "n": 100,
+          "expected_delta": -0.024999999999999925,
+          "pass_rate": 0.064,
+          "simulation_interval": [
+            0.050436200898229866,
+            0.08090073250117402
+          ]
+        },
+        {
+          "n": 200,
+          "expected_delta": -0.024999999999999925,
+          "pass_rate": 0.091,
+          "simulation_interval": [
+            0.07470470437164452,
+            0.11042558406953938
+          ]
+        },
+        {
+          "n": 500,
+          "expected_delta": -0.024999999999999925,
+          "pass_rate": 0.194,
+          "simulation_interval": [
+            0.17068142956732818,
+            0.2196605466258314
+          ]
+        },
+        {
+          "n": 1000,
+          "expected_delta": -0.024999999999999925,
+          "pass_rate": 0.293,
+          "simulation_interval": [
+            0.26562577020883166,
+            0.32195850780418805
+          ]
+        }
+      ]
+    }
+  ]
+}

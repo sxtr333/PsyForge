@@ -1,0 +1,30 @@
+{
+  "training_seed": 92600,
+  "training_complete": false,
+  "unique": 455,
+  "replayed": 455,
+  "generated": 0,
+  "counts": {
+    "meetings": 36,
+    "not_stopped": 9,
+    "client_code": 24,
+    "at_symbol_selection": 20,
+    "text_only": 3
+  },
+  "quoted_option_with_stop_code": [
+    {
+      "method": 0,
+      "episode": 5,
+      "frame": 7,
+      "offered": false,
+      "previously_selected": true
+    },
+    {
+      "method": 0,
+      "episode": 8,
+      "frame": 7,
+      "offered": false,
+      "previously_selected": true
+    }
+  ]
+}

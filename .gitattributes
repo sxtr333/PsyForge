@@ -1,0 +1,5 @@
+# Preserve the exact bytes used to verify archived experiments on all systems.
+* -text
+*.cmd text eol=crlf
+*.png binary
+*.sqlite binary

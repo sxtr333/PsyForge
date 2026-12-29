@@ -1,197 +1,158 @@
-"""Custodian-side lock and offline scoring for independent histories.
-
-Only the de-identified input and public receipt go to the forecasting machine.
-The custodian must retain the three receipts independently in chronological order.
-"""
+"""Holdout CLI. Keep the published scoring engine byte-identical for offline replay."""
 import argparse
-from collections import Counter
-import os
 from pathlib import Path
-import re
 import secrets
+import stat
+import sys
 
-from tools import studio_person_panel as panel, studio_trajectories as basic
-from tools.studio_trajectories import ACTIONS, fields, require, parse, encode, sha
+from tools._engine import studio_holdout as engine
+from tools._engine.studio_holdout import (
+    ACTIONS, DOCS, ENGINES, VERSION, basic, panel, check_input, check_receipt,
+    digest, documents, encode, fields, hex64, offline_api, parse, read,
+    receipt, require, score, sha, sources, write,
+)
 
-ENGINES={'basic':basic,'panel':panel}
-DOCS=('source','permission','codebook','protocol')
-VERSION=1
-
-
-def read(path):
-    return parse(path.read_bytes())
-
-
-def write(path,value):
-    raw=encode(value)
-    with os.fdopen(os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600),'wb') as f:
-        f.write(raw)
-    return sha(raw)
+INPUT = {'input.json', 'receipt.json'}
+ERROR = 'Проверьте состав папки оператора. Запрещены лишние файлы, ссылки и изменения входов.'
 
 
-def digest(value):
-    return sha(encode(value))
+def check_visible(data, mode):
+    """Inspect only the fields a model can see, without loading private outcomes."""
+    from tools import studio_screen as screen
+
+    check_input(data, mode)
+    screen.change.check_rows(data)
+    for part in ('development', 'test'):
+        for index, row in enumerate(data[part], 1):
+            for location, text in screen.fields(row):
+                reasons = screen.flags(text)
+                require(not reasons,
+                        f'Остановлено до обращения к модели. {part} №{index}, {location}, '
+                        f'{", ".join(reasons)}. Передайте номер хранителю для сверки.')
 
 
-def hex64(value):
-    require(type(value) is str and re.fullmatch('[a-f0-9]{64}',value))
+def register(data, public, checksum, api):
+    check_receipt(data, public, checksum)
+    check_visible(data, public['design']['mode'])
+    return engine.register(data, public, checksum, api)
 
 
-def documents(root):
-    hashes={}
-    for name in DOCS:
-        content=(root/(name+'.txt')).read_bytes()
-        require(content.strip(),'Пустой документ')
-        hashes[name]=sha(content)
-    require(len(set(hashes.values()))==len(DOCS),'Повтор документа')
-    return hashes
+def predict(data, public, checksum, plan, registration, api):
+    check_receipt(data, public, checksum)
+    check_visible(data, public['design']['mode'])
+    return engine.predict(data, public, checksum, plan, registration, api)
 
 
-def check_input(data,mode):
-    require(mode in ENGINES)
-    ENGINES[mode].validate(data)
-    for k in ('family','subject','id'):
-        ids=[row[k].casefold() for part in ('development','test') for row in data[part]]
-        require(len(set(ids))==len(ids),'Возможный повтор идентификатора')
+def _identity(path):
+    info = path.lstat()
+    return (info.st_dev, info.st_ino, info.st_mode, info.st_nlink,
+            info.st_size, info.st_mtime_ns, info.st_ctime_ns)
 
 
-def receipt(data,labels,docs,design,nonce):
-    fields(design,'mode development test synthetic')
-    fields(docs,'source permission codebook protocol')
-    hex64(nonce)
-    check_input(data,design['mode'])
-    require(type(design['synthetic']) is bool)
-    for k in ('development','test'):
-        require(type(design[k]) is int and design[k]==len(data[k]),'Размер выборки не совпадает с заявленным')
-    for k in DOCS:
-        hex64(docs[k])
-        if k!='protocol':
-            require(docs[k]==data[k],'Контрольная сумма документа не совпала')
-    basic.check_labels(labels,[row['id'] for row in data['test']])
-    public=dict(version=VERSION,inputs=digest(data),documents=docs,design=design)
-    return dict(**public,commitment=digest(dict(**public,nonce=nonce,labels=labels)))
+class OperatorFiles:
+    """Read only the expected inputs and refuse a stale or contaminated handoff."""
+
+    def __init__(self, root, names):
+        self.root = root
+        self.names = frozenset(names)
+        self.initial = self._snapshot()
+        self.files = self.initial[1]
+
+    def _layout(self):
+        directory = _identity(self.root)
+        require(stat.S_ISDIR(directory[2]), ERROR)
+        require({p.name for p in self.root.iterdir()} == self.names, ERROR)
+        entries = {name:_identity(self.root/name) for name in self.names}
+        require(all(stat.S_ISREG(meta[2]) and meta[3] == 1 for meta in entries.values()), ERROR)
+        return directory, entries
+
+    def _snapshot(self):
+        before = self._layout()
+        raw = {name:(self.root/name).read_bytes() for name in self.names}
+        require(before == self._layout(), ERROR)
+        return before, raw
+
+    def load(self, stem, checksum=None):
+        obj = parse(self.files[stem+'.json'])
+        if checksum is not None:
+            require(digest(obj) == checksum, ERROR)
+        return obj
+
+    def save(self, name, value):
+        require(self.initial == self._snapshot(), ERROR)
+        return write(self.root/name,value)
 
 
-def check_receipt(data,public,checksum):
-    require(digest(public)==checksum,'Квитанция хранителя изменилась')
-    fields(public,'version inputs documents design commitment')
-    fields(public['documents'],'source permission codebook protocol')
-    fields(public['design'],'mode development test synthetic')
-    hex64(public['commitment'])
-    require(public['version']==VERSION and public['inputs']==digest(data),'Изменились входы')
-    mode=public['design']['mode']
-    check_input(data,mode)
-    for k in DOCS:
-        hex64(public['documents'][k])
-        if k!='protocol':
-            require(public['documents'][k]==data[k])
-    for k in ('development','test'):
-        require(len(data[k])==public['design'][k])
-    return ENGINES[mode]
+def operator(root, stage, checksum, registration=None, memory=None, api=None):
+    from tools import studio_memory_control as controls
 
-
-def sources():
-    path=Path(__file__)
-    return {**panel.sources_digest(),path.name:sha(path.read_bytes())}
-
-
-def register(data,public,checksum,api):
-    engine=check_receipt(data,public,checksum)
-    return dict(receipt=checksum,sources=sources(),model_plan=engine.plan(data,api),
-                rule='paired-brier-upper95-and-worst-leave-one-out-below-zero',
-                labels='two-independent-plus-adjudication',missing='reject')
-
-
-def predict(data,public,checksum,plan,registration,api):
-    require(digest(plan)==registration,'Подмена регистрации')
-    require(register(data,public,checksum,api)==plan,'Изменились входы или расчёт')
-    engine=ENGINES[public['design']['mode']]
-    forecast=engine.forecast(data,plan['model_plan'],api)
-    require(sources()==plan['sources'],'Версия изменилась во время выполнения')
-    return dict(registration=registration,forecast=forecast)
-
-
-def offline_api(spec,mode):
-    """Rebuild the registered plan on the custodian machine without running Ollama."""
-    models=spec['models'] if mode=='panel' else {basic.MODEL:spec['weights']}
-    def recorded(endpoint):
-        if endpoint=='tags':
-            return dict(models=[dict(name=k,digest=v) for k,v in models.items()])
-        require(endpoint=='version')
-        return dict(version=spec['ollama'])
-    return recorded
-
-
-def score(data,labels,docs,design,nonce,checksum,plan,registration,record,key):
-    public=receipt(data,labels,docs,design,nonce)
-    require(digest(public)==checksum,'Исходы, разметка, документы или выборка изменились')
-    require(digest(plan)==registration and record['registration']==registration,'Подмена регистрации')
-    require(digest(record)==key,'Подмена прогноза')
-    mode=design['mode']
-    spec=plan['model_plan']
-    require(plan==register(data,public,checksum,offline_api(spec,mode)),'Неверная версия или план')
-    forecast=record['forecast']
-    require(spec==forecast['plan'],'Другой план в прогнозе')
-    counts=Counter(r['action'] for r in data['development'])
-    require(forecast['base']==[counts[a]/len(data['development']) for a in ACTIONS],'Изменилась частотная база')
-    if mode=='panel':
-        result=panel.score(forecast,digest(forecast),labels,digest(spec))
-        for arm in result['results'].values():
-            arm.pop('labels')
-        primary=result['results'][spec['primary']]
-        pred=forecast['results'][spec['primary']]
+    require(stage in ('register','predict','lock'))
+    require(memory is None or stage == 'predict')
+    names = INPUT.copy()
+    if stage != 'register':
+        names.add('plan.json')
+    if memory is not None:
+        names.add('memory-lock.json')
+    inputs = OperatorFiles(root, names)
+    data = inputs.load('input')
+    public = inputs.load('receipt')
+    api = basic.local if api is None else api
+    if stage == 'register':
+        name, result = 'plan.json', register(data,public,checksum,api)
     else:
-        primary=result=basic.score(forecast,digest(forecast),labels)
-        primary.pop('labels')
-        pred=forecast['predictions']
-    primary_record=dict(plan=spec,base=forecast['base'],predictions=pred)
-    sensitivity={r:basic.metrics(primary_record,labels[r]['actions']) for r in ('first','second')}
-    outcomes,_=basic.check_labels(labels,pred)
-    multiple=len(set(outcomes.values()))>1
-    criterion=primary['interval'][1]<0 and primary['leave_one_out_max']<0
-    status=('synthetic' if design['synthetic'] else
-            'insufficient_outcome_variation' if not multiple else 'requires_independent_review')
-    return dict(receipt=checksum,registration=registration,forecast_key=key,
-                assessment=status,provenance_verified=False,numeric_criterion_met=criterion,
-                primary_beats_base=None,labels_sensitivity=sensitivity,result=result)
+        plan = inputs.load('plan')
+        if stage == 'lock' or memory is not None:
+            proof = controls.lock(data,public,checksum,plan,registration)
+            if stage == 'lock':
+                name, result = 'memory-lock.json', proof
+            else:
+                require(digest(proof) == memory == digest(inputs.load('memory-lock')),
+                        'Неверная квитанция контроля памяти')
+        if stage == 'predict':
+            result = predict(data,public,checksum,plan,registration,api)
+            name = 'forecast.json'
+    return inputs.save(name,result)
+
+
+def seal(root):
+    """Check available evidence on the custodian machine before issuing a receipt."""
+    from tools import studio_screen as screen
+
+    data = read(root/'input.json')
+    design = read(root/'design.json')
+    check_visible(data, design['mode'])
+    evidence = root/'evidence.json'
+    if evidence.exists() or evidence.is_symlink():
+        require(evidence.is_file() and not evidence.is_symlink(), 'Проверьте файл наблюдений')
+        observations = read(evidence)
+        require(isinstance(observations,dict) and set(observations)=={row['id'] for row in data['test']}
+                and all(isinstance(v,str) and v.strip() and len(v)<=4000 for v in observations.values()),
+                'Проверьте полноту наблюдений')
+        require(not screen.screen(data, observations),
+                'Передача остановлена. Хранителю нужно проверить тексты командой studio_screen scan.')
+    nonce = secrets.token_hex(32)
+    public = receipt(data,read(root/'labels.json'),documents(root),design,nonce)
+    require(not (root/'receipt.json').exists(),'Квитанция уже создана')
+    write(root/'private.json',dict(nonce=nonce))
+    return write(root/'receipt.json',public)
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    stages=parser.add_subparsers(dest='stage',required=True)
-    for name in ('seal','register','predict','score'):
-        step=stages.add_parser(name)
-        step.add_argument('folder',type=Path)
-        if name!='seal':
-            step.add_argument('--receipt',required=True)
-        if name in ('predict','score'):
-            step.add_argument('--registration',required=True)
-        if name=='score':
-            step.add_argument('--key',required=True)
-    args=parser.parse_args()
-    root=args.folder
-    data=read(root/'input.json')
-    if args.stage in ('seal','score'):
-        labels=read(root/'labels.json')
-        docs=documents(root)
-        design=read(root/'design.json')
-        if args.stage=='seal':
-            nonce=secrets.token_hex(32)
-            public=receipt(data,labels,docs,design,nonce)
-            require(not (root/'receipt.json').exists(),'Квитанция уже создана')
-            write(root/'private.json',dict(nonce=nonce))
-            return write(root/'receipt.json',public)
-        report=score(data,labels,docs,design,read(root/'private.json')['nonce'],args.receipt,
-                     read(root/'plan.json'),args.registration,read(root/'forecast.json'),args.key)
-        return write(root/'score.json',report)
-    public=read(root/'receipt.json')
-    for name in ('private.json','labels.json','source.txt','permission.txt','protocol.txt','codebook.txt'):
-        require(not (root/name).exists(),'Для прогноза нужна отдельная папка без закрытых материалов')
-    if args.stage=='register':
-        return write(root/'plan.json',register(data,public,args.receipt,basic.local))
-    require(not (root/'forecast.json').exists(),'Прогноз уже сохранён')
-    output=predict(data,public,args.receipt,read(root/'plan.json'),args.registration,basic.local)
-    return write(root/'forecast.json',output)
+    if len(sys.argv)>1 and sys.argv[1] == 'score':
+        return engine.main()
+    parser = argparse.ArgumentParser(description=__doc__,epilog='У хранителя доступны команды seal и score.')
+    stages = parser.add_subparsers(dest='stage',required=True)
+    stages.add_parser('seal').add_argument('root',type=Path)
+    for name in ('register','predict','lock'):
+        p = stages.add_parser(name)
+        p.add_argument('root',type=Path)
+        p.add_argument('--receipt',dest='checksum',required=True)
+        if name != 'register':
+            p.add_argument('--registration',required=True)
+        if name == 'predict':
+            p.add_argument('--memory')
+    args = parser.parse_args()
+    return seal(args.root) if args.stage=='seal' else operator(**vars(args))
 
 
 if __name__=='__main__':

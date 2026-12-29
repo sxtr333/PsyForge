@@ -1,0 +1,14 @@
+{
+  "seed": 92600,
+  "model": "qwen2.5:14b-instruct",
+  "generated": 0,
+  "replayed": 175,
+  "saved": 175,
+  "last_position": [
+    0,
+    14
+  ],
+  "meetings_returned": 12,
+  "stopped": 9,
+  "partial": true
+}

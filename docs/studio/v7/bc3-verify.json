@@ -1,0 +1,50 @@
+{
+  "numeric_match": true,
+  "threads": 40,
+  "matching_titles": 40,
+  "title_review_required": false,
+  "chronology": {
+    "utc": {
+      "eligible": 16,
+      "target_threads": 12,
+      "majority": {
+        "req": {
+          "personal": 0.1775256616685254,
+          "base": 0.2143072947679102,
+          "delta": -0.03678163309938481
+        },
+        "prop": {
+          "personal": 0.13630952294892512,
+          "base": 0.11161685436407669,
+          "delta": 0.02469266858484842
+        },
+        "cmt": {
+          "personal": 0.06860788108018501,
+          "base": 0.05754301807971799,
+          "delta": 0.011064863000467018
+        }
+      }
+    },
+    "local": {
+      "eligible": 15,
+      "target_threads": 11,
+      "majority": {
+        "req": {
+          "personal": 0.17938955758886277,
+          "base": 0.2203798488322493,
+          "delta": -0.04099029124338651
+        },
+        "prop": {
+          "personal": 0.09376241534626306,
+          "base": 0.06807342498004922,
+          "delta": 0.025688990366213853
+        },
+        "cmt": {
+          "personal": 0.07299049950719143,
+          "base": 0.06094892858376922,
+          "delta": 0.01204157092342221
+        }
+      }
+    }
+  }
+}

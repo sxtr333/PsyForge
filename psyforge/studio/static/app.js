@@ -61,7 +61,13 @@ function show(){
   else u.searchParams.delete('branch')
   if(location.href!==u.href)history.replaceState(null,'',u)
   clearTimeout(timer)
-  $('nav').innerHTML=pages.map((p,i)=>btn(p,'page:'+i,i===page?'on':'')).join('')
+  const nav=$('nav')
+  if(!nav.children.length)nav.innerHTML=pages.map((p,i)=>btn(p,'page:'+i,'')).join('')
+  Array.from(nav.children).forEach((item,i)=>{
+    item.classList.toggle('on',i===page)
+    if(i===page)item.setAttribute('aria-current','page')
+    else item.removeAttribute('aria-current')
+  })
   const expanded=document.fullscreenElement
   if(expanded&&expanded.id==='viewer'&&page===0){
     const temp=document.createElement('div')
@@ -846,6 +852,13 @@ try{
     if(page===4&&byVisit&&url.searchParams.get('curves')==='1'){
       const dest=$('.turnStudy[open]')||$('.allVisits')
       dest?.scrollIntoView({block:'start'})
+    }
+    const symbols=url.searchParams.get('symbols')
+    if(page===5&&['early','late','association'].includes(symbols)){
+      const panel=$('#symbolStudy')
+      panel.open=true
+      panel.querySelector('[data-symbols="'+symbols+'"]').click()
+      panel.scrollIntoView({block:'start'})
     }
     const job=url.searchParams.get('job')
     if(job&&/^[0-9a-f]{32}$/.test(job)){

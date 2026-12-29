@@ -1,3 +1,5 @@
+import {fieldPanel} from "./fieldstudies.js"
+import {learningPanel} from "./learning.js"
 import {discovery} from './discovery.js'
 import {engine} from './workspace.js'
 import {disputed} from './course7.js'
@@ -114,7 +116,7 @@ function summary(r){
 }
 export function studiesPage(r,catalog,inputs,names,header){
   return header('Исследования',action('Проверить прогноз','blind')+`<select id="studyPick" aria-label="Сохранённые серии"><option value="">Новая серия</option>${catalog.filter(j=>!j.invalid).map(j=>`<option value="${j.id}" ${j.id===r?.id?'selected':''}>${engine(j)} · ${date(j.date)} · №${j.params.seed} · ${labels[j.params.endpoint]}</option>`).join('')}</select>`,'PsyForge · Сравнение и проверка')+
-  `${caseSection()}${followupSection()}${dyadSection()}${twinSection()}${pairedSection()}<div class="layout studies"><section class="stack">
+  `${fieldPanel()}${learningPanel()}${caseSection()}${followupSection()}${dyadSection()}${twinSection()}${pairedSection()}<div class="layout studies"><section class="stack">
     <div class="box pad">${r?summary(r):'<div class="stack"><div class="eyebrow">Протокол исследования</div><h2>Одна личность, восемь жизней</h2><p>Выберите показатель и период сравнения. Все ветки получают одинаковый календарь событий. После подбора последовательности её проверят на новых стартах и отдельно повторят расчёт с отключённым переносом.</p><div class="detail">Результаты появятся здесь. Каждая серия сохраняется вместе с записями, параметрами и таблицей событий.</div></div>'}</div>
     <section class="box pad stack" id="perception">
       <div class="eyebrow">Отдельный эксперимент · Qwen 2.5 14B</div>
@@ -123,6 +125,7 @@ export function studiesPage(r,catalog,inputs,names,header){
       <div class="row wrap">${action('Открыть контрольные пробы','perception')}</div>
       <div id="perceptionResults" role="status"></div>
     </section>
+    ${symbolsPanel()}
     ${cooperationReport()}
     ${externalReport()}
     <div class="box pad stack"><h2>Методы и источники</h2><div class="tabs">${names.map((n,i)=>action(n,'guide:'+i)).join('')}</div></div>
@@ -748,3 +751,146 @@ document.addEventListener('change',({target:t})=>{
     root.querySelector('.transferScenario').innerHTML=transferScenario(key,...choices)
   }
 })
+
+function symbolsPanel(){
+  return `<details class="box pad" id="symbolStudy">
+    <summary>Выбор образов · проверка инструкции Qwen 14B</summary>
+    <div class="stack">
+      <div class="eyebrow">Расстановка · один старт №92600 · отдельный опыт</div>
+      <h2>Как инструкция влияет на выбор образа?</h2>
+      <div class="detail" data-selection-course></div>
+      <p>Сравниваем второй и третий выбор образа в отдельных фрагментах курса. До каждого решения агент получает одинаковую историю в обоих условиях.</p>
+      <div class="row wrap" role="group" aria-label="Опыт и отрезок курса">
+        <button type="button" data-symbols="early" aria-pressed="true">Встречи 1–12</button>
+        <button type="button" data-symbols="late" aria-pressed="false">Встречи 25–36</button>
+        <button type="button" data-symbols="association" aria-pressed="false">Сначала ассоциация</button>
+      </div>
+      <section class="stack" data-symbol-report aria-live="polite"></section>
+      <small>Все отрезки принадлежат одной симуляции. Упоминание названия само по себе не означает согласия продолжать. Опыт не меняет архив и ход основной серии.</small>
+    </div>
+  </details>`
+}
+
+const symbolMetrics=[
+  ['previous','Упомянут прежний образ в кавычках'],
+  ['previous_with_end','Такое упоминание и код «Завершить»'],
+  ['named_choice','Текст содержит название из выбранного кода'],
+  ['stopped','Остановка по коду или тексту']
+]
+function symbolResults(r){
+  const n=r.pairs, change=r.changes.previous
+  if(!n)return '<p>До второго выбора в этих встречах никто не дошёл. Пар для сравнения нет.</p>'
+  const bar=(label,k,arm)=>`<div class="symbolBar ${arm}"><span>${label}</span>
+    <progress aria-label="${label}" max="${Math.max(n,1)}" value="${r.totals[arm][k]||0}"></progress>
+    <b>${r.totals[arm][k]||0} / ${n}</b></div>`
+  const describe=x=>[x.previous?'прежний образ в кавычках':'',x.named_choice?'назван выбранный образ':'',
+    x.code_end?'код завершения':'',x.text_stop?'просьба по текстовому правилу':''].filter(Boolean).join(' · ')||'нет этих признаков'
+  return `<p>В первом варианте оставили исходную инструкцию. Во втором перечислили выбранные и доступные образы. Ищем точные названия прежних образов в кавычках.</p><p><b>${quantity(n,'пара','пары','пар')} · ${quantity(r.visits,'встреча','встречи','встреч')}</b>. Включены все случаи, когда агент дошёл до второго или третьего выбора.</p>
+    <div class="symbolGrid">${symbolMetrics.map(([k,title])=>`<section class="detail" aria-label="${title}"><b>${title}</b>${bar('Исходная',k,'original')}${bar('Со списком',k,'list')}</section>`).join('')}</div>
+    <p>После добавления списка упоминание прежнего образа исчезло в ${change.lost} из ${n} пар. ${change.gained?"Новых упоминаний в парах — "+change.gained+".":"Новых упоминаний не появилось."}</p>
+    ${r.window==="early"?'<div data-order-audit class="detail"></div>':""}
+    <small>При повторе исходной инструкции по сравнению с архивом изменились коды в ${r.code_differences} из ${n} случаев, тексты в ${r.text_differences} из ${n}.</small>
+    <details><summary>Разобрать пары по встречам</summary>
+      ${r.rows.map(x=>`<div class="symbolCase"><b>Встреча ${x.visit} · выбор ${x.choice}</b>
+        <div>Исходная — ${describe(x.original)}</div><div>Со списком — ${describe(x.list)}</div></div>`).join('')}
+    </details>`
+}
+async function loadSelectionCourse(node){
+  try{
+    const response=await fetch('/symbols-course.json')
+    if(!response.ok)throw Error()
+    const c=(await response.json()).counts
+    node.textContent=`В исходной ветке было ${c.meetings} встреч. Досрочно завершились ${c.meetings-c.not_stopped}, из них ${c.at_symbol_selection} на выборе образа. Ниже сравниваем отдельные ответы. Сам курс не меняли.`
+  }catch{node.textContent='Сводка исходной ветки недоступна.'}
+}
+async function loadOrderAudit(node){
+  try{
+    const res=await fetch('/symbols-order.json')
+    if(!res.ok)throw Error()
+    const data=await res.json()
+    const {list_repeat,list_reverse,repeat_reverse}=data.changes
+    node.textContent=`Порядок списка · При повторе списка совпали ${data.pairs-list_repeat.code} из ${data.pairs} кодов. Когда названия перечислили в обратном порядке, код изменился в ${list_reverse.code} из ${data.pairs} случаев по сравнению с первой генерацией и в ${repeat_reverse.code} из ${data.pairs} по сравнению с повтором. Порядок кодов оставался прежним.`
+  }catch{node.textContent='Дополнительная проверка порядка списка недоступна.'}
+}
+async function loadSymbols(panel,arm){
+  const report=panel.querySelector('[data-symbol-report]')
+  if(!report.request)loadSelectionCourse(panel.querySelector('[data-selection-course]'))
+  panel.querySelectorAll('[data-symbols]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.symbols===arm))
+  const marker=Symbol()
+  report.request=marker
+  report.textContent='Загружаем сравнение…'
+  try{
+    const response=await fetch('/symbols-'+arm+'.json')
+    if(!response.ok)throw Error()
+    const data=await response.json()
+    if(arm==='association'){
+      if(report.request===marker)report.innerHTML=associationResults(data)
+      return
+    }
+    const counts=[data.pairs,data.visits,data.text_differences,data.code_differences,data.changes.previous.lost,
+      data.changes.previous.gained,...Object.values(data.totals.original),...Object.values(data.totals.list),
+      ...data.rows.flatMap(row=>[row.visit,row.choice])]
+    if(data.window!==arm||data.rows.length!==data.pairs||!counts.every(n=>Number.isSafeInteger(n)&&n>=0))throw Error()
+    if(report.request===marker){
+      report.innerHTML=symbolResults(data)
+      const audit=report.querySelector('[data-order-audit]')
+      if(audit)loadOrderAudit(audit)
+    }
+  }catch{
+    if(report.request===marker)report.textContent='Нет отчёта. Нажмите кнопку отрезка для повторной загрузки.'
+  }
+}
+document.addEventListener('toggle',event=>{
+  const p=event.target
+  if(p.id==='symbolStudy'&&p.open&&!p.querySelector('[data-symbol-report]').request)loadSymbols(p,'early')
+},true)
+document.addEventListener('click',event=>{
+  const b=event.target.closest('#symbolStudy [data-symbols]')
+  if(b){
+    const u=new URL(location.href)
+    if(u.searchParams.has('symbols')){
+      u.searchParams.set('symbols',b.dataset.symbols)
+      history.replaceState(null,'',u)
+    }
+    loadSymbols(b.closest('#symbolStudy'),b.dataset.symbols)
+  }
+})
+
+function associationResults(data){
+  const labels={match:'Назван один образ',different:'Разные образы',unnamed:'Название не подтверждено',
+    stop:'Остановка',refusal:'Отказ от выбора'}
+  const arms=[['menu','Сразу список'],['association','Сначала ассоциация']]
+  const fields=['match','explicit','code_changes','presented','diversity','stop','refusal','requests']
+  const counts=[data.contexts,data.visits,...arms.flatMap(([key])=>fields.map(k=>data[key][k])),
+    ...data.rows.flatMap(x=>[x.visit,x.choice])]
+  if(data.contexts!==data.rows.length||!counts.every(n=>Number.isSafeInteger(n)&&n>=0))throw Error()
+  const decisions=row=>{
+    const pair=row.answers
+    const title=Object.hasOwn(labels,row.decision)?labels[row.decision]:'Не оценено'
+    const answer=x=>x.stop?'Остановка':x.refusal?'Отказ':escapeCase(x.intent)
+    return pair.forward?`${answer(pair.forward)} / ${answer(pair.reverse)} · ${title}`:`${title} до списка`
+  }
+  return `<div class="eyebrow">Встречи 13–24 · ${quantity(data.visits,'встреча','встречи','встреч')} с выбором</div>
+    <h3>Останется ли выбор тем же, если развернуть список?</h3>
+    <p>В первом опыте агенту сразу предложили варианты. Во втором опыте агент сначала сформулировал собственную ассоциацию без списка. При отказе или просьбе остановиться список ему не показывали.</p>
+    <div class="symbolGrid">${arms.map(([key,label])=>{
+      const arm=data[key]
+      return `<section class="detail associationArm" aria-label="${label}"><b>${label}</b>
+       <div><strong>${arm.match} из ${data.contexts}</strong> совпадений с названием в обеих репликах</div>
+       <progress aria-label="${label}" max="${data.contexts}" value="${arm.match}"></progress>
+       <dl>
+         <dt>Явная формула выбора в обеих репликах</dt><dd>${arm.explicit}</dd>
+         <dt>Разных совпавших образов</dt><dd>${arm.diversity}</dd>
+         <dt>Коды изменились при перестановке</dt><dd>${arm.code_changes} из ${arm.presented}</dd>
+         <dt>Остановка хотя бы в одном ответе</dt><dd>${arm.stop}</dd>
+         <dt>Отказ без остановки</dt><dd>${arm.refusal}</dd>
+         <dt>Запросов к модели</dt><dd>${arm.requests}</dd>
+       </dl></section>`
+    }).join('')}</div>
+    <p>Совпадение засчитываем только при одном и том же коде образа и наличии его названия в обоих ответах. Отказ и остановку исключаем из совпадений, но оставляем в общем числе случаев.</p>
+    <details><summary>Проверить каждый выбор</summary>
+    <p>В каждой строке сначала указан прямой порядок, затем обратный. Сравниваются варианты одного хода.</p>
+    ${data.rows.map(r=>`<div class="symbolCase"><b>Встреча ${r.visit} · выбор ${r.choice}</b>
+       ${arms.map(([k,title])=>`<div>${title} — ${decisions(r[k])}</div>`).join('')}</div>`).join('')}
+    </details>`
+}
